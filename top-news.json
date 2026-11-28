@@ -1,50 +1,42 @@
 {
-  "dispatchNo": "258",
-  "dateLabel": "2026.11.28",
+  "dispatchNo": "259",
+  "dateLabel": "2026.11.29",
   "top1": {
-    "title": "【2026-11-28】政府、高性能AIの安全確保義務と違反時の罰則を盛り込む法改正案概要",
-    "lead1": "政府は高性能AIの提供事業者に安全確保措置と報告を義務づけ、違反時の罰則を設けるAI法改正案の概要を示した。",
-    "lead2": "AIによるサイバー攻撃などのリスク増大に対応する。成長戦略との調整を経て、2027年通常国会への提出を目指す。",
-    "manga_url": "news/top1_manga_2026-11-28.png",
+    "title": "【2026-11-29】OpenAIがAppleに反訴、取引先への不当な圧力や営業秘密の盗用を主張",
+    "lead1": "OpenAIがAppleに反訴し、ハードウェア市場への参入に際して取引先への不当な圧力があったと主張した。",
+    "lead2": "Appleは、自社が起こした営業秘密を巡る訴訟から注意をそらす試みだと反論。双方の主張が対立している。",
+    "manga_url": "news/top1_manga_2026-11-29.png",
     "video_url": "",
-    "source_url": "https://mainichi.jp/articles/20261128/ddm/002/010/069000c",
+    "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-11-28",
-        "manga_url": "news/top1_manga_2026-11-28_en.png",
-        "manga_sha256": "918dbdcaa7a2ddd9ed18329c31ded2b458a4fd7d1f6d2e7ee4775fe02a2d743e",
+        "date": "2026-11-29",
+        "manga_url": "news/top1_manga_2026-11-29_en.png",
+        "manga_sha256": "1b185a7b949c8c925cd625cd728b0fd8b5d862194899e5ba8d61555309538e48",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-11-28] Government outlines legal amendment requiring safety measures for advanced AI and penalties for violations",
-            "summary": "The government presented an outline of a bill to amend the AI Act. It would require providers of advanced AI to implement safety measures and submit reports, and introduce penalties for violations. The government aims to submit the bill to the regular Diet session in 2027.",
-            "source": "毎日新聞",
-            "source_url": "https://mainichi.jp/articles/20261128/ddm/002/010/069000c",
-            "published_date": "2026-11-28"
+            "title": "[2026-11-29] OpenAI countersues Apple, alleging improper pressure on business partners and misappropriation of trade secrets",
+            "summary": "OpenAI countersued Apple, alleging, among other things, that it pressured business partners to obstruct OpenAI's entry into hardware. Apple countered that this was an attempt to divert attention from Apple's own lawsuit.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+            "published_date": "2026-11-29"
           },
           {
             "rank": 2,
-            "title": "[2026-11-28] Defense Ministry adopts \"Defense AI Vision,\" leaving ultimate command and responsibility with humans",
-            "summary": "The Defense Ministry adopted new guidelines for AI use. They explicitly state that \"humans bear ultimate command and responsibility,\" clarifying accountability more clearly than the previous policy.",
-            "source": "毎日新聞",
-            "source_url": "https://mainichi.jp/articles/20261128/ddm/012/010/085000c",
-            "published_date": "2026-11-28"
-          },
-          {
-            "rank": 3,
-            "title": "[2026-11-28] Japan Fact-check Center corrects fact-check article quoting AI-generated, fabricated remarks by a party leader",
-            "summary": "The Japan Fact-check Center corrected a fact-check article published during the House of Representatives election campaign. It had quoted AI-generated content attributing remarks to Akiko Oishi that she had not actually made.",
-            "source": "毎日新聞",
-            "source_url": "https://mainichi.jp/articles/20261128/ddm/041/010/060000c",
-            "published_date": "2026-11-28"
+            "title": "[2026-11-29] Samsung reportedly testing “Recompose” to change a photo's viewpoint after capture",
+            "summary": "Code in the One UI 9.5 beta revealed a feature for changing a photo's viewpoint. It is said to use depth information to create a 3D representation and generative AI to fill in missing areas.",
+            "source": "The Verge",
+            "source_url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+            "published_date": "2026-11-29"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "c03366e23b42068a0853a68df6115ec088babf8a2b748420c4108241f03600cc"
+        "source_manga_sha256": "4cf579fdc1b50a36926355acb57c15187836cfc2776a0c7159d75cbb58cd82c0"
       }
     },
-    "media_updated_at": "2026-11-28"
+    "media_updated_at": "2026-11-29"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -56,27 +48,27 @@
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
   "breaking": [
-    "【2026-11-28】防衛省が「ディフェンスAIビジョン」策定、最終的な指揮と責任は人間に",
-    "【2026-11-28】日本ファクトチェックセンター、AI生成の架空党首発言を引用した検証記事を訂正"
+    "【2026-11-29】Samsung、撮影後に写真の視点を変える「Recompose」をテストか"
   ],
   "topCards": [
     {
       "rank": 2,
-      "title": "【2026-11-28】防衛省が「ディフェンスAIビジョン」策定、最終的な指揮と責任は人間に",
-      "summary": "防衛省がAI活用の新指針を策定。「最終的な指揮と責任は人間が負う」と明記し、従来方針より責任の所在を明確にした。",
-      "manga_url": "",
-      "video_url": ""
-    },
-    {
-      "rank": 3,
-      "title": "【2026-11-28】日本ファクトチェックセンター、AI生成の架空党首発言を引用した検証記事を訂正",
-      "summary": "日本ファクトチェックセンターが、衆院選期間中の検証記事を訂正。大石晃子氏の実在しない発言を、AI生成の内容から引用していた。",
+      "title": "【2026-11-29】Samsung、撮影後に写真の視点を変える「Recompose」をテストか",
+      "summary": "One UI 9.5ベータのコードに写真の視点を変える機能が見つかった。深度情報で3D化し、欠けた部分を生成AIで補う仕組みとされる。",
       "manga_url": "",
       "video_url": ""
     }
   ],
   "topList": [],
   "archive": [
+    {
+      "no": "258",
+      "kind": "✨ ラミッカ",
+      "date": "11.28",
+      "img": "news/top1_manga_2026-11-28.png",
+      "title": "【2026-11-28】政府、高性能AIの安全確保義務と違反時の罰則を盛り込む法改正案概要",
+      "source_url": "https://mainichi.jp/articles/20261128/ddm/002/010/069000c"
+    },
     {
       "no": "257",
       "kind": "✨ ラミッカ",
