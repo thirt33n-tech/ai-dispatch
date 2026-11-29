@@ -1,42 +1,34 @@
 {
-  "dispatchNo": "259",
-  "dateLabel": "2026.11.29",
+  "dispatchNo": "260",
+  "dateLabel": "2026.11.30",
   "top1": {
-    "title": "【2026-11-29】OpenAIがAppleに反訴、取引先への不当な圧力や営業秘密の盗用を主張",
-    "lead1": "OpenAIがAppleに反訴し、ハードウェア市場への参入に際して取引先への不当な圧力があったと主張した。",
-    "lead2": "Appleは、自社が起こした営業秘密を巡る訴訟から注意をそらす試みだと反論。双方の主張が対立している。",
-    "manga_url": "news/top1_manga_2026-11-29.png",
+    "title": "【2026-11-30】AI開発支援のRocket、12月31日にサービス終了へ",
+    "lead1": "LovableやReplitの競合を目指したインドのRocketが、12月31日のサービス終了を利用者に通知した。",
+    "lead2": "会社側はCEOの重病と資金調達中止を理由に挙げた。新規購入を停止し、終了前のコードとデータの保存を求めている。",
+    "manga_url": "news/top1_manga_2026-11-30.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-11-29",
-        "manga_url": "news/top1_manga_2026-11-29_en.png",
-        "manga_sha256": "1b185a7b949c8c925cd625cd728b0fd8b5d862194899e5ba8d61555309538e48",
+        "date": "2026-11-30",
+        "manga_url": "news/top1_manga_2026-11-30_en.png",
+        "manga_sha256": "9f15e17a20b5e8145eb416084cf82605c3837c3d7806596d39a709ba7277be73",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-11-29] OpenAI countersues Apple, alleging improper pressure on business partners and misappropriation of trade secrets",
-            "summary": "OpenAI countersued Apple, alleging, among other things, that it pressured business partners to obstruct OpenAI's entry into hardware. Apple countered that this was an attempt to divert attention from Apple's own lawsuit.",
+            "title": "[2026-11-30] AI development support provider Rocket to shut down its service on December 31",
+            "summary": "Indian AI development support company Rocket notified users that its service would shut down. The company cited its CEO's serious illness and the cancellation of fundraising as the reasons, and asked users to save their code and data before the deadline.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-            "published_date": "2026-11-29"
-          },
-          {
-            "rank": 2,
-            "title": "[2026-11-29] Samsung reportedly testing “Recompose” to change a photo's viewpoint after capture",
-            "summary": "Code in the One UI 9.5 beta revealed a feature for changing a photo's viewpoint. It is said to use depth information to create a 3D representation and generative AI to fill in missing areas.",
-            "source": "The Verge",
-            "source_url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-            "published_date": "2026-11-29"
+            "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+            "published_date": "2026-11-30"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "4cf579fdc1b50a36926355acb57c15187836cfc2776a0c7159d75cbb58cd82c0"
+        "source_manga_sha256": "23d3efeaae4a16434140388ddfad2d6967606788076249367983e153201573c9"
       }
     },
-    "media_updated_at": "2026-11-29"
+    "media_updated_at": "2026-11-30"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -47,20 +39,18 @@
     "bonusTitle": "今日のおまけアニメ",
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
-  "breaking": [
-    "【2026-11-29】Samsung、撮影後に写真の視点を変える「Recompose」をテストか"
-  ],
-  "topCards": [
-    {
-      "rank": 2,
-      "title": "【2026-11-29】Samsung、撮影後に写真の視点を変える「Recompose」をテストか",
-      "summary": "One UI 9.5ベータのコードに写真の視点を変える機能が見つかった。深度情報で3D化し、欠けた部分を生成AIで補う仕組みとされる。",
-      "manga_url": "",
-      "video_url": ""
-    }
-  ],
+  "breaking": [],
+  "topCards": [],
   "topList": [],
   "archive": [
+    {
+      "no": "259",
+      "kind": "✨ ラミッカ",
+      "date": "11.29",
+      "img": "news/top1_manga_2026-11-29.png",
+      "title": "【2026-11-29】OpenAIがAppleに反訴、取引先への不当な圧力や営業秘密の盗用を主張",
+      "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+    },
     {
       "no": "258",
       "kind": "✨ ラミッカ",
