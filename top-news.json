@@ -1,34 +1,74 @@
 {
-  "dispatchNo": "260",
-  "dateLabel": "2026.11.30",
+  "dispatchNo": "261",
+  "dateLabel": "2026.12.01",
   "top1": {
-    "title": "【2026-11-30】AI開発支援のRocket、12月31日にサービス終了へ",
-    "lead1": "LovableやReplitの競合を目指したインドのRocketが、12月31日のサービス終了を利用者に通知した。",
-    "lead2": "会社側はCEOの重病と資金調達中止を理由に挙げた。新規購入を停止し、終了前のコードとデータの保存を求めている。",
-    "manga_url": "news/top1_manga_2026-11-30.png",
+    "title": "【2026-12-01】Anthropic、次期モデルの事前学習を最低6週間延期、安全対策を強化",
+    "lead1": "Anthropicが次期モデルの事前学習を最低6週間延期。安全性とモデルの保護を強化するため、技術者を安全対策へ再配置します。",
+    "lead2": "アモデイCEOは先端AI開発への法的な速度制限も提案。一方、小規模な内部研究は継続し、提言と同社の実践には差もあります。",
+    "manga_url": "news/top1_manga_2026-12-01.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-11-30",
-        "manga_url": "news/top1_manga_2026-11-30_en.png",
-        "manga_sha256": "9f15e17a20b5e8145eb416084cf82605c3837c3d7806596d39a709ba7277be73",
+        "date": "2026-12-01",
+        "manga_url": "news/top1_manga_2026-12-01_en.png",
+        "manga_sha256": "6059018a37f9a76efdfd7329b528b327c4ce0a26aafa1398d223ea5da1115a7b",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-11-30] AI development support provider Rocket to shut down its service on December 31",
-            "summary": "Indian AI development support company Rocket notified users that its service would shut down. The company cited its CEO's serious illness and the cancellation of fundraising as the reasons, and asked users to save their code and data before the deadline.",
+            "title": "[2026-12-01] Anthropic delays next model's pretraining by at least six weeks to strengthen safeguards",
+            "summary": "Anthropic is delaying pretraining of its next model by at least six weeks to strengthen safety and security. CEO Amodei also proposed legal speed limits on frontier AI development.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-            "published_date": "2026-11-30"
+            "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+            "published_date": "2026-12-01"
+          },
+          {
+            "rank": 2,
+            "title": "[2026-12-01] Nvidia tightens AI chip export controls, mandates monitoring software for emerging cloud providers outside the U.S.",
+            "summary": "Nvidia has created an executive position overseeing compliance and safety management. It will require emerging cloud customers outside the U.S. to use GPU monitoring software, strengthening its compliance with export restrictions.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+            "published_date": "2026-12-01"
+          },
+          {
+            "rank": 3,
+            "title": "[2026-12-01] Google shifts policy to separate search history storage from its use in generative AI training",
+            "summary": "Google will introduce a setting that lets users retain their search history while excluding future activity on search-related services from generative AI training. It will roll out worldwide over the coming months.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+            "published_date": "2026-12-01"
+          },
+          {
+            "rank": 4,
+            "title": "[2026-12-01] Apple partners with AP, BBC and others to include news reports and source links in Siri AI answers",
+            "summary": "Apple has partnered with news organizations including AP, BBC and CNN. Siri AI answers will incorporate current and past reporting and display links to the news sources referenced.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+            "published_date": "2026-12-01"
+          },
+          {
+            "rank": 5,
+            "title": "[2026-12-01] OpenAI countersues Apple, alleging acquisition of trade secrets and pressure on business partners",
+            "summary": "OpenAI has filed a countersuit alleging that Apple acquired trade secrets and pressured business partners. The dispute has deepened in a lawsuit in which Apple alleged that former employees and others took confidential information.",
+            "source": "The Verge",
+            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+            "published_date": "2026-12-01"
+          },
+          {
+            "rank": 6,
+            "title": "[2026-12-01] Google and Molecule.one explore new chemical reactions using AI and automated laboratories",
+            "summary": "Google and Molecule.one explored chemical reactions through AI-generated hypotheses and automated experiments, publishing their findings in a preprint. They reported that human corrections were essential and that errors occurred in interpreting the literature.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+            "published_date": "2026-12-01"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "23d3efeaae4a16434140388ddfad2d6967606788076249367983e153201573c9"
+        "source_manga_sha256": "539910bbeaea8d627895adf73c7c540b1dd5bece6d57b4a61a9d9ef58ea6e9cc"
       }
     },
-    "media_updated_at": "2026-11-30"
+    "media_updated_at": "2026-12-01"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -39,10 +79,52 @@
     "bonusTitle": "今日のおまけアニメ",
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
-  "breaking": [],
-  "topCards": [],
-  "topList": [],
+  "breaking": [
+    "【2026-12-01】Nvidia、AI半導体の輸出管理を強化、米国外の新興クラウドに監視ソフト義務化",
+    "【2026-12-01】Google、検索履歴の保存と生成AI学習への利用を切り離す方針に転換",
+    "【2026-12-01】Apple、APやBBCなどとニュース提携、Siri AIの回答に報道と出典リンク",
+    "【2026-12-01】OpenAIがAppleを反訴、営業秘密の取得や取引先への圧力を主張",
+    "【2026-12-01】GoogleとMolecule.one、AIと自動実験室で新たな化学反応を探索"
+  ],
+  "topCards": [
+    {
+      "rank": 2,
+      "title": "【2026-12-01】Nvidia、AI半導体の輸出管理を強化、米国外の新興クラウドに監視ソフト義務化",
+      "summary": "Nvidiaはコンプライアンスと安全管理の幹部職を新設。米国外の新興クラウド顧客にGPU監視ソフトの利用を義務付け、輸出規制への対応を強化する。",
+      "manga_url": "",
+      "video_url": ""
+    },
+    {
+      "rank": 3,
+      "title": "【2026-12-01】Google、検索履歴の保存と生成AI学習への利用を切り離す方針に転換",
+      "summary": "Googleは検索履歴を保存したまま、今後の検索関連サービスの活動を生成AI学習から除外できる設定を導入する。世界各地で今後数カ月かけて展開する。",
+      "manga_url": "",
+      "video_url": ""
+    }
+  ],
+  "topList": [
+    {
+      "rank": 4,
+      "title": "【2026-12-01】Apple、APやBBCなどとニュース提携、Siri AIの回答に報道と出典リンク"
+    },
+    {
+      "rank": 5,
+      "title": "【2026-12-01】OpenAIがAppleを反訴、営業秘密の取得や取引先への圧力を主張"
+    },
+    {
+      "rank": 6,
+      "title": "【2026-12-01】GoogleとMolecule.one、AIと自動実験室で新たな化学反応を探索"
+    }
+  ],
   "archive": [
+    {
+      "no": "260",
+      "kind": "✨ ラミッカ",
+      "date": "11.30",
+      "img": "news/top1_manga_2026-11-30.png",
+      "title": "【2026-11-30】AI開発支援のRocket、12月31日にサービス終了へ",
+      "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    },
     {
       "no": "259",
       "kind": "✨ ラミッカ",

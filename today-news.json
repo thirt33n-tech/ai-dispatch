@@ -1,34 +1,179 @@
 {
-  "date": "2026.11.30",
+  "date": "2026.12.01",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-11-30】AI開発支援のRocket、12月31日にサービス終了へ",
-      "summary": "インドのAI開発支援企業Rocketが終了を利用者に通知。会社側はCEOの重病と資金調達中止を理由に挙げ、期限までのコード・データ保存を求めた。",
+      "title": "【2026-12-01】Anthropic、次期モデルの事前学習を最低6週間延期、安全対策を強化",
+      "summary": "Anthropicは安全性とセキュリティー強化のため、次期モデルの事前学習を最低6週間延期。アモデイCEOは先端AI開発への法的な速度制限も提案した。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "published_date": "2026-11-30",
+      "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "published_date": "2026-12-01",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！終了なの？",
+            "speech": "スマホに速報！学習延期？",
             "narration": ""
           },
           {
-            "speech": "ロケットが年末で終了！？",
+            "speech": "最低６週間も止めるの！",
             "narration": ""
           },
           {
-            "speech": "コードの保存を急がなきゃ",
-            "narration": "AI開発支援のRocketは12月31日に終了予定。会社側はCEOの重病後に投資家が資金調達を中止したと説明し、利用者にコードとデータの保存を要請した。"
+            "speech": "安全対策を先に進めるんだ",
+            "narration": "Anthropicは次期モデルの事前学習を延期し、安全対策へ技術者を再配置。小規模な内部研究は継続する。"
           },
           {
-            "speech": "みなみも移行先を考えよう",
+            "speech": "みなみは対策の成果も見たい",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "AI開発支援Rocketが12月31日に終了予定、利用者にコード・データの保存を要請"
+        "telop_text": "Anthropicが次期モデルの事前学習を延期、安全強化と開発速度制限を提案"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "【2026-12-01】Nvidia、AI半導体の輸出管理を強化、米国外の新興クラウドに監視ソフト義務化",
+      "summary": "Nvidiaはコンプライアンスと安全管理の幹部職を新設。米国外の新興クラウド顧客にGPU監視ソフトの利用を義務付け、輸出規制への対応を強化する。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "published_date": "2026-12-01",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホに速報！ＧＰＵ管理？",
+            "narration": ""
+          },
+          {
+            "speech": "監視ソフトが義務になるの！",
+            "narration": ""
+          },
+          {
+            "speech": "規制当局の確認を支えるんだ",
+            "narration": "Nvidiaは米国外の新興クラウド顧客にFleet Intelligenceを義務化。データはNvidiaへ直接送られず、密輸を単独で特定する仕組みでもない。"
+          },
+          {
+            "speech": "みなみは運用の実効性に注目",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "Nvidiaが輸出管理体制を強化、GPU監視ソフトで規制対応を支援"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "【2026-12-01】Google、検索履歴の保存と生成AI学習への利用を切り離す方針に転換",
+      "summary": "Googleは検索履歴を保存したまま、今後の検索関連サービスの活動を生成AI学習から除外できる設定を導入する。世界各地で今後数カ月かけて展開する。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "published_date": "2026-12-01",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホに速報！履歴設定変更？",
+            "narration": ""
+          },
+          {
+            "speech": "保存と学習を分けられるの！",
+            "narration": ""
+          },
+          {
+            "speech": "履歴を残して学習は拒否へ",
+            "narration": "Googleは検索履歴の保存と生成AI学習への利用を分離する設定を導入。対象は今後の活動で、展開には数カ月かかる。"
+          },
+          {
+            "speech": "みなみも設定の到着を確認",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "Google、検索履歴を保存しながら今後の生成AI学習への利用を拒否可能に"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "【2026-12-01】Apple、APやBBCなどとニュース提携、Siri AIの回答に報道と出典リンク",
+      "summary": "AppleはAP、BBC、CNNなどの報道機関と提携。Siri AIの回答に最新・過去の報道を取り込み、参照したニュースへのリンクを表示する。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "published_date": "2026-12-01",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホに速報！Ｓｉｒｉが提携？",
+            "narration": ""
+          },
+          {
+            "speech": "ＡＰもＢＢＣも加わるの！",
+            "narration": ""
+          },
+          {
+            "speech": "報道と出典リンクで回答へ",
+            "narration": "Appleは複数の報道機関と契約。Siri AIの知識に報道を取り込み、回答には情報源へのリンクも示す。契約条件は非公表。"
+          },
+          {
+            "speech": "みなみは元記事も読もう",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "Appleが報道機関と提携、Siri AIの情報更新と出典表示を強化"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "【2026-12-01】OpenAIがAppleを反訴、営業秘密の取得や取引先への圧力を主張",
+      "summary": "OpenAIはAppleによる営業秘密の取得や取引先への圧力を主張して反訴。Appleが元社員らによる秘密持ち出しを訴えた訴訟で、両社の対立が深まった。",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "published_date": "2026-12-01",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホに速報！反訴だって？",
+            "narration": ""
+          },
+          {
+            "speech": "ＡＩ端末の争いが法廷へ！",
+            "narration": ""
+          },
+          {
+            "speech": "双方が秘密の持ち出しを主張",
+            "narration": "OpenAIはAppleを反訴し、営業秘密の取得や取引先への圧力などを主張。これらは訴訟上の主張で、事実認定ではない。"
+          },
+          {
+            "speech": "みなみは主張と認定を分ける",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "OpenAIがAppleを反訴、営業秘密や競争を巡る主張が対立"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "【2026-12-01】GoogleとMolecule.one、AIと自動実験室で新たな化学反応を探索",
+      "summary": "GoogleとMolecule.oneはAIによる仮説立案と自動実験で化学反応を探索し、成果をプレプリントで公開。人間の修正が不可欠で、文献解釈の誤りも報告した。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "published_date": "2026-12-01",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホに速報！ＡＩが化学研究？",
+            "narration": ""
+          },
+          {
+            "speech": "仮説から実験まで進めるの！",
+            "narration": ""
+          },
+          {
+            "speech": "でも人の修正が欠かせない",
+            "narration": "GoogleとMolecule.oneがAIと自動実験室で反応を探索。人間の介入で成果を得たが、材料の相性の見落としや文献解釈の誤りもあった。"
+          },
+          {
+            "speech": "みなみは成功と限界をセットで",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "AIと自動実験室が化学探索を前進、人間の介入と検証はなお不可欠"
       }
     }
   ]
