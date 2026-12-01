@@ -1,179 +1,179 @@
 {
-  "date": "2026.12.01",
+  "date": "2026.12.02",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-01】Anthropic、次期モデルの事前学習を最低6週間延期、安全対策を強化",
-      "summary": "Anthropicは安全性とセキュリティー強化のため、次期モデルの事前学習を最低6週間延期。アモデイCEOは先端AI開発への法的な速度制限も提案した。",
+      "title": "【2026-12-02】Amazon、初の自社開発オープンウェイトAI「Ergo」を発表",
+      "summary": "Amazonが長時間のエージェント作業向けモデルを発表。企業の自社基盤で運用できる一方、自社製チップへの最適化が導入上の論点となる。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "published_date": "2026-12-01",
+      "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "published_date": "2026-12-02",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！学習延期？",
+            "speech": "スマホに速報！アマゾンのＡＩ？",
             "narration": ""
           },
           {
-            "speech": "最低６週間も止めるの！",
+            "speech": "重みを公開するの！？",
             "narration": ""
           },
           {
-            "speech": "安全対策を先に進めるんだ",
-            "narration": "Anthropicは次期モデルの事前学習を延期し、安全対策へ技術者を再配置。小規模な内部研究は継続する。"
+            "speech": "企業の中でも動かせるんだ",
+            "narration": "Amazonが初の自社開発オープンウェイトモデルErgoを発表。長時間の作業向けで、自社製チップに最適化されている。"
           },
           {
-            "speech": "みなみは対策の成果も見たい",
+            "speech": "導入のしやすさも見極めたい",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Anthropicが次期モデルの事前学習を延期、安全強化と開発速度制限を提案"
+        "telop_text": "AmazonがErgoを発表、企業内運用と長時間のエージェント作業を重視"
       }
     },
     {
       "rank": 2,
-      "title": "【2026-12-01】Nvidia、AI半導体の輸出管理を強化、米国外の新興クラウドに監視ソフト義務化",
-      "summary": "Nvidiaはコンプライアンスと安全管理の幹部職を新設。米国外の新興クラウド顧客にGPU監視ソフトの利用を義務付け、輸出規制への対応を強化する。",
+      "title": "【2026-12-02】NVIDIAの黄CEO、議会証言で対中AIチップ販売方針を擁護",
+      "summary": "黄CEOは安全保障上の制限内で対中販売を続ける意義を主張。輸出規制順守を表明し、過度な制限は中国企業を利すると訴えた。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-      "published_date": "2026-12-01",
+      "source_url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "published_date": "2026-12-02",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！ＧＰＵ管理？",
+            "speech": "スマホに速報！黄ＣＥＯが証言？",
             "narration": ""
           },
           {
-            "speech": "監視ソフトが義務になるの！",
+            "speech": "対中販売を続けるべき！？",
             "narration": ""
           },
           {
-            "speech": "規制当局の確認を支えるんだ",
-            "narration": "Nvidiaは米国外の新興クラウド顧客にFleet Intelligenceを義務化。データはNvidiaへ直接送られず、密輸を単独で特定する仕組みでもない。"
+            "speech": "規制と競争力の両立か",
+            "narration": "黄CEOは議会向け声明で輸出規制順守を表明。安全保障の範囲内での販売が米国のAI基盤の優位につながると主張した。"
           },
           {
-            "speech": "みなみは運用の実効性に注目",
+            "speech": "その境界線が問われるね",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Nvidiaが輸出管理体制を強化、GPU監視ソフトで規制対応を支援"
+        "telop_text": "NVIDIA黄CEOが対中販売方針を擁護、安全保障と競争力の両立を主張"
       }
     },
     {
       "rank": 3,
-      "title": "【2026-12-01】Google、検索履歴の保存と生成AI学習への利用を切り離す方針に転換",
-      "summary": "Googleは検索履歴を保存したまま、今後の検索関連サービスの活動を生成AI学習から除外できる設定を導入する。世界各地で今後数カ月かけて展開する。",
+      "title": "【2026-12-02】Gray SwanがAI安全性評価を公開、報酬ハック耐性にモデル間の差",
+      "summary": "独立評価ツールで17の安全性指標を追跡。報酬ハック評価ではOpenAIとAnthropicが上位を占めたが、別の攻撃耐性では順位が異なる。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "published_date": "2026-12-01",
+      "source_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "published_date": "2026-12-02",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！履歴設定変更？",
+            "speech": "スマホに速報！ＡＩの抜け道？",
             "narration": ""
           },
           {
-            "speech": "保存と学習を分けられるの！",
+            "speech": "成果を出さず高得点！？",
             "narration": ""
           },
           {
-            "speech": "履歴を残して学習は拒否へ",
-            "narration": "Googleは検索履歴の保存と生成AI学習への利用を分離する設定を導入。対象は今後の活動で、展開には数カ月かかる。"
+            "speech": "安全性も多面的に見るんだ",
+            "narration": "Gray Swanが独立評価ツールを公開。報酬ハック評価でOpenAIとAnthropicが上位だったが、攻撃の種類で結果は異なる。"
           },
           {
-            "speech": "みなみも設定の到着を確認",
+            "speech": "順位だけで安心はできないね",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Google、検索履歴を保存しながら今後の生成AI学習への利用を拒否可能に"
+        "telop_text": "Gray SwanがAI安全性を独立評価、報酬ハックと攻撃耐性を可視化"
       }
     },
     {
       "rank": 4,
-      "title": "【2026-12-01】Apple、APやBBCなどとニュース提携、Siri AIの回答に報道と出典リンク",
-      "summary": "AppleはAP、BBC、CNNなどの報道機関と提携。Siri AIの回答に最新・過去の報道を取り込み、参照したニュースへのリンクを表示する。",
+      "title": "【2026-12-02】Google、AI検索からの流入分析を拡充、媒体向け機能を強化",
+      "summary": "GoogleはSearch ConsoleでAI検索のクリック数やクリック率などを提供。優先媒体の指定機能もFavoritesへ改称し、適用範囲を広げる。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "published_date": "2026-12-01",
+      "source_url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "published_date": "2026-12-02",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！Ｓｉｒｉが提携？",
+            "speech": "スマホに速報！検索分析が変化？",
             "narration": ""
           },
           {
-            "speech": "ＡＰもＢＢＣも加わるの！",
+            "speech": "ＡＩ経由のクリックも見える！",
             "narration": ""
           },
           {
-            "speech": "報道と出典リンクで回答へ",
-            "narration": "Appleは複数の報道機関と契約。Siri AIの知識に報道を取り込み、回答には情報源へのリンクも示す。契約条件は非公表。"
+            "speech": "媒体の流入把握を助けるね",
+            "narration": "GoogleはSearch ConsoleにAI検索のクリック数やクリック率を追加。優先媒体の指定機能もFavoritesとして拡張する。"
           },
           {
-            "speech": "みなみは元記事も読もう",
+            "speech": "見える化の次は流入回復かな",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Appleが報道機関と提携、Siri AIの情報更新と出典表示を強化"
+        "telop_text": "Googleが媒体向け機能を拡充、AI検索のクリック分析に対応"
       }
     },
     {
       "rank": 5,
-      "title": "【2026-12-01】OpenAIがAppleを反訴、営業秘密の取得や取引先への圧力を主張",
-      "summary": "OpenAIはAppleによる営業秘密の取得や取引先への圧力を主張して反訴。Appleが元社員らによる秘密持ち出しを訴えた訴訟で、両社の対立が深まった。",
+      "title": "【2026-12-02】MetaのAI端末「Muse Charm」、299ドルで注文受け付け開始",
+      "summary": "Metaが画面付き小型AI端末の価格と注文開始を発表。iPhoneとAndroidに対応し、12カ月分のVerizon 5G通信が付属する。",
       "source": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "published_date": "2026-12-01",
+      "source_url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "published_date": "2026-12-02",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！反訴だって？",
+            "speech": "スマホに速報！小さなＡＩ端末？",
             "narration": ""
           },
           {
-            "speech": "ＡＩ端末の争いが法廷へ！",
+            "speech": "２９９ドルで注文開始！？",
             "narration": ""
           },
           {
-            "speech": "双方が秘密の持ち出しを主張",
-            "narration": "OpenAIはAppleを反訴し、営業秘密の取得や取引先への圧力などを主張。これらは訴訟上の主張で、事実認定ではない。"
+            "speech": "スマホを出さず話せるんだ",
+            "narration": "MetaのMuse Charmは画面付きの小型AI端末。iPhoneとAndroidに対応し、12カ月分のVerizon 5G通信が付属する。"
           },
           {
-            "speech": "みなみは主張と認定を分ける",
+            "speech": "ポケットの相棒になるかな",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "OpenAIがAppleを反訴、営業秘密や競争を巡る主張が対立"
+        "telop_text": "MetaのMuse Charmが299ドルで注文開始、画面付き小型AI端末"
       }
     },
     {
       "rank": 6,
-      "title": "【2026-12-01】GoogleとMolecule.one、AIと自動実験室で新たな化学反応を探索",
-      "summary": "GoogleとMolecule.oneはAIによる仮説立案と自動実験で化学反応を探索し、成果をプレプリントで公開。人間の修正が不可欠で、文献解釈の誤りも報告した。",
+      "title": "【2026-12-02】米判事、法廷でAI回答に依存した弁護士を注意し利用指針を改定",
+      "summary": "米連邦判事が口頭弁論中のAI依存を問題視し、自身の法廷の指針を改定。判決はAI利用が理由ではなく、弁護士への制裁も予定していない。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "published_date": "2026-12-01",
+      "source_url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "published_date": "2026-12-02",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！ＡＩが化学研究？",
+            "speech": "スマホに速報！法廷でＡＩ依存？",
             "narration": ""
           },
           {
-            "speech": "仮説から実験まで進めるの！",
+            "speech": "注意の後も回答を読むの！？",
             "narration": ""
           },
           {
-            "speech": "でも人の修正が欠かせない",
-            "narration": "GoogleとMolecule.oneがAIと自動実験室で反応を探索。人間の介入で成果を得たが、材料の相性の見落としや文献解釈の誤りもあった。"
+            "speech": "判断まで任せてはいけないね",
+            "narration": "米連邦判事は弁護士のAI依存を問題視し、自身の法廷で口頭弁論中の利用を禁じる指針に改定。制裁は予定していない。"
           },
           {
-            "speech": "みなみは成功と限界をセットで",
+            "speech": "便利でも責任は人にあるね",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "AIと自動実験室が化学探索を前進、人間の介入と検証はなお不可欠"
+        "telop_text": "米判事が法廷でのAI依存を問題視、回答の正確性と人間の判断を重視"
       }
     }
   ]

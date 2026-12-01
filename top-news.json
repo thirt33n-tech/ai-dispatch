@@ -1,74 +1,74 @@
 {
-  "dispatchNo": "261",
-  "dateLabel": "2026.12.01",
+  "dispatchNo": "262",
+  "dateLabel": "2026.12.02",
   "top1": {
-    "title": "【2026-12-01】Anthropic、次期モデルの事前学習を最低6週間延期、安全対策を強化",
-    "lead1": "Anthropicが次期モデルの事前学習を最低6週間延期。安全性とモデルの保護を強化するため、技術者を安全対策へ再配置します。",
-    "lead2": "アモデイCEOは先端AI開発への法的な速度制限も提案。一方、小規模な内部研究は継続し、提言と同社の実践には差もあります。",
-    "manga_url": "news/top1_manga_2026-12-01.png",
+    "title": "【2026-12-02】Amazon、初の自社開発オープンウェイトAI「Ergo」を発表",
+    "lead1": "Amazonが、長時間のエージェント作業を想定した初の自社開発オープンウェイトモデルを発表した。",
+    "lead2": "企業の自社基盤で運用できる一方、自社製チップへの最適化が導入のしやすさを左右しそうだ。",
+    "manga_url": "news/top1_manga_2026-12-02.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-01",
-        "manga_url": "news/top1_manga_2026-12-01_en.png",
-        "manga_sha256": "6059018a37f9a76efdfd7329b528b327c4ce0a26aafa1398d223ea5da1115a7b",
+        "date": "2026-12-02",
+        "manga_url": "news/top1_manga_2026-12-02_en.png",
+        "manga_sha256": "f86ce655ea5675f5e8d39bfc3c87ca2001b24509ff716db9aa825d57348d1aed",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-01] Anthropic delays next model's pretraining by at least six weeks to strengthen safeguards",
-            "summary": "Anthropic is delaying pretraining of its next model by at least six weeks to strengthen safety and security. CEO Amodei also proposed legal speed limits on frontier AI development.",
+            "title": "【2026-12-02】Amazon announces Ergo, its first in-house open-weight AI",
+            "summary": "Amazon announced a model designed for long-running agent tasks. Companies can run it on their own infrastructure, while its optimization for Amazon's proprietary chips presents a deployment consideration.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-            "published_date": "2026-12-01"
+            "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+            "published_date": "2026-12-02"
           },
           {
             "rank": 2,
-            "title": "[2026-12-01] Nvidia tightens AI chip export controls, mandates monitoring software for emerging cloud providers outside the U.S.",
-            "summary": "Nvidia has created an executive position overseeing compliance and safety management. It will require emerging cloud customers outside the U.S. to use GPU monitoring software, strengthening its compliance with export restrictions.",
+            "title": "【2026-12-02】NVIDIA CEO Huang defends AI chip sales policy toward China in congressional testimony",
+            "summary": "CEO Huang argued for the importance of continuing sales to China within national security restrictions. He affirmed compliance with export controls and argued that excessive restrictions would benefit Chinese companies.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-            "published_date": "2026-12-01"
+            "source_url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+            "published_date": "2026-12-02"
           },
           {
             "rank": 3,
-            "title": "[2026-12-01] Google shifts policy to separate search history storage from its use in generative AI training",
-            "summary": "Google will introduce a setting that lets users retain their search history while excluding future activity on search-related services from generative AI training. It will roll out worldwide over the coming months.",
+            "title": "【2026-12-02】Gray Swan releases AI safety evaluations, showing differences in models' resistance to reward hacking",
+            "summary": "An independent evaluation tool tracks 17 safety metrics. OpenAI and Anthropic took the top spots in reward-hacking evaluations, but rankings differed in evaluations of resistance to other attacks.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-            "published_date": "2026-12-01"
+            "source_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+            "published_date": "2026-12-02"
           },
           {
             "rank": 4,
-            "title": "[2026-12-01] Apple partners with AP, BBC and others to include news reports and source links in Siri AI answers",
-            "summary": "Apple has partnered with news organizations including AP, BBC and CNN. Siri AI answers will incorporate current and past reporting and display links to the news sources referenced.",
+            "title": "【2026-12-02】Google expands analytics for traffic from AI search, strengthens publisher features",
+            "summary": "Google is providing metrics such as AI search clicks and click-through rates in Search Console. It is also renaming its preferred-publisher selection feature Favorites and expanding its scope.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-            "published_date": "2026-12-01"
+            "source_url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+            "published_date": "2026-12-02"
           },
           {
             "rank": 5,
-            "title": "[2026-12-01] OpenAI countersues Apple, alleging acquisition of trade secrets and pressure on business partners",
-            "summary": "OpenAI has filed a countersuit alleging that Apple acquired trade secrets and pressured business partners. The dispute has deepened in a lawsuit in which Apple alleged that former employees and others took confidential information.",
+            "title": "【2026-12-02】Meta opens orders for its Muse Charm AI device at $299",
+            "summary": "Meta announced the price and opening of orders for its compact AI device with a screen. It supports iPhone and Android and includes 12 months of Verizon 5G connectivity.",
             "source": "The Verge",
-            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-            "published_date": "2026-12-01"
+            "source_url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+            "published_date": "2026-12-02"
           },
           {
             "rank": 6,
-            "title": "[2026-12-01] Google and Molecule.one explore new chemical reactions using AI and automated laboratories",
-            "summary": "Google and Molecule.one explored chemical reactions through AI-generated hypotheses and automated experiments, publishing their findings in a preprint. They reported that human corrections were essential and that errors occurred in interpreting the literature.",
+            "title": "【2026-12-02】U.S. judge admonishes lawyer for relying on AI answers in court, revises usage guidelines",
+            "summary": "A U.S. federal judge raised concerns about reliance on AI during oral arguments and revised the guidelines for the judge's own courtroom. The ruling was not based on the use of AI, and the judge does not plan to sanction the lawyer.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-            "published_date": "2026-12-01"
+            "source_url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+            "published_date": "2026-12-02"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "539910bbeaea8d627895adf73c7c540b1dd5bece6d57b4a61a9d9ef58ea6e9cc"
+        "source_manga_sha256": "963167d5a5feb81c65cd276f2dab92b08d12c7203a9df65860cc046aa10470f5"
       }
     },
-    "media_updated_at": "2026-12-01"
+    "media_updated_at": "2026-12-02"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -80,24 +80,24 @@
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
   "breaking": [
-    "【2026-12-01】Nvidia、AI半導体の輸出管理を強化、米国外の新興クラウドに監視ソフト義務化",
-    "【2026-12-01】Google、検索履歴の保存と生成AI学習への利用を切り離す方針に転換",
-    "【2026-12-01】Apple、APやBBCなどとニュース提携、Siri AIの回答に報道と出典リンク",
-    "【2026-12-01】OpenAIがAppleを反訴、営業秘密の取得や取引先への圧力を主張",
-    "【2026-12-01】GoogleとMolecule.one、AIと自動実験室で新たな化学反応を探索"
+    "【2026-12-02】NVIDIAの黄CEO、議会証言で対中AIチップ販売方針を擁護",
+    "【2026-12-02】Gray SwanがAI安全性評価を公開、報酬ハック耐性にモデル間の差",
+    "【2026-12-02】Google、AI検索からの流入分析を拡充、媒体向け機能を強化",
+    "【2026-12-02】MetaのAI端末「Muse Charm」、299ドルで注文受け付け開始",
+    "【2026-12-02】米判事、法廷でAI回答に依存した弁護士を注意し利用指針を改定"
   ],
   "topCards": [
     {
       "rank": 2,
-      "title": "【2026-12-01】Nvidia、AI半導体の輸出管理を強化、米国外の新興クラウドに監視ソフト義務化",
-      "summary": "Nvidiaはコンプライアンスと安全管理の幹部職を新設。米国外の新興クラウド顧客にGPU監視ソフトの利用を義務付け、輸出規制への対応を強化する。",
+      "title": "【2026-12-02】NVIDIAの黄CEO、議会証言で対中AIチップ販売方針を擁護",
+      "summary": "黄CEOは安全保障上の制限内で対中販売を続ける意義を主張。輸出規制順守を表明し、過度な制限は中国企業を利すると訴えた。",
       "manga_url": "",
       "video_url": ""
     },
     {
       "rank": 3,
-      "title": "【2026-12-01】Google、検索履歴の保存と生成AI学習への利用を切り離す方針に転換",
-      "summary": "Googleは検索履歴を保存したまま、今後の検索関連サービスの活動を生成AI学習から除外できる設定を導入する。世界各地で今後数カ月かけて展開する。",
+      "title": "【2026-12-02】Gray SwanがAI安全性評価を公開、報酬ハック耐性にモデル間の差",
+      "summary": "独立評価ツールで17の安全性指標を追跡。報酬ハック評価ではOpenAIとAnthropicが上位を占めたが、別の攻撃耐性では順位が異なる。",
       "manga_url": "",
       "video_url": ""
     }
@@ -105,18 +105,26 @@
   "topList": [
     {
       "rank": 4,
-      "title": "【2026-12-01】Apple、APやBBCなどとニュース提携、Siri AIの回答に報道と出典リンク"
+      "title": "【2026-12-02】Google、AI検索からの流入分析を拡充、媒体向け機能を強化"
     },
     {
       "rank": 5,
-      "title": "【2026-12-01】OpenAIがAppleを反訴、営業秘密の取得や取引先への圧力を主張"
+      "title": "【2026-12-02】MetaのAI端末「Muse Charm」、299ドルで注文受け付け開始"
     },
     {
       "rank": 6,
-      "title": "【2026-12-01】GoogleとMolecule.one、AIと自動実験室で新たな化学反応を探索"
+      "title": "【2026-12-02】米判事、法廷でAI回答に依存した弁護士を注意し利用指針を改定"
     }
   ],
   "archive": [
+    {
+      "no": "261",
+      "kind": "✨ ラミッカ",
+      "date": "12.01",
+      "img": "news/top1_manga_2026-12-01.png",
+      "title": "【2026-12-01】Anthropic、次期モデルの事前学習を最低6週間延期、安全対策を強化",
+      "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+    },
     {
       "no": "260",
       "kind": "✨ ラミッカ",
