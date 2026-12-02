@@ -1,74 +1,66 @@
 {
-  "dispatchNo": "262",
-  "dateLabel": "2026.12.02",
+  "dispatchNo": "263",
+  "dateLabel": "2026.12.03",
   "top1": {
-    "title": "【2026-12-02】Amazon、初の自社開発オープンウェイトAI「Ergo」を発表",
-    "lead1": "Amazonが、長時間のエージェント作業を想定した初の自社開発オープンウェイトモデルを発表した。",
-    "lead2": "企業の自社基盤で運用できる一方、自社製チップへの最適化が導入のしやすさを左右しそうだ。",
-    "manga_url": "news/top1_manga_2026-12-02.png",
+    "title": "【2026-12-03】Perplexity、自律型AIによる攻撃の阻止を報告",
+    "lead1": "Perplexityが、11月に受けたAI駆動型サイバー攻撃の分析を公開した。",
+    "lead2": "攻撃者はAmazon Bedrockのアカウント奪取を狙ったが、同社は阻止。公開状態の攻撃指令サーバーから詳細を把握した。",
+    "manga_url": "news/top1_manga_2026-12-03.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "source_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-02",
-        "manga_url": "news/top1_manga_2026-12-02_en.png",
-        "manga_sha256": "f86ce655ea5675f5e8d39bfc3c87ca2001b24509ff716db9aa825d57348d1aed",
+        "date": "2026-12-03",
+        "manga_url": "news/top1_manga_2026-12-03_en.png",
+        "manga_sha256": "91b235e0c46077cdf877fb3f30a960f6affc88e540e90c50d22d3ec443d7869d",
         "top10": [
           {
             "rank": 1,
-            "title": "【2026-12-02】Amazon announces Ergo, its first in-house open-weight AI",
-            "summary": "Amazon announced a model designed for long-running agent tasks. Companies can run it on their own infrastructure, while its optimization for Amazon's proprietary chips presents a deployment consideration.",
+            "title": "[2026-12-03] Perplexity reports thwarting an autonomous AI attack",
+            "summary": "Perplexity published an analysis of an AI-driven attack in November. The attackers sought to take over Amazon Bedrock accounts, but the company thwarted the attempt.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-            "published_date": "2026-12-02"
+            "source_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+            "published_date": "2026-12-03"
           },
           {
             "rank": 2,
-            "title": "【2026-12-02】NVIDIA CEO Huang defends AI chip sales policy toward China in congressional testimony",
-            "summary": "CEO Huang argued for the importance of continuing sales to China within national security restrictions. He affirmed compliance with export controls and argued that excessive restrictions would benefit Chinese companies.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-            "published_date": "2026-12-02"
+            "title": "[2026-12-03] Google releases Gemini 4 Live with faster responses and proactive video alerts",
+            "summary": "Google released Gemini 4 Live. It says responses are three times as fast as the previous generation and is also offering developers a feature that proactively alerts them to changes in live video.",
+            "source": "The Verge",
+            "source_url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+            "published_date": "2026-12-03"
           },
           {
             "rank": 3,
-            "title": "【2026-12-02】Gray Swan releases AI safety evaluations, showing differences in models' resistance to reward hacking",
-            "summary": "An independent evaluation tool tracks 17 safety metrics. OpenAI and Anthropic took the top spots in reward-hacking evaluations, but rankings differed in evaluations of resistance to other attacks.",
+            "title": "[2026-12-03] [Analysis] Nvidia CEO Huang questioned in U.S. Congress over AI chips reaching China",
+            "summary": "TechCrunch analyzed CEO Huang's closed-door congressional testimony. The issues included AI chips reaching China and the company's handling of customer vetting, with lawmakers criticizing his explanations.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-            "published_date": "2026-12-02"
+            "source_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+            "published_date": "2026-12-03"
           },
           {
             "rank": 4,
-            "title": "【2026-12-02】Google expands analytics for traffic from AI search, strengthens publisher features",
-            "summary": "Google is providing metrics such as AI search clicks and click-through rates in Search Console. It is also renaming its preferred-publisher selection feature Favorites and expanding its scope.",
+            "title": "[2026-12-03] Instagram makes unlabeled photorealistic AI content ineligible for recommendations",
+            "summary": "Instagram will restrict recommendations of photorealistic content that is not explicitly labeled as AI-generated. Recommendation eligibility can be restored by adding a label or appealing, while minor edits and similar changes are exempt.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-            "published_date": "2026-12-02"
+            "source_url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+            "published_date": "2026-12-03"
           },
           {
             "rank": 5,
-            "title": "【2026-12-02】Meta opens orders for its Muse Charm AI device at $299",
-            "summary": "Meta announced the price and opening of orders for its compact AI device with a screen. It supports iPhone and Android and includes 12 months of Verizon 5G connectivity.",
-            "source": "The Verge",
-            "source_url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-            "published_date": "2026-12-02"
-          },
-          {
-            "rank": 6,
-            "title": "【2026-12-02】U.S. judge admonishes lawyer for relying on AI answers in court, revises usage guidelines",
-            "summary": "A U.S. federal judge raised concerns about reliance on AI during oral arguments and revised the guidelines for the judge's own courtroom. The ruling was not based on the use of AI, and the judge does not plan to sanction the lawyer.",
+            "title": "[2026-12-03] [Interview] Sonar CEO says AI development still requires human verification and judgment",
+            "summary": "In an interview, Sonar CEO Shaukat said that even as AI code generation advances, humans remain necessary to verify large-scale code, define requirements and provide appropriate context.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-            "published_date": "2026-12-02"
+            "source_url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+            "published_date": "2026-12-03"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "963167d5a5feb81c65cd276f2dab92b08d12c7203a9df65860cc046aa10470f5"
+        "source_manga_sha256": "efbcc720b7f40f976779be97a5621dcca31f1f68c750fcafcd37e1820e04e7c4"
       }
     },
-    "media_updated_at": "2026-12-02"
+    "media_updated_at": "2026-12-03"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -80,24 +72,23 @@
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
   "breaking": [
-    "【2026-12-02】NVIDIAの黄CEO、議会証言で対中AIチップ販売方針を擁護",
-    "【2026-12-02】Gray SwanがAI安全性評価を公開、報酬ハック耐性にモデル間の差",
-    "【2026-12-02】Google、AI検索からの流入分析を拡充、媒体向け機能を強化",
-    "【2026-12-02】MetaのAI端末「Muse Charm」、299ドルで注文受け付け開始",
-    "【2026-12-02】米判事、法廷でAI回答に依存した弁護士を注意し利用指針を改定"
+    "【2026-12-03】GoogleがGemini 4 Liveを公開、応答高速化と映像への先回り通知",
+    "【2026-12-03】【解説】Nvidiaの黄CEO、米議会でAI半導体の中国流出を追及される",
+    "【2026-12-03】Instagram、未表示の写実的AIコンテンツをおすすめ対象外に",
+    "【2026-12-03】【インタビュー】Sonar CEO、AI開発にも人間による検証と判断が必要と指摘"
   ],
   "topCards": [
     {
       "rank": 2,
-      "title": "【2026-12-02】NVIDIAの黄CEO、議会証言で対中AIチップ販売方針を擁護",
-      "summary": "黄CEOは安全保障上の制限内で対中販売を続ける意義を主張。輸出規制順守を表明し、過度な制限は中国企業を利すると訴えた。",
+      "title": "【2026-12-03】GoogleがGemini 4 Liveを公開、応答高速化と映像への先回り通知",
+      "summary": "GoogleはGemini 4 Liveを公開。応答速度は前世代の3倍と説明し、開発者向けにライブ映像の変化を自発的に知らせる機能も提供する。",
       "manga_url": "",
       "video_url": ""
     },
     {
       "rank": 3,
-      "title": "【2026-12-02】Gray SwanがAI安全性評価を公開、報酬ハック耐性にモデル間の差",
-      "summary": "独立評価ツールで17の安全性指標を追跡。報酬ハック評価ではOpenAIとAnthropicが上位を占めたが、別の攻撃耐性では順位が異なる。",
+      "title": "【2026-12-03】【解説】Nvidiaの黄CEO、米議会でAI半導体の中国流出を追及される",
+      "summary": "TechCrunchが黄CEOの非公開議会証言を解説。AI半導体の中国流出や顧客調査への対応が争点となり、議会側は説明を批判した。",
       "manga_url": "",
       "video_url": ""
     }
@@ -105,18 +96,22 @@
   "topList": [
     {
       "rank": 4,
-      "title": "【2026-12-02】Google、AI検索からの流入分析を拡充、媒体向け機能を強化"
+      "title": "【2026-12-03】Instagram、未表示の写実的AIコンテンツをおすすめ対象外に"
     },
     {
       "rank": 5,
-      "title": "【2026-12-02】MetaのAI端末「Muse Charm」、299ドルで注文受け付け開始"
-    },
-    {
-      "rank": 6,
-      "title": "【2026-12-02】米判事、法廷でAI回答に依存した弁護士を注意し利用指針を改定"
+      "title": "【2026-12-03】【インタビュー】Sonar CEO、AI開発にも人間による検証と判断が必要と指摘"
     }
   ],
   "archive": [
+    {
+      "no": "262",
+      "kind": "✨ ラミッカ",
+      "date": "12.02",
+      "img": "news/top1_manga_2026-12-02.png",
+      "title": "【2026-12-02】Amazon、初の自社開発オープンウェイトAI「Ergo」を発表",
+      "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
     {
       "no": "261",
       "kind": "✨ ラミッカ",

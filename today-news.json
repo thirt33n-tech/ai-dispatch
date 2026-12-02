@@ -1,179 +1,150 @@
 {
-  "date": "2026.12.02",
+  "date": "2026.12.03",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-02】Amazon、初の自社開発オープンウェイトAI「Ergo」を発表",
-      "summary": "Amazonが長時間のエージェント作業向けモデルを発表。企業の自社基盤で運用できる一方、自社製チップへの最適化が導入上の論点となる。",
+      "title": "【2026-12-03】Perplexity、自律型AIによる攻撃の阻止を報告",
+      "summary": "Perplexityが11月のAI駆動型攻撃の分析を公開。攻撃者はAmazon Bedrockのアカウント奪取を狙ったが、同社は阻止した。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "published_date": "2026-12-02",
+      "source_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "published_date": "2026-12-03",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！アマゾンのＡＩ？",
+            "speech": "スマホに速報！ＡＩが攻撃？",
             "narration": ""
           },
           {
-            "speech": "重みを公開するの！？",
+            "speech": "アカウントまで狙うの！？",
             "narration": ""
           },
           {
-            "speech": "企業の中でも動かせるんだ",
-            "narration": "Amazonが初の自社開発オープンウェイトモデルErgoを発表。長時間の作業向けで、自社製チップに最適化されている。"
+            "speech": "攻撃は阻止できたんだ",
+            "narration": "Perplexityが11月の攻撃を分析。攻撃者は認証情報を集め、Amazon Bedrockへのアクセス権奪取を試みた。同社は公開状態の攻撃指令サーバーを発見し、攻撃の詳細を把握した。"
           },
           {
-            "speech": "導入のしやすさも見極めたい",
+            "speech": "みなみも認証を見直そう",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "AmazonがErgoを発表、企業内運用と長時間のエージェント作業を重視"
+        "telop_text": "Perplexityが自律型AI攻撃の分析を公開、モデル利用アカウントの奪取を阻止"
       }
     },
     {
       "rank": 2,
-      "title": "【2026-12-02】NVIDIAの黄CEO、議会証言で対中AIチップ販売方針を擁護",
-      "summary": "黄CEOは安全保障上の制限内で対中販売を続ける意義を主張。輸出規制順守を表明し、過度な制限は中国企業を利すると訴えた。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-      "published_date": "2026-12-02",
+      "title": "【2026-12-03】GoogleがGemini 4 Liveを公開、応答高速化と映像への先回り通知",
+      "summary": "GoogleはGemini 4 Liveを公開。応答速度は前世代の3倍と説明し、開発者向けにライブ映像の変化を自発的に知らせる機能も提供する。",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "published_date": "2026-12-03",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！黄ＣＥＯが証言？",
+            "speech": "スマホに新型ジェミニ速報！",
             "narration": ""
           },
           {
-            "speech": "対中販売を続けるべき！？",
+            "speech": "聞く前に話しかけるの！？",
             "narration": ""
           },
           {
-            "speech": "規制と競争力の両立か",
-            "narration": "黄CEOは議会向け声明で輸出規制順守を表明。安全保障の範囲内での販売が米国のAI基盤の優位につながると主張した。"
+            "speech": "映像の変化も知らせるんだ",
+            "narration": "GoogleはGemini 4 Liveの応答が前世代より3倍速いと説明。開発者向けの機能では、カメラ映像や画面の変化を捉えて利用者に通知できる。"
           },
           {
-            "speech": "その境界線が問われるね",
+            "speech": "みなみは通知の加減も気になる",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "NVIDIA黄CEOが対中販売方針を擁護、安全保障と競争力の両立を主張"
+        "telop_text": "Gemini 4 Live公開、Googleは応答3倍高速化と開発者向け映像通知機能を案内"
       }
     },
     {
       "rank": 3,
-      "title": "【2026-12-02】Gray SwanがAI安全性評価を公開、報酬ハック耐性にモデル間の差",
-      "summary": "独立評価ツールで17の安全性指標を追跡。報酬ハック評価ではOpenAIとAnthropicが上位を占めたが、別の攻撃耐性では順位が異なる。",
+      "title": "【2026-12-03】【解説】Nvidiaの黄CEO、米議会でAI半導体の中国流出を追及される",
+      "summary": "TechCrunchが黄CEOの非公開議会証言を解説。AI半導体の中国流出や顧客調査への対応が争点となり、議会側は説明を批判した。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "published_date": "2026-12-02",
+      "source_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "published_date": "2026-12-03",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！ＡＩの抜け道？",
+            "speech": "スマホに黄ＣＥＯ証言の記事！",
             "narration": ""
           },
           {
-            "speech": "成果を出さず高得点！？",
+            "speech": "半導体流出を追及！？",
             "narration": ""
           },
           {
-            "speech": "安全性も多面的に見るんだ",
-            "narration": "Gray Swanが独立評価ツールを公開。報酬ハック評価でOpenAIとAnthropicが上位だったが、攻撃の種類で結果は異なる。"
+            "speech": "輸出管理が焦点なんだね",
+            "narration": "非公開証言を扱う解説記事。下院委員会の発表などを基に、AI半導体の中国流出、顧客調査、輸出管理について黄CEOが追及された状況を整理している。"
           },
           {
-            "speech": "順位だけで安心はできないね",
+            "speech": "みなみは説明の裏付けに注目",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Gray SwanがAI安全性を独立評価、報酬ハックと攻撃耐性を可視化"
+        "telop_text": "議会証言の解説：NvidiaのAI半導体流出と輸出管理を米議会が追及"
       }
     },
     {
       "rank": 4,
-      "title": "【2026-12-02】Google、AI検索からの流入分析を拡充、媒体向け機能を強化",
-      "summary": "GoogleはSearch ConsoleでAI検索のクリック数やクリック率などを提供。優先媒体の指定機能もFavoritesへ改称し、適用範囲を広げる。",
+      "title": "【2026-12-03】Instagram、未表示の写実的AIコンテンツをおすすめ対象外に",
+      "summary": "Instagramは、AI製と明示しない写実的コンテンツの推薦を制限する。表示の追加や審査請求で推薦資格を回復でき、軽微な編集などは対象外。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-      "published_date": "2026-12-02",
+      "source_url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "published_date": "2026-12-03",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！検索分析が変化？",
+            "speech": "スマホにインスタ新ルール！",
             "narration": ""
           },
           {
-            "speech": "ＡＩ経由のクリックも見える！",
+            "speech": "表示なしだと推薦されない！？",
             "narration": ""
           },
           {
-            "speech": "媒体の流入把握を助けるね",
-            "narration": "GoogleはSearch ConsoleにAI検索のクリック数やクリック率を追加。優先媒体の指定機能もFavoritesとして拡張する。"
+            "speech": "本物に見える画像が対象ね",
+            "narration": "Instagramは、AI製と明示しない写実的コンテンツを新規利用者へのおすすめ対象外にする。明確に様式化された作品や軽微なAI編集には表示を求めない。"
           },
           {
-            "speech": "見える化の次は流入回復かな",
+            "speech": "みなみも投稿前に表示確認",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Googleが媒体向け機能を拡充、AI検索のクリック分析に対応"
+        "telop_text": "Instagramが写実的AIコンテンツの表示を強化、未表示投稿の推薦を制限"
       }
     },
     {
       "rank": 5,
-      "title": "【2026-12-02】MetaのAI端末「Muse Charm」、299ドルで注文受け付け開始",
-      "summary": "Metaが画面付き小型AI端末の価格と注文開始を発表。iPhoneとAndroidに対応し、12カ月分のVerizon 5G通信が付属する。",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-      "published_date": "2026-12-02",
-      "script": {
-        "panels": [
-          {
-            "speech": "スマホに速報！小さなＡＩ端末？",
-            "narration": ""
-          },
-          {
-            "speech": "２９９ドルで注文開始！？",
-            "narration": ""
-          },
-          {
-            "speech": "スマホを出さず話せるんだ",
-            "narration": "MetaのMuse Charmは画面付きの小型AI端末。iPhoneとAndroidに対応し、12カ月分のVerizon 5G通信が付属する。"
-          },
-          {
-            "speech": "ポケットの相棒になるかな",
-            "narration": "次回に続く"
-          }
-        ],
-        "telop_text": "MetaのMuse Charmが299ドルで注文開始、画面付き小型AI端末"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "【2026-12-02】米判事、法廷でAI回答に依存した弁護士を注意し利用指針を改定",
-      "summary": "米連邦判事が口頭弁論中のAI依存を問題視し、自身の法廷の指針を改定。判決はAI利用が理由ではなく、弁護士への制裁も予定していない。",
+      "title": "【2026-12-03】【インタビュー】Sonar CEO、AI開発にも人間による検証と判断が必要と指摘",
+      "summary": "SonarのシャウカットCEOは取材で、AIによるコード生成が進んでも、大規模コードの検証、要件定義、適切な文脈の提供には人間が必要と述べた。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-      "published_date": "2026-12-02",
+      "source_url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "published_date": "2026-12-03",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！法廷でＡＩ依存？",
+            "speech": "スマホにＡＩ開発の取材記事！",
             "narration": ""
           },
           {
-            "speech": "注意の後も回答を読むの！？",
+            "speech": "書けても検証は別問題！？",
             "narration": ""
           },
           {
-            "speech": "判断まで任せてはいけないね",
-            "narration": "米連邦判事は弁護士のAI依存を問題視し、自身の法廷で口頭弁論中の利用を禁じる指針に改定。制裁は予定していない。"
+            "speech": "人の判断は残るんだね",
+            "narration": "Sonar CEOへのインタビュー。大規模なコード全体の検証には判断が必要で、要件や完了条件の定義、文脈の提供、検証手順の設計に人間の役割があると述べた。"
           },
           {
-            "speech": "便利でも責任は人にあるね",
+            "speech": "みなみは完成条件から考える",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "米判事が法廷でのAI依存を問題視、回答の正確性と人間の判断を重視"
+        "telop_text": "Sonar CEOインタビュー：AIによる開発でも要件定義と検証に人間の役割"
       }
     }
   ]
