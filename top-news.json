@@ -1,66 +1,90 @@
 {
-  "dispatchNo": "263",
-  "dateLabel": "2026.12.03",
+  "dispatchNo": "264",
+  "dateLabel": "2026.12.04",
   "top1": {
-    "title": "【2026-12-03】Perplexity、自律型AIによる攻撃の阻止を報告",
-    "lead1": "Perplexityが、11月に受けたAI駆動型サイバー攻撃の分析を公開した。",
-    "lead2": "攻撃者はAmazon Bedrockのアカウント奪取を狙ったが、同社は阻止。公開状態の攻撃指令サーバーから詳細を把握した。",
-    "manga_url": "news/top1_manga_2026-12-03.png",
+    "title": "【2026-12-04】Nvidiaの黄CEO、AI半導体の対中流出を巡り米上院で証言",
+    "lead1": "Nvidiaの黄CEOが米上院で証言し、AI半導体の対中流出を巡る追及に対して供給網の追跡の難しさを説明した。",
+    "lead2": "米国外のネオクラウド顧客には監視ソフトの利用を義務付ける方針。流出防止策の実効性と官民連携が焦点となる。",
+    "manga_url": "news/top1_manga_2026-12-04.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+    "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-03",
-        "manga_url": "news/top1_manga_2026-12-03_en.png",
-        "manga_sha256": "91b235e0c46077cdf877fb3f30a960f6affc88e540e90c50d22d3ec443d7869d",
+        "date": "2026-12-04",
+        "manga_url": "news/top1_manga_2026-12-04_en.png",
+        "manga_sha256": "4d5016d3916b4809da3bfeeeec6b06f2cffb123250c9d8102549c3c03990154d",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-03] Perplexity reports thwarting an autonomous AI attack",
-            "summary": "Perplexity published an analysis of an AI-driven attack in November. The attackers sought to take over Amazon Bedrock accounts, but the company thwarted the attempt.",
+            "title": "[2026-12-04] Nvidia CEO Huang testifies before U.S. Senate over AI chips reaching China",
+            "summary": "Huang explained that the complexity of supply chains makes chips difficult to track. He outlined plans to require neocloud customers outside the United States to use monitoring software.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-            "published_date": "2026-12-03"
+            "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+            "published_date": "2026-12-04"
           },
           {
             "rank": 2,
-            "title": "[2026-12-03] Google releases Gemini 4 Live with faster responses and proactive video alerts",
-            "summary": "Google released Gemini 4 Live. It says responses are three times as fast as the previous generation and is also offering developers a feature that proactively alerts them to changes in live video.",
+            "title": "[2026-12-04] Bitcoin falls to about $52,000 amid AI-related cryptographic security concerns",
+            "summary": "Bitcoin reportedly fell to about $52,000 following warnings about AI-related cryptographic security and statements supporting a transition to post-quantum cryptography.",
             "source": "The Verge",
-            "source_url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-            "published_date": "2026-12-03"
+            "source_url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+            "published_date": "2026-12-04"
           },
           {
             "rank": 3,
-            "title": "[2026-12-03] [Analysis] Nvidia CEO Huang questioned in U.S. Congress over AI chips reaching China",
-            "summary": "TechCrunch analyzed CEO Huang's closed-door congressional testimony. The issues included AI chips reaching China and the company's handling of customer vetting, with lawmakers criticizing his explanations.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-            "published_date": "2026-12-03"
+            "title": "[2026-12-04] Amazon requires prior approval for sales of children's AI toys",
+            "summary": "Amazon introduced prior approval and additional safety and privacy requirements for AI toys after an investigation identified inappropriate and dangerous responses.",
+            "source": "The Verge",
+            "source_url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+            "published_date": "2026-12-04"
           },
           {
             "rank": 4,
-            "title": "[2026-12-03] Instagram makes unlabeled photorealistic AI content ineligible for recommendations",
-            "summary": "Instagram will restrict recommendations of photorealistic content that is not explicitly labeled as AI-generated. Recommendation eligibility can be restored by adding a label or appealing, while minor edits and similar changes are exempt.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-            "published_date": "2026-12-03"
+            "title": "[2026-12-04] Google announces Pillowfort, an experimental tool for co-creating games with AI",
+            "summary": "Google announced an experimental tool that uses the Gemini 4 family of models to create and share 2D and 3D games. It will be available to people aged 18 and over in eligible countries, including Japan.",
+            "source": "The Verge",
+            "source_url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+            "published_date": "2026-12-04"
           },
           {
             "rank": 5,
-            "title": "[2026-12-03] [Interview] Sonar CEO says AI development still requires human verification and judgment",
-            "summary": "In an interview, Sonar CEO Shaukat said that even as AI code generation advances, humans remain necessary to verify large-scale code, define requirements and provide appropriate context.",
+            "title": "[2026-12-04] AI security company Aikido raises $370 million at a $4 billion valuation",
+            "summary": "Aikido Security raised $370 million in a Series C round. The company provides AI-powered vulnerability detection and remediation, and its valuation is four times its January level.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-            "published_date": "2026-12-03"
+            "source_url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+            "published_date": "2026-12-04"
+          },
+          {
+            "rank": 6,
+            "title": "[2026-12-04] Analysis: Resilient GPU rental prices show no collapse in demand for AI computing",
+            "summary": "TechCrunch analyzed the GPU rental market. It noted that while prices remain resilient, caution is warranted regarding slowing growth in AI spending and potential future oversupply.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+            "published_date": "2026-12-04"
+          },
+          {
+            "rank": 7,
+            "title": "[2026-12-04] Dew browser with an AI agent emerges as an Arc alternative",
+            "summary": "Alongside workspaces and split views, Dew includes AI that assists with research and browser actions. It currently supports Macs with Apple Silicon.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+            "published_date": "2026-12-04"
+          },
+          {
+            "rank": 8,
+            "title": "[2026-12-04] AI-generated LinkedIn posts remain prevalent in detection company's study",
+            "summary": "GPTZero classified 41% of posts in October as AI-generated. LinkedIn says it has reduced views of low-quality AI posts; the two measures are different.",
+            "source": "The Verge",
+            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+            "published_date": "2026-12-04"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "efbcc720b7f40f976779be97a5621dcca31f1f68c750fcafcd37e1820e04e7c4"
+        "source_manga_sha256": "46665420d2f4810cfe0c49aa82481899a947218c91ca2e7aae5b2f76fa359c6f"
       }
     },
-    "media_updated_at": "2026-12-03"
+    "media_updated_at": "2026-12-04"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -72,23 +96,26 @@
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
   "breaking": [
-    "【2026-12-03】GoogleがGemini 4 Liveを公開、応答高速化と映像への先回り通知",
-    "【2026-12-03】【解説】Nvidiaの黄CEO、米議会でAI半導体の中国流出を追及される",
-    "【2026-12-03】Instagram、未表示の写実的AIコンテンツをおすすめ対象外に",
-    "【2026-12-03】【インタビュー】Sonar CEO、AI開発にも人間による検証と判断が必要と指摘"
+    "【2026-12-04】AI関連の暗号安全性懸念でビットコイン下落、約5万2000ドルに",
+    "【2026-12-04】Amazon、子ども向けAI玩具の販売を事前承認制に",
+    "【2026-12-04】Google、AIとゲームを共同制作する実験ツール「Pillowfort」を発表",
+    "【2026-12-04】AIセキュリティのAikido、3億7000万ドル調達で評価額40億ドルに",
+    "【2026-12-04】【分析】GPUレンタル価格は底堅く、AI計算需要の崩壊示さず",
+    "【2026-12-04】AIエージェント搭載ブラウザー「Dew」、Arc代替として登場",
+    "【2026-12-04】LinkedInのAI生成投稿、検出企業の調査で高水準続く"
   ],
   "topCards": [
     {
       "rank": 2,
-      "title": "【2026-12-03】GoogleがGemini 4 Liveを公開、応答高速化と映像への先回り通知",
-      "summary": "GoogleはGemini 4 Liveを公開。応答速度は前世代の3倍と説明し、開発者向けにライブ映像の変化を自発的に知らせる機能も提供する。",
+      "title": "【2026-12-04】AI関連の暗号安全性懸念でビットコイン下落、約5万2000ドルに",
+      "summary": "AIに関わる暗号安全性の警告と耐量子暗号への移行支持表明を受け、ビットコインが約5万2000ドルに下落したと報じられた。",
       "manga_url": "",
       "video_url": ""
     },
     {
       "rank": 3,
-      "title": "【2026-12-03】【解説】Nvidiaの黄CEO、米議会でAI半導体の中国流出を追及される",
-      "summary": "TechCrunchが黄CEOの非公開議会証言を解説。AI半導体の中国流出や顧客調査への対応が争点となり、議会側は説明を批判した。",
+      "title": "【2026-12-04】Amazon、子ども向けAI玩具の販売を事前承認制に",
+      "summary": "不適切・危険な応答が調査で指摘されたAI玩具について、Amazonが事前承認と追加の安全・プライバシー要件を導入した。",
       "manga_url": "",
       "video_url": ""
     }
@@ -96,14 +123,34 @@
   "topList": [
     {
       "rank": 4,
-      "title": "【2026-12-03】Instagram、未表示の写実的AIコンテンツをおすすめ対象外に"
+      "title": "【2026-12-04】Google、AIとゲームを共同制作する実験ツール「Pillowfort」を発表"
     },
     {
       "rank": 5,
-      "title": "【2026-12-03】【インタビュー】Sonar CEO、AI開発にも人間による検証と判断が必要と指摘"
+      "title": "【2026-12-04】AIセキュリティのAikido、3億7000万ドル調達で評価額40億ドルに"
+    },
+    {
+      "rank": 6,
+      "title": "【2026-12-04】【分析】GPUレンタル価格は底堅く、AI計算需要の崩壊示さず"
+    },
+    {
+      "rank": 7,
+      "title": "【2026-12-04】AIエージェント搭載ブラウザー「Dew」、Arc代替として登場"
+    },
+    {
+      "rank": 8,
+      "title": "【2026-12-04】LinkedInのAI生成投稿、検出企業の調査で高水準続く"
     }
   ],
   "archive": [
+    {
+      "no": "263",
+      "kind": "✨ ラミッカ",
+      "date": "12.03",
+      "img": "news/top1_manga_2026-12-03.png",
+      "title": "【2026-12-03】Perplexity、自律型AIによる攻撃の阻止を報告",
+      "source_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+    },
     {
       "no": "262",
       "kind": "✨ ラミッカ",
