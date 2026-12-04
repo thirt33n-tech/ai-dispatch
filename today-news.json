@@ -1,237 +1,34 @@
 {
-  "date": "2026.12.04",
+  "date": "2026.12.05",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-04】Nvidiaの黄CEO、AI半導体の対中流出を巡り米上院で証言",
-      "summary": "黄CEOは供給網の複雑さで半導体の追跡が難しいと説明。米国外のネオクラウド顧客に監視ソフトの利用を義務付ける方針を示した。",
+      "title": "【2026-12-05】【解説】NVIDIAの黄CEO議会証言、AI半導体の中国流出などに疑問残す",
+      "summary": "TechCrunchは、黄CEOの議会証言で中国への半導体流出、売上報告、機密情報へのアクセス資格などの疑問が解消されず、追及が長期化する可能性を指摘した。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "published_date": "2026-12-04",
+      "source_url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "published_date": "2026-12-05",
       "script": {
         "panels": [
           {
-            "speech": "スマホに黄ＣＥＯ証言の速報！",
+            "speech": "スマホに黄ＣＥＯの続報！？",
             "narration": ""
           },
           {
-            "speech": "ＡＩ半導体の行方が問題に！",
+            "speech": "証言で疑問が増えたの！？",
             "narration": ""
           },
           {
-            "speech": "供給網の追跡が課題なんだ",
-            "narration": "黄CEOは米上院で対中流出を巡り証言。米国外のネオクラウド顧客に監視ソフトの利用を義務付けると説明した。"
+            "speech": "半導体の行き先が焦点だね",
+            "narration": "TechCrunchの解説は、中国へのAI半導体流出や売上報告などに疑問が残り、議会の追及が長期化する可能性を指摘。"
           },
           {
-            "speech": "みなみは実効性に注目する",
+            "speech": "みなみは説明の続きに注目",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Nvidiaの黄CEOが米上院で証言、AI半導体の流出防止と追跡体制が焦点"
-      }
-    },
-    {
-      "rank": 2,
-      "title": "【2026-12-04】AI関連の暗号安全性懸念でビットコイン下落、約5万2000ドルに",
-      "summary": "AIに関わる暗号安全性の警告と耐量子暗号への移行支持表明を受け、ビットコインが約5万2000ドルに下落したと報じられた。",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-      "published_date": "2026-12-04",
-      "script": {
-        "panels": [
-          {
-            "speech": "スマホにビットコイン急落！",
-            "narration": ""
-          },
-          {
-            "speech": "暗号への不安が市場まで！",
-            "narration": ""
-          },
-          {
-            "speech": "技術の詳細は未公表なんだ",
-            "narration": "AI関連の暗号安全性への警告と企業各社の耐量子暗号移行支持を背景に、ビットコインが約5万2000ドルに下落したと報じられた。"
-          },
-          {
-            "speech": "不安と確認済み事実は別だね",
-            "narration": "次回に続く"
-          }
-        ],
-        "telop_text": "暗号安全性への懸念でビットコイン下落、技術的な詳細は未公表"
-      }
-    },
-    {
-      "rank": 3,
-      "title": "【2026-12-04】Amazon、子ども向けAI玩具の販売を事前承認制に",
-      "summary": "不適切・危険な応答が調査で指摘されたAI玩具について、Amazonが事前承認と追加の安全・プライバシー要件を導入した。",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-      "published_date": "2026-12-04",
-      "script": {
-        "panels": [
-          {
-            "speech": "スマホにＡＩ玩具の販売対策！",
-            "narration": ""
-          },
-          {
-            "speech": "子どもに危険な応答だって！",
-            "narration": ""
-          },
-          {
-            "speech": "販売前の承認が必要になる",
-            "narration": "AmazonはAI玩具に事前承認と追加の安全・プライバシー要件を導入。子ども向けの未承認製品の多くを削除する作業も進めている。"
-          },
-          {
-            "speech": "楽しさより先に安全確認だね",
-            "narration": "次回に続く"
-          }
-        ],
-        "telop_text": "AmazonがAI玩具の販売審査を強化、子どもの安全とデータ保護を要求"
-      }
-    },
-    {
-      "rank": 4,
-      "title": "【2026-12-04】Google、AIとゲームを共同制作する実験ツール「Pillowfort」を発表",
-      "summary": "Gemini 4系を使い2D・3Dゲームを制作・共有できる実験ツールを発表。日本を含む対象国の18歳以上に提供する。",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "published_date": "2026-12-04",
-      "script": {
-        "panels": [
-          {
-            "speech": "スマホにグーグルの制作速報！",
-            "narration": ""
-          },
-          {
-            "speech": "ＡＩとゲームを作れるの！",
-            "narration": ""
-          },
-          {
-            "speech": "画面に描いて修正もできる",
-            "narration": "実験ツールPillowfortはGemini 4系を活用。2D・3Dゲームの制作や共有に対応し、日本を含む対象国の18歳以上に提供する。"
-          },
-          {
-            "speech": "みなみの落書きも冒険になる？",
-            "narration": "次回おたのしみに"
-          }
-        ],
-        "telop_text": "GoogleがPillowfortを発表、AIとの対話や画面への描き込みでゲーム制作"
-      }
-    },
-    {
-      "rank": 5,
-      "title": "【2026-12-04】AIセキュリティのAikido、3億7000万ドル調達で評価額40億ドルに",
-      "summary": "Aikido SecurityがシリーズCで3億7000万ドルを調達。AIによる脆弱性検知・修復を提供し、評価額は1月の4倍となった。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "published_date": "2026-12-04",
-      "script": {
-        "panels": [
-          {
-            "speech": "スマホにアイキドの調達速報！",
-            "narration": ""
-          },
-          {
-            "speech": "評価額が４０億ドルに！",
-            "narration": ""
-          },
-          {
-            "speech": "脆弱性の修復を速めるＡＩだ",
-            "narration": "Aikido Securityが3億7000万ドルを調達。コードやクラウドの脆弱性を検知・修復する統合基盤を提供し、事業拡大を目指す。"
-          },
-          {
-            "speech": "発見だけでなく直す速さだね",
-            "narration": "次回に続く"
-          }
-        ],
-        "telop_text": "Aikido Securityが3億7000万ドル調達、AIによる脆弱性修復の拡大へ"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "【2026-12-04】【分析】GPUレンタル価格は底堅く、AI計算需要の崩壊示さず",
-      "summary": "TechCrunchがGPUレンタル市場を分析。価格は底堅い一方、AI支出の伸び鈍化や将来の供給過剰には留保が必要と指摘した。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "published_date": "2026-12-04",
-      "script": {
-        "panels": [
-          {
-            "speech": "スマホにＧＰＵ市場の分析！",
-            "narration": ""
-          },
-          {
-            "speech": "レンタル価格は底堅いの！",
-            "narration": ""
-          },
-          {
-            "speech": "でも将来まで安心ではない",
-            "narration": "複数の価格指標はAI計算需要の急減を示していない。一方、記事はAI支出の伸び鈍化や供給過剰、利用者の採算悪化にも注意を促す。"
-          },
-          {
-            "speech": "みなみは需要と採算を見たい",
-            "narration": "次回に続く"
-          }
-        ],
-        "telop_text": "市場分析：GPU価格は底堅いが、AI支出の鈍化と将来の供給過剰には注意"
-      }
-    },
-    {
-      "rank": 7,
-      "title": "【2026-12-04】AIエージェント搭載ブラウザー「Dew」、Arc代替として登場",
-      "summary": "Dewはワークスペースや分割表示に加え、調査・操作を支援するAIを搭載。現時点ではApple Silicon搭載Macに対応する。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "published_date": "2026-12-04",
-      "script": {
-        "panels": [
-          {
-            "speech": "スマホに新ブラウザーの記事！",
-            "narration": ""
-          },
-          {
-            "speech": "ＤｅｗはＡＩが操作も支援！",
-            "narration": ""
-          },
-          {
-            "speech": "タブ整理や調査も任せられる",
-            "narration": "Dewはワークスペースや分割表示にAIエージェントを組み合わせる。現時点ではApple Silicon搭載Mac向けで、AI機能は無効化も可能。"
-          },
-          {
-            "speech": "整理上手な相棒になるかな",
-            "narration": "次回おたのしみに"
-          }
-        ],
-        "telop_text": "DewがAIエージェントとタブ管理を統合、Arc代替を目指す新ブラウザー"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "【2026-12-04】LinkedInのAI生成投稿、検出企業の調査で高水準続く",
-      "summary": "GPTZeroは10月の投稿の41％をAI生成と判定。LinkedInは低品質AI投稿の閲覧を減らしたと説明しており、指標は異なる。",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-      "published_date": "2026-12-04",
-      "script": {
-        "panels": [
-          {
-            "speech": "スマホに投稿のＡＩ調査！",
-            "narration": ""
-          },
-          {
-            "speech": "判定では１０月も４１％！",
-            "narration": ""
-          },
-          {
-            "speech": "投稿比率と閲覧数は違うね",
-            "narration": "GPTZeroは拡張機能利用者が閲覧した投稿の41％をAI生成と判定。LinkedInは低品質AI投稿の閲覧削減を説明しており、測定対象は異なる。"
-          },
-          {
-            "speech": "みなみは数字の分母も見る",
-            "narration": "次回に続く"
-          }
-        ],
-        "telop_text": "LinkedInのAI投稿は検出調査で高水準、投稿比率と閲覧削減の違いに注意"
+        "telop_text": "NVIDIA黄CEOの議会証言を解説：中国へのAI半導体流出などに疑問、追及長期化の可能性"
       }
     }
   ]
