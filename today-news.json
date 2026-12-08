@@ -1,150 +1,266 @@
 {
-  "date": "2026.12.08",
+  "date": "2026.12.09",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-08】Nvidia・Microsoft・OpenAIなど、AIエージェントの相互運用へ協力",
-      "summary": "OpenAI、Nvidia、Microsoft、Notionが、異なるAIエージェント間でスキルや指示などを共有できる標準の採用・拡張に取り組む。",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "published_date": "2026-12-08",
+      "title": "【2026-12-09】Anthropic、Claudeによる主要暗号の脆弱性研究を禁止",
+      "summary": "Anthropicは主要暗号を破る手法の研究にClaudeを使うことを禁止。認証済みの専門家も対象で、正当な数学研究への影響も認めた。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "published_date": "2026-12-09",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！ＡＩが連携？",
+            "speech": "スマホに暗号研究禁止の速報！",
             "narration": ""
           },
           {
-            "speech": "えっ、大手が一緒に動くの！",
+            "speech": "専門家も対象なの！？",
             "narration": ""
           },
           {
-            "speech": "指示やスキルを共有するんだ",
-            "narration": "OpenAI、Nvidia、Microsoft、Notionが相互運用の取り組みを支持。既存標準の採用・拡張と、必要な新標準の共同開発を目指す。"
+            "speech": "暗号を破る研究を制限するんだ",
+            "narration": "Anthropicは主要暗号を破る手法の研究を制限。認証済み専門家も対象で、一部の正当な数学研究も遮断される可能性がある。"
           },
           {
-            "speech": "みなみの引っ越しも楽になる？",
+            "speech": "みなみは研究への影響も追う",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "大手４社がAIエージェントの相互運用を支持、指示やスキルの共有を目指す"
+        "telop_text": "Claudeの暗号研究に新制限、認証済み専門家も対象"
       }
     },
     {
       "rank": 2,
-      "title": "【2026-12-08】学校銃撃事件の訴訟、OpenAIの棄却請求の詳細が公開",
-      "summary": "学校銃撃事件を巡る訴訟で、OpenAIの棄却請求の非墨塗り版が公開。同社は警察への通報義務などを否定し、法的責任を争っている。",
+      "title": "【2026-12-09】Google、画像のレイヤー分解に対応するNano Banana 3を公開",
+      "summary": "Googleが画像生成モデルNano Banana 3を公開。画像のレイヤー分解や個別オブジェクトの編集、透明背景、SVG出力に対応する。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "published_date": "2026-12-08",
+      "source_url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "published_date": "2026-12-09",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報、訴訟の資料が？",
+            "speech": "スマホに画像モデルの速報！",
             "narration": ""
           },
           {
-            "speech": "通報の責任まで争点なの！",
+            "speech": "画像をレイヤーに分けるの！？",
             "narration": ""
           },
           {
-            "speech": "棄却請求の詳細が出たんだね",
-            "narration": "学校銃撃事件を巡り、以前提出された棄却請求の非墨塗り版が公開。OpenAIは通報義務などを否定しており、責任の有無は係争中。"
+            "speech": "変えたい部分だけ編集できる",
+            "narration": "GoogleのNano Banana 3は画像のレイヤー分解や透明背景に対応。ほかの部分に影響させず、物体の色や文字を変更できるという。"
           },
           {
-            "speech": "安全と責任、線引きが重いね",
+            "speech": "みなみは部分修正から試したい",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "OpenAIの棄却請求の詳細が公開、チャットボット企業の法的責任が争点に"
+        "telop_text": "Nano Banana 3公開、画像生成からレイヤー単位の編集へ"
       }
     },
     {
       "rank": 3,
-      "title": "【2026-12-08】Nvidiaと中国当局の非公開合意、AI向け輸出規制との関係に注目",
-      "summary": "NvidiaのMellanox買収時の非公開合意に注目が集まる。記事は、通信技術がDeepSeekのGPU間帯域の不足を補ったと報じている。",
+      "title": "【2026-12-09】米検察、Nvidia製GPUの対中迂回輸出を巡り3人を起訴",
+      "summary": "米検察はMegaspeed向けのGPU迂回輸出を巡る起訴内容を公表。約25億ドルのサーバー機器調達が対象で、Nvidia自体は起訴されていない。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "published_date": "2026-12-08",
+      "source_url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "published_date": "2026-12-09",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報、非公開合意？",
+            "speech": "スマホにＧＰＵ輸出事件の速報！",
             "narration": ""
           },
           {
-            "speech": "通信技術も規制の焦点に！",
+            "speech": "約２５億ドル分の機器！？",
             "narration": ""
           },
           {
-            "speech": "チップ同士の接続が鍵なんだ",
-            "narration": "記事は、Mellanox買収時の対中合意と輸出規制の関係を報道。DeepSeekがInfiniBandでGPU間通信の帯域不足を補ったと説明する。"
+            "speech": "起訴内容と認定事実は別だね",
+            "narration": "米検察は3人が輸出規制に反してMegaspeedへサーバー機器を転売しようとしたと主張。NvidiaとMegaspeedの関係者自体は起訴対象ではない。"
           },
           {
-            "speech": "チップだけ見ても足りないね",
+            "speech": "みなみは流通管理にも注目する",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Nvidiaの非公開合意に注目、AI輸出規制では通信技術も論点に"
+        "telop_text": "Nvidia製GPUの対中迂回輸出疑惑、米検察が3人の起訴内容を公表"
       }
     },
     {
       "rank": 4,
-      "title": "【2026-12-08】InstinctとDoorDashが提携、AIエージェントへのメッセージで注文",
-      "summary": "InstinctがDoorDashとの提携を発表。アカウント連携後、メッセージで飲食物などを注文でき、買い物リストの画像からカートを作る機能も示した。",
+      "title": "【2026-12-09】NYタイムズ、Grokの著作権侵害を主張しSpaceXAIを提訴",
+      "summary": "NYタイムズがSpaceXAIを提訴し、Grokの学習に同紙の著作物を無断使用したと主張。同社は記事時点で訴訟に回答していない。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "published_date": "2026-12-08",
+      "source_url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "published_date": "2026-12-09",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！文章で注文？",
+            "speech": "スマホにＧｒｏｋ提訴の速報！",
             "narration": ""
           },
           {
-            "speech": "買い物リストの画像でも！",
+            "speech": "新聞記事の学習で訴訟！？",
             "narration": ""
           },
           {
-            "speech": "まずアカウントを連携だね",
-            "narration": "InstinctがDoorDashとの提携を発表。メッセージでの注文に加え、招待状の日付や住所、買い物リストの画像を注文に活用すると説明した。"
+            "speech": "無断利用だと新聞側が主張",
+            "narration": "NYタイムズは、SpaceXAIが著作権のある記事をGrokの学習に使ったと主張して提訴。記事時点で同社の回答はなく、侵害認定はされていない。"
           },
           {
-            "speech": "みなみは注文内容も確かめる",
+            "speech": "みなみは双方の主張を追う",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "InstinctとDoorDashが提携、メッセージや画像を使った注文を案内"
+        "telop_text": "NYタイムズがSpaceXAIを提訴、Grokの学習データを巡り争い"
       }
     },
     {
       "rank": 5,
-      "title": "【2026-12-08】Suno、人の関与を示すAI楽曲ラベルを導入へ",
-      "summary": "Sunoは人の関与を示す新ラベルと制作情報の共有機能を計画。複数プロンプトの使用も人の関与と扱うが、配信側が認める保証はない。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "published_date": "2026-12-08",
+      "title": "【2026-12-09】Canva、制作機能を横断するAIエージェントCoraを投入",
+      "summary": "CanvaがAIエージェントCoraを投入。複数形式のデザインを横断制作し、同社によると従来のAIアシスタントより運用費が90％超低い。",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "published_date": "2026-12-09",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報、曲に新ラベル？",
+            "speech": "スマホにＣｏｒａ登場の速報！",
             "narration": ""
           },
           {
-            "speech": "複数の指示でも人の関与！？",
+            "speech": "資料もサイトも一つのＡＩで！？",
             "narration": ""
           },
           {
-            "speech": "配信側が認めるかは別なんだ",
-            "narration": "Sunoは人の関与を示すラベルと制作情報の共有機能を計画。複数プロンプトも関与と扱うが、配信サービスが証拠として受け入れる保証はない。"
+            "speech": "編集できる部品で作るんだ",
+            "narration": "CoraはCanvaのツールを横断して制作し、出力を編集画面でも修正できる。同社は従来版より運用費を90％超削減したと説明する。"
           },
           {
-            "speech": "指示の数だけで測れるかな",
+            "speech": "みなみは仕上げを自分で決める",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Sunoが人の関与を示す楽曲ラベルを計画、配信側の受け入れは未確定"
+        "telop_text": "CanvaのCoraが複数形式の制作を統合、運用コスト削減も掲げる"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "【2026-12-09】Roblox、文章からゲームを作るAIツールBuildを米国で提供",
+      "summary": "Robloxがモバイル向けAIゲーム制作ツールBuildを米国に拡大。文章から基本的なゲームを生成でき、世界展開は来年を予定する。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "published_date": "2026-12-09",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホにＢｕｉｌｄ米国展開！",
+            "narration": ""
+          },
+          {
+            "speech": "文章だけでゲームができる！？",
+            "narration": ""
+          },
+          {
+            "speech": "基本を生成して手直しできる",
+            "narration": "Robloxはモバイル向けBuildを米国で提供開始。文章から基本的なゲームを生成でき、すでに130万人超が利用。世界展開は来年の予定。"
+          },
+          {
+            "speech": "みなみは遊びの工夫で勝負する",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "RobloxのAI制作ツールBuildが米国へ、文章からゲームを生成"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "【2026-12-09】Nothing、会議の録音・AI文字起こしに対応する199ドルのイヤホン",
+      "summary": "NothingがEar（note）を発表。ケースで会議を録音し、アプリで文字起こし・要約ができる。録音の通知機能はあるが、参加者の同意が課題となる。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "published_date": "2026-12-09",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホに録音イヤホンの速報！",
+            "narration": ""
+          },
+          {
+            "speech": "ケースが会議を録音するの！？",
+            "narration": ""
+          },
+          {
+            "speech": "文字起こしも要約もできる",
+            "narration": "Nothingの199ドルのEar（note）はケースで対面会議を録音し、Essentialアプリで文字起こしや要約を作成。録音前の同意確認が重要となる。"
+          },
+          {
+            "speech": "みなみは録る前に確認する",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "Nothingの録音イヤホン、AI議事録を身近にする一方で同意確認が課題"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "【2026-12-09】Nori、献立や買い物を支援する家族向けAIエージェントを開始",
+      "summary": "NoriがSuperNoriを開始。家族の予定や献立を管理し、承認付き購入や電話にも対応する。ハブ利用者から提供し、単体アプリには翌月展開予定。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "published_date": "2026-12-09",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホに家族向けＡＩの速報！",
+            "narration": ""
+          },
+          {
+            "speech": "献立から買い物まで手伝う！？",
+            "narration": ""
+          },
+          {
+            "speech": "家族で共有する文脈が鍵だね",
+            "narration": "SuperNoriは家族の好みやアレルギーを踏まえた献立作成、買い物連携、承認付き購入などを支援。Family Hub利用者から提供する。"
+          },
+          {
+            "speech": "みなみは購入前の確認を大事に",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "家族向けSuperNori始動、予定管理から日常タスクの実行支援へ"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "【2026-12-09】Quiver、端末内AIで記事を話題別に整理するニュースリーダーを公開",
+      "summary": "Quiverは記事や動画、ポッドキャストなどを集約し、端末内AIで話題別に分類する。AIによる記事の執筆・要約や外部への情報送信は行わない。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "published_date": "2026-12-09",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホにＱｕｉｖｅｒ登場！",
+            "narration": ""
+          },
+          {
+            "speech": "記事の分類が端末内で完結！？",
+            "narration": ""
+          },
+          {
+            "speech": "要約ではなく話題で整理する",
+            "narration": "QuiverはRSS記事や動画などを集約。端末内の小型AIが内容から話題を判定し、分類や通知に使う。AIは記事の執筆や要約を行わない。"
+          },
+          {
+            "speech": "みなみは原文を読む時間に使う",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "Quiver公開、端末内AIでニュースを分類し原文を読む体験を支援"
       }
     }
   ]
