@@ -1,11 +1,12 @@
-# AI DISPATCH — デプロイ用パッケージ（v2 / 単一HTML + JSON）
+# AI DISPATCH — デプロイ用パッケージ（HTML / CSS / JavaScript + JSON）
 
 「地下AI通信社」デザイン（v2）の静的サイトです。`index.html` が `top-news.json` を読み込んで描画します。Vercel等にそのまま載せられます。
 
 ## ファイル構成
 ```
 deploy/
-├── index.html        全デザイン込み（HTML+CSS+JS）。top-news.json を fetch
+├── index.html        HTMLとCSS。assets/dispatch-app.js を読み込む
+├── assets/dispatch-app.js  表示・言語切替・画像拡大・格子の発光
 ├── top-news.json     ★毎日ここだけ編集すれば内容が変わる
 ├── ogp/147.png       OGP（SNSシェア画像。差し替えたら og:image のパスも合わせる）
 ├── news/             漫画・サムネ画像
@@ -57,3 +58,11 @@ JSが自動でembed変換。Shorts（縦型）はモーダルを9:16表示。ア
 `top-news.json` を分離してあるので、HermesAgent / Claude などで
 「ニュース取得 → 要約 → 当日のTOP1作成 → 前日分をarchiveへ追加 → JSON更新 → git push」
 を定期実行すれば、`index.html` を一切触らずニュースだけ自動更新できます。
+
+## 2026-12-08の整理
+
+表示処理を `assets/dispatch-app.js` に分離し、リード・おすすめ・ニュース・アーカイブを小さな関数に分けた。日英の漫画・固定おすすめ・出典・既存のデザインを保持する。主要JSONの取得失敗は画面に表示し、補助データだけの失敗では読み込めた号を表示する。背景の格子はカーソルの停止後に描画ループを止める。
+
+メール登録には送信先がないため、入力と送信を無効にして準備中と表示する。登録成功の表示やメールアドレスの送信は行わない。
+
+現在の定期更新はWSLの既存Hermesジョブで実行する。公開判定はGitのHTML・外部JavaScript・JSON・日英画像と公開先の全バイト一致で確認する。12月6〜7日の未発行号は後から作らず、12月8日の確認済みニュースで再開した。実行環境が停止している間は更新できない。
