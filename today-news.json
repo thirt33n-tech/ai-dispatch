@@ -1,34 +1,150 @@
 {
-  "date": "2026.12.05",
+  "date": "2026.12.08",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-05】【解説】NVIDIAの黄CEO議会証言、AI半導体の中国流出などに疑問残す",
-      "summary": "TechCrunchは、黄CEOの議会証言で中国への半導体流出、売上報告、機密情報へのアクセス資格などの疑問が解消されず、追及が長期化する可能性を指摘した。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "published_date": "2026-12-05",
+      "title": "【2026-12-08】Nvidia・Microsoft・OpenAIなど、AIエージェントの相互運用へ協力",
+      "summary": "OpenAI、Nvidia、Microsoft、Notionが、異なるAIエージェント間でスキルや指示などを共有できる標準の採用・拡張に取り組む。",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "published_date": "2026-12-08",
       "script": {
         "panels": [
           {
-            "speech": "スマホに黄ＣＥＯの続報！？",
+            "speech": "スマホに速報！ＡＩが連携？",
             "narration": ""
           },
           {
-            "speech": "証言で疑問が増えたの！？",
+            "speech": "えっ、大手が一緒に動くの！",
             "narration": ""
           },
           {
-            "speech": "半導体の行き先が焦点だね",
-            "narration": "TechCrunchの解説は、中国へのAI半導体流出や売上報告などに疑問が残り、議会の追及が長期化する可能性を指摘。"
+            "speech": "指示やスキルを共有するんだ",
+            "narration": "OpenAI、Nvidia、Microsoft、Notionが相互運用の取り組みを支持。既存標準の採用・拡張と、必要な新標準の共同開発を目指す。"
           },
           {
-            "speech": "みなみは説明の続きに注目",
+            "speech": "みなみの引っ越しも楽になる？",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "NVIDIA黄CEOの議会証言を解説：中国へのAI半導体流出などに疑問、追及長期化の可能性"
+        "telop_text": "大手４社がAIエージェントの相互運用を支持、指示やスキルの共有を目指す"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "【2026-12-08】学校銃撃事件の訴訟、OpenAIの棄却請求の詳細が公開",
+      "summary": "学校銃撃事件を巡る訴訟で、OpenAIの棄却請求の非墨塗り版が公開。同社は警察への通報義務などを否定し、法的責任を争っている。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "published_date": "2026-12-08",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホに速報、訴訟の資料が？",
+            "narration": ""
+          },
+          {
+            "speech": "通報の責任まで争点なの！",
+            "narration": ""
+          },
+          {
+            "speech": "棄却請求の詳細が出たんだね",
+            "narration": "学校銃撃事件を巡り、以前提出された棄却請求の非墨塗り版が公開。OpenAIは通報義務などを否定しており、責任の有無は係争中。"
+          },
+          {
+            "speech": "安全と責任、線引きが重いね",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "OpenAIの棄却請求の詳細が公開、チャットボット企業の法的責任が争点に"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "【2026-12-08】Nvidiaと中国当局の非公開合意、AI向け輸出規制との関係に注目",
+      "summary": "NvidiaのMellanox買収時の非公開合意に注目が集まる。記事は、通信技術がDeepSeekのGPU間帯域の不足を補ったと報じている。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "published_date": "2026-12-08",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホに速報、非公開合意？",
+            "narration": ""
+          },
+          {
+            "speech": "通信技術も規制の焦点に！",
+            "narration": ""
+          },
+          {
+            "speech": "チップ同士の接続が鍵なんだ",
+            "narration": "記事は、Mellanox買収時の対中合意と輸出規制の関係を報道。DeepSeekがInfiniBandでGPU間通信の帯域不足を補ったと説明する。"
+          },
+          {
+            "speech": "チップだけ見ても足りないね",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "Nvidiaの非公開合意に注目、AI輸出規制では通信技術も論点に"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "【2026-12-08】InstinctとDoorDashが提携、AIエージェントへのメッセージで注文",
+      "summary": "InstinctがDoorDashとの提携を発表。アカウント連携後、メッセージで飲食物などを注文でき、買い物リストの画像からカートを作る機能も示した。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "published_date": "2026-12-08",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホに速報！文章で注文？",
+            "narration": ""
+          },
+          {
+            "speech": "買い物リストの画像でも！",
+            "narration": ""
+          },
+          {
+            "speech": "まずアカウントを連携だね",
+            "narration": "InstinctがDoorDashとの提携を発表。メッセージでの注文に加え、招待状の日付や住所、買い物リストの画像を注文に活用すると説明した。"
+          },
+          {
+            "speech": "みなみは注文内容も確かめる",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "InstinctとDoorDashが提携、メッセージや画像を使った注文を案内"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "【2026-12-08】Suno、人の関与を示すAI楽曲ラベルを導入へ",
+      "summary": "Sunoは人の関与を示す新ラベルと制作情報の共有機能を計画。複数プロンプトの使用も人の関与と扱うが、配信側が認める保証はない。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "published_date": "2026-12-08",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホに速報、曲に新ラベル？",
+            "narration": ""
+          },
+          {
+            "speech": "複数の指示でも人の関与！？",
+            "narration": ""
+          },
+          {
+            "speech": "配信側が認めるかは別なんだ",
+            "narration": "Sunoは人の関与を示すラベルと制作情報の共有機能を計画。複数プロンプトも関与と扱うが、配信サービスが証拠として受け入れる保証はない。"
+          },
+          {
+            "speech": "指示の数だけで測れるかな",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "Sunoが人の関与を示す楽曲ラベルを計画、配信側の受け入れは未確定"
       }
     }
   ]

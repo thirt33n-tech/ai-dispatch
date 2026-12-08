@@ -1,34 +1,66 @@
 {
-  "dispatchNo": "265",
-  "dateLabel": "2026.12.05",
+  "dispatchNo": "266",
+  "dateLabel": "2026.12.08",
   "top1": {
-    "title": "【2026-12-05】【解説】NVIDIAの黄CEO議会証言、AI半導体の中国流出などに疑問残す",
-    "lead1": "TechCrunchは、NVIDIAの黄CEOによる議会証言が、AI半導体の中国流出などの疑問を解消できなかったと解説しました。",
-    "lead2": "売上報告や機密情報へのアクセス資格、CEO復帰への政府関与も論点となり、議会の追及が長引く可能性を指摘しています。",
-    "manga_url": "news/top1_manga_2026-12-05.png",
+    "title": "【2026-12-08】Nvidia・Microsoft・OpenAIなど、AIエージェントの相互運用へ協力",
+    "lead1": "OpenAI、Nvidia、Microsoft、Notionが、異なるAIエージェントをつなぐ取り組みを支持した。",
+    "lead2": "スキルや指示を共有する標準を採用・拡張し、利用者が別のエージェントへ移行しやすい環境を目指す。",
+    "manga_url": "news/top1_manga_2026-12-08.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-05",
-        "manga_url": "news/top1_manga_2026-12-05_en.png",
-        "manga_sha256": "8bc7df805eacb406cd69f120ef268525868b4b8d586176816de2baf1251ca410",
+        "date": "2026-12-08",
+        "manga_url": "news/top1_manga_2026-12-08_en.png",
+        "manga_sha256": "822409db8efe56f78d7ed6b9a7146d866883738dabd605123b62a811ec2509cd",
         "top10": [
           {
             "rank": 1,
-            "title": "【2026-12-05】【Analysis】NVIDIA CEO Huang's congressional testimony leaves questions over AI chip flows to China and other issues",
-            "summary": "TechCrunch noted that CEO Huang's congressional testimony left unresolved questions about chip flows to China, revenue reporting, and eligibility to access classified information, and that scrutiny could continue for an extended period.",
+            "title": "[2026-12-08] Nvidia, Microsoft, OpenAI and others collaborate on AI agent interoperability",
+            "summary": "OpenAI, Nvidia, Microsoft and Notion are working to adopt and extend standards that allow different AI agents to share skills, instructions and other information.",
+            "source": "The Verge",
+            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+            "published_date": "2026-12-08"
+          },
+          {
+            "rank": 2,
+            "title": "[2026-12-08] Details of OpenAI's motion to dismiss school shooting lawsuit released",
+            "summary": "An unredacted version of OpenAI's motion to dismiss a lawsuit over a school shooting has been released. The company denies having a duty to notify police, among other obligations, and is contesting legal liability.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-            "published_date": "2026-12-05"
+            "source_url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+            "published_date": "2026-12-08"
+          },
+          {
+            "rank": 3,
+            "title": "[2026-12-08] Undisclosed agreement between Nvidia and Chinese authorities draws scrutiny over links to AI export restrictions",
+            "summary": "An undisclosed agreement made when Nvidia acquired Mellanox is drawing attention. The article reports that communications technology compensated for DeepSeek's insufficient bandwidth between GPUs.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+            "published_date": "2026-12-08"
+          },
+          {
+            "rank": 4,
+            "title": "[2026-12-08] Instinct partners with DoorDash to enable ordering through messages to an AI agent",
+            "summary": "Instinct announced a partnership with DoorDash. After linking accounts, users can order food, drinks and other items through messages. Instinct also demonstrated a feature that builds a shopping cart from an image of a shopping list.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+            "published_date": "2026-12-08"
+          },
+          {
+            "rank": 5,
+            "title": "[2026-12-08] Suno to introduce AI music labels indicating human involvement",
+            "summary": "Suno plans new labels indicating human involvement and a feature for sharing information about how music was created. Using multiple prompts will also count as human involvement, but there is no guarantee that distributors will recognize it as such.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+            "published_date": "2026-12-08"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "f7a99ddbc7ded2fc2e6782c30430b679c87cd2fdffa9223facd2337f1bd714c8"
+        "source_manga_sha256": "d6f02cdec61269cf0ccc1f26ddc2cc92c0354acd5b747a85a691ced72ae69b15"
       }
     },
-    "media_updated_at": "2026-12-05"
+    "media_updated_at": "2026-12-08"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -39,10 +71,47 @@
     "bonusTitle": "今日のおまけアニメ",
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
-  "breaking": [],
-  "topCards": [],
-  "topList": [],
+  "breaking": [
+    "【2026-12-08】学校銃撃事件の訴訟、OpenAIの棄却請求の詳細が公開",
+    "【2026-12-08】Nvidiaと中国当局の非公開合意、AI向け輸出規制との関係に注目",
+    "【2026-12-08】InstinctとDoorDashが提携、AIエージェントへのメッセージで注文",
+    "【2026-12-08】Suno、人の関与を示すAI楽曲ラベルを導入へ"
+  ],
+  "topCards": [
+    {
+      "rank": 2,
+      "title": "【2026-12-08】学校銃撃事件の訴訟、OpenAIの棄却請求の詳細が公開",
+      "summary": "学校銃撃事件を巡る訴訟で、OpenAIの棄却請求の非墨塗り版が公開。同社は警察への通報義務などを否定し、法的責任を争っている。",
+      "manga_url": "",
+      "video_url": ""
+    },
+    {
+      "rank": 3,
+      "title": "【2026-12-08】Nvidiaと中国当局の非公開合意、AI向け輸出規制との関係に注目",
+      "summary": "NvidiaのMellanox買収時の非公開合意に注目が集まる。記事は、通信技術がDeepSeekのGPU間帯域の不足を補ったと報じている。",
+      "manga_url": "",
+      "video_url": ""
+    }
+  ],
+  "topList": [
+    {
+      "rank": 4,
+      "title": "【2026-12-08】InstinctとDoorDashが提携、AIエージェントへのメッセージで注文"
+    },
+    {
+      "rank": 5,
+      "title": "【2026-12-08】Suno、人の関与を示すAI楽曲ラベルを導入へ"
+    }
+  ],
   "archive": [
+    {
+      "no": "265",
+      "kind": "✨ ラミッカ",
+      "date": "12.05",
+      "img": "news/top1_manga_2026-12-05.png",
+      "title": "【2026-12-05】【解説】NVIDIAの黄CEO議会証言、AI半導体の中国流出などに疑問残す",
+      "source_url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+    },
     {
       "no": "264",
       "kind": "✨ ラミッカ",
