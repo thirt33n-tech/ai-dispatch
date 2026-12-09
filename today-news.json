@@ -1,266 +1,208 @@
 {
-  "date": "2026.12.09",
+  "date": "2026.12.10",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-09】Anthropic、Claudeによる主要暗号の脆弱性研究を禁止",
-      "summary": "Anthropicは主要暗号を破る手法の研究にClaudeを使うことを禁止。認証済みの専門家も対象で、正当な数学研究への影響も認めた。",
+      "title": "【2026-12-10】Anthropic、社内の成果物を探して再利用できるClaude Exploreを公開",
+      "summary": "Claudeの成果物を社内で発見・再利用できるExploreがベータ公開。一般公開の作品紹介ページも提供し、EUと英国は対象外。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "published_date": "2026-12-09",
+      "source_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "published_date": "2026-12-10",
       "script": {
         "panels": [
           {
-            "speech": "スマホに暗号研究禁止の速報！",
+            "speech": "スマホに速報！社内作品が探せる？",
             "narration": ""
           },
           {
-            "speech": "専門家も対象なの！？",
+            "speech": "同僚の成果物を再利用できる！",
             "narration": ""
           },
           {
-            "speech": "暗号を破る研究を制限するんだ",
-            "narration": "Anthropicは主要暗号を破る手法の研究を制限。認証済み専門家も対象で、一部の正当な数学研究も遮断される可能性がある。"
+            "speech": "作り直しを減らせそう",
+            "narration": "Claude Exploreがウェブとデスクトップでベータ公開。アクセス権のある社内成果物を発見し、自分の業務向けに変更できる。EUと英国は対象外。"
           },
           {
-            "speech": "みなみは研究への影響も追う",
+            "speech": "みなみはまず社内を探す",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Claudeの暗号研究に新制限、認証済み専門家も対象"
+        "telop_text": "Claude Exploreがベータ公開、社内成果物の発見と再利用を支援"
       }
     },
     {
       "rank": 2,
-      "title": "【2026-12-09】Google、画像のレイヤー分解に対応するNano Banana 3を公開",
-      "summary": "Googleが画像生成モデルNano Banana 3を公開。画像のレイヤー分解や個別オブジェクトの編集、透明背景、SVG出力に対応する。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-      "published_date": "2026-12-09",
+      "title": "【2026-12-10】【解説】AIによる暗号の弱点発見、耐量子暗号への移行を急ぐ難しさ",
+      "summary": "The Vergeが暗号移行の課題を解説。専門家は移行加速を支持する一方、AIが発見した弱点の詳細や必要な期限は不明と指摘。",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "published_date": "2026-12-10",
       "script": {
         "panels": [
           {
-            "speech": "スマホに画像モデルの速報！",
+            "speech": "スマホに暗号の解説！急ぐの？",
             "narration": ""
           },
           {
-            "speech": "画像をレイヤーに分けるの！？",
+            "speech": "でも弱点の詳細は非公開！？",
             "narration": ""
           },
           {
-            "speech": "変えたい部分だけ編集できる",
-            "narration": "GoogleのNano Banana 3は画像のレイヤー分解や透明背景に対応。ほかの部分に影響させず、物体の色や文字を変更できるという。"
+            "speech": "重要な情報から守るんだね",
+            "narration": "耐量子暗号への移行を扱う解説記事。専門家は加速の必要性を認めつつ、新たな脅威の詳細と具体的な期限は不明と指摘。重要システムの優先が課題となる。"
           },
           {
-            "speech": "みなみは部分修正から試したい",
+            "speech": "みなみは焦らず優先順位",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Nano Banana 3公開、画像生成からレイヤー単位の編集へ"
+        "telop_text": "解説：AI時代の暗号移行、脅威の不透明さと大規模な改修が課題"
       }
     },
     {
       "rank": 3,
-      "title": "【2026-12-09】米検察、Nvidia製GPUの対中迂回輸出を巡り3人を起訴",
-      "summary": "米検察はMegaspeed向けのGPU迂回輸出を巡る起訴内容を公表。約25億ドルのサーバー機器調達が対象で、Nvidia自体は起訴されていない。",
+      "title": "【2026-12-10】MetaのAIエージェントMuse、MessengerとFacebookのチャットへ拡大",
+      "summary": "MetaがMuseをMessengerとFacebookのチャットへ展開。既存のInstagram、WhatsAppに加え、日常の会話画面から利用できる範囲を広げる。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "published_date": "2026-12-09",
+      "source_url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "published_date": "2026-12-10",
       "script": {
         "panels": [
           {
-            "speech": "スマホにＧＰＵ輸出事件の速報！",
+            "speech": "スマホに速報！メッセンジャーも？",
             "narration": ""
           },
           {
-            "speech": "約２５億ドル分の機器！？",
+            "speech": "ミューズがチャットに来た！",
             "narration": ""
           },
           {
-            "speech": "起訴内容と認定事実は別だね",
-            "narration": "米検察は3人が輸出規制に反してMegaspeedへサーバー機器を転売しようとしたと主張。NvidiaとMegaspeedの関係者自体は起訴対象ではない。"
+            "speech": "いつもの画面で使えるね",
+            "narration": "MetaのAIエージェントMuseがMessengerとFacebookのチャットへ展開。InstagramとWhatsAppに続き、利用できる場所が広がる。"
           },
           {
-            "speech": "みなみは流通管理にも注目する",
+            "speech": "みなみの相談先が増えた",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Nvidia製GPUの対中迂回輸出疑惑、米検察が3人の起訴内容を公表"
+        "telop_text": "MetaのMuse、MessengerとFacebookのチャットに対応"
       }
     },
     {
       "rank": 4,
-      "title": "【2026-12-09】NYタイムズ、Grokの著作権侵害を主張しSpaceXAIを提訴",
-      "summary": "NYタイムズがSpaceXAIを提訴し、Grokの学習に同紙の著作物を無断使用したと主張。同社は記事時点で訴訟に回答していない。",
+      "title": "【2026-12-10】ChatGPTが米国の無料iPhoneアプリ年間首位、Geminiが2位に",
+      "summary": "Appleの2026年米国ダウンロードランキングでChatGPTが無料iPhoneアプリの首位を維持。Geminiは前年10位から2位へ上昇した。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "published_date": "2026-12-09",
+      "source_url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "published_date": "2026-12-10",
       "script": {
         "panels": [
           {
-            "speech": "スマホにＧｒｏｋ提訴の速報！",
+            "speech": "スマホに年間順位！また首位？",
             "narration": ""
           },
           {
-            "speech": "新聞記事の学習で訴訟！？",
+            "speech": "無料アプリ上位二つがＡＩ！",
             "narration": ""
           },
           {
-            "speech": "無断利用だと新聞側が主張",
-            "narration": "NYタイムズは、SpaceXAIが著作権のある記事をGrokの学習に使ったと主張して提訴。記事時点で同社の回答はなく、侵害認定はされていない。"
+            "speech": "米国のダウンロード順位だね",
+            "narration": "Appleの2026年米国ランキングで、無料iPhoneアプリはChatGPTが2年連続首位。Google Geminiは前年10位から2位に上昇した。"
           },
           {
-            "speech": "みなみは双方の主張を追う",
+            "speech": "みなみは用途で使い分け",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "NYタイムズがSpaceXAIを提訴、Grokの学習データを巡り争い"
+        "telop_text": "米国の無料iPhoneアプリ年間ランキング、ChatGPT首位・Gemini2位"
       }
     },
     {
       "rank": 5,
-      "title": "【2026-12-09】Canva、制作機能を横断するAIエージェントCoraを投入",
-      "summary": "CanvaがAIエージェントCoraを投入。複数形式のデザインを横断制作し、同社によると従来のAIアシスタントより運用費が90％超低い。",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "published_date": "2026-12-09",
+      "title": "【2026-12-10】企業向けAI開発のHercules、シリーズAで4100万ドル調達",
+      "summary": "HerculesがGeneral Catalyst主導で4100万ドルを調達。既存企業がAIとの対話で業務システムを構築するサービスを展開する。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "published_date": "2026-12-10",
       "script": {
         "panels": [
           {
-            "speech": "スマホにＣｏｒａ登場の速報！",
+            "speech": "スマホに速報！業務用の開発？",
             "narration": ""
           },
           {
-            "speech": "資料もサイトも一つのＡＩで！？",
+            "speech": "４１００万ドルも調達！",
             "narration": ""
           },
           {
-            "speech": "編集できる部品で作るんだ",
-            "narration": "CoraはCanvaのツールを横断して制作し、出力を編集画面でも修正できる。同社は従来版より運用費を90％超削減したと説明する。"
+            "speech": "会社の仕組みを作るんだ",
+            "narration": "HerculesがシリーズAで4100万ドルを調達。製造・建設・物流などの既存企業を対象に、AIとの対話による業務アプリ構築を支援する。基幹業務での信頼確保も課題。"
           },
           {
-            "speech": "みなみは仕上げを自分で決める",
+            "speech": "みなみは動作確認も重視",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "CanvaのCoraが複数形式の制作を統合、運用コスト削減も掲げる"
+        "telop_text": "Herculesが4100万ドル調達、AIによる企業の業務システム構築を支援"
       }
     },
     {
       "rank": 6,
-      "title": "【2026-12-09】Roblox、文章からゲームを作るAIツールBuildを米国で提供",
-      "summary": "Robloxがモバイル向けAIゲーム制作ツールBuildを米国に拡大。文章から基本的なゲームを生成でき、世界展開は来年を予定する。",
+      "title": "【2026-12-10】【取材記事】アリゾナのAIデータセンター用地投資、電力と住民反対が課題",
+      "summary": "投資家らがアリゾナ州の用地に約1億ドルを投資し、追加5億ドルを計画。記事は電力供給、水資源、住民反対による開発リスクも伝える。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-      "published_date": "2026-12-09",
+      "source_url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "published_date": "2026-12-10",
       "script": {
         "panels": [
           {
-            "speech": "スマホにＢｕｉｌｄ米国展開！",
+            "speech": "スマホに取材記事！土地に投資？",
             "narration": ""
           },
           {
-            "speech": "文章だけでゲームができる！？",
+            "speech": "追加５億ドルの計画まで！",
             "narration": ""
           },
           {
-            "speech": "基本を生成して手直しできる",
-            "narration": "Robloxはモバイル向けBuildを米国で提供開始。文章から基本的なゲームを生成でき、すでに130万人超が利用。世界展開は来年の予定。"
+            "speech": "土地だけでは動かないね",
+            "narration": "投資家チャマス・パリハピティヤ氏らのAIデータセンター用地投資を取材。アリゾナ州での拡大を狙うが、電力接続や許認可、水資源への懸念が実現を左右する。"
           },
           {
-            "speech": "みなみは遊びの工夫で勝負する",
+            "speech": "みなみは電力の行方も見る",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "RobloxのAI制作ツールBuildが米国へ、文章からゲームを生成"
+        "telop_text": "取材：アリゾナのAI用地投資、電力・水資源・地域合意が焦点"
       }
     },
     {
       "rank": 7,
-      "title": "【2026-12-09】Nothing、会議の録音・AI文字起こしに対応する199ドルのイヤホン",
-      "summary": "NothingがEar（note）を発表。ケースで会議を録音し、アプリで文字起こし・要約ができる。録音の通知機能はあるが、参加者の同意が課題となる。",
+      "title": "【2026-12-10】AgentPhone、AIエージェント向け電話・メッセージ基盤に450万ドル調達",
+      "summary": "AgentPhoneがシードで450万ドルを調達。AIエージェント向けに電話番号や通話・メッセージ基盤を提供し、対応国と通信経路を拡大する。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-      "published_date": "2026-12-09",
+      "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "published_date": "2026-12-10",
       "script": {
         "panels": [
           {
-            "speech": "スマホに録音イヤホンの速報！",
+            "speech": "スマホに速報！ＡＩ用の番号？",
             "narration": ""
           },
           {
-            "speech": "ケースが会議を録音するの！？",
+            "speech": "通話もメッセージもつなぐ！",
             "narration": ""
           },
           {
-            "speech": "文字起こしも要約もできる",
-            "narration": "Nothingの199ドルのEar（note）はケースで対面会議を録音し、Essentialアプリで文字起こしや要約を作成。録音前の同意確認が重要となる。"
+            "speech": "通信の土台を整えるんだ",
+            "narration": "AgentPhoneが450万ドルのシード資金を調達。AIエージェント向けに電話番号と通話・メッセージの基盤を提供し、米国・カナダ・英国から対応地域を広げる計画。"
           },
           {
-            "speech": "みなみは録る前に確認する",
+            "speech": "みなみは発信元も確かめる",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Nothingの録音イヤホン、AI議事録を身近にする一方で同意確認が課題"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "【2026-12-09】Nori、献立や買い物を支援する家族向けAIエージェントを開始",
-      "summary": "NoriがSuperNoriを開始。家族の予定や献立を管理し、承認付き購入や電話にも対応する。ハブ利用者から提供し、単体アプリには翌月展開予定。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "published_date": "2026-12-09",
-      "script": {
-        "panels": [
-          {
-            "speech": "スマホに家族向けＡＩの速報！",
-            "narration": ""
-          },
-          {
-            "speech": "献立から買い物まで手伝う！？",
-            "narration": ""
-          },
-          {
-            "speech": "家族で共有する文脈が鍵だね",
-            "narration": "SuperNoriは家族の好みやアレルギーを踏まえた献立作成、買い物連携、承認付き購入などを支援。Family Hub利用者から提供する。"
-          },
-          {
-            "speech": "みなみは購入前の確認を大事に",
-            "narration": "次回に続く"
-          }
-        ],
-        "telop_text": "家族向けSuperNori始動、予定管理から日常タスクの実行支援へ"
-      }
-    },
-    {
-      "rank": 9,
-      "title": "【2026-12-09】Quiver、端末内AIで記事を話題別に整理するニュースリーダーを公開",
-      "summary": "Quiverは記事や動画、ポッドキャストなどを集約し、端末内AIで話題別に分類する。AIによる記事の執筆・要約や外部への情報送信は行わない。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-      "published_date": "2026-12-09",
-      "script": {
-        "panels": [
-          {
-            "speech": "スマホにＱｕｉｖｅｒ登場！",
-            "narration": ""
-          },
-          {
-            "speech": "記事の分類が端末内で完結！？",
-            "narration": ""
-          },
-          {
-            "speech": "要約ではなく話題で整理する",
-            "narration": "QuiverはRSS記事や動画などを集約。端末内の小型AIが内容から話題を判定し、分類や通知に使う。AIは記事の執筆や要約を行わない。"
-          },
-          {
-            "speech": "みなみは原文を読む時間に使う",
-            "narration": "次回に続く"
-          }
-        ],
-        "telop_text": "Quiver公開、端末内AIでニュースを分類し原文を読む体験を支援"
+        "telop_text": "AgentPhoneが450万ドル調達、AIエージェント向け通信基盤を拡大"
       }
     }
   ]

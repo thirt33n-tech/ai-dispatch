@@ -1,98 +1,82 @@
 {
-  "dispatchNo": "267",
-  "dateLabel": "2026.12.09",
+  "dispatchNo": "268",
+  "dateLabel": "2026.12.10",
   "top1": {
-    "title": "【2026-12-09】Anthropic、Claudeによる主要暗号の脆弱性研究を禁止",
-    "lead1": "Anthropicは、広く使われる暗号を破る手法の研究にClaudeを使うことを禁止した。認証済みのセキュリティ専門家も対象となる。",
-    "lead2": "同社は一部の正当な数学研究も遮断される可能性を認めた。暗号解読を目的としない作業まで一律に禁止するものではない。",
-    "manga_url": "news/top1_manga_2026-12-09.png",
+    "title": "【2026-12-10】Anthropic、社内の成果物を探して再利用できるClaude Exploreを公開",
+    "lead1": "同僚がClaudeで作った成果物を見つけ、自分の業務向けに再利用できるExploreがベータ公開された。",
+    "lead2": "ウェブとデスクトップで提供し、EUと英国は対象外。社内での重複作業を減らす狙いがある。",
+    "manga_url": "news/top1_manga_2026-12-10.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "source_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-09",
-        "manga_url": "news/top1_manga_2026-12-09_en.png",
-        "manga_sha256": "00288b1641d1b7248656f378508ab1f82ebcc47ba6ef2732895c9983b9a60808",
+        "date": "2026-12-10",
+        "manga_url": "news/top1_manga_2026-12-10_en.png",
+        "manga_sha256": "b26c39e22e41fbd8018b4d9010ce5dd8546ccce4c67001cbbb3a05819f729585",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-09] Anthropic bans research into breaking major cryptographic systems using Claude",
-            "summary": "Anthropic has banned using Claude to research methods for breaking major cryptographic systems. The ban also applies to verified experts, and the company acknowledged its impact on legitimate mathematical research.",
+            "title": "[2026-12-10] Anthropic launches Claude Explore to help employees find and reuse internal artifacts",
+            "summary": "Explore, which lets employees discover and reuse Claude artifacts within their organization, has launched in beta. Public showcase pages are also available. The EU and the UK are excluded.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-            "published_date": "2026-12-09"
+            "source_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+            "published_date": "2026-12-10"
           },
           {
             "rank": 2,
-            "title": "[2026-12-09] Google releases Nano Banana 3 with image layer separation support",
-            "summary": "Google has released the image generation model Nano Banana 3. It supports separating images into layers, editing individual objects, transparent backgrounds and SVG output.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-            "published_date": "2026-12-09"
+            "title": "[2026-12-10] [Analysis] AI-discovered cryptographic weaknesses and the challenges of accelerating the transition to post-quantum cryptography",
+            "summary": "The Verge explains the challenges of transitioning cryptographic systems. Experts support accelerating the transition but note that the details of the weaknesses discovered by AI and the required timeline remain unclear.",
+            "source": "The Verge",
+            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+            "published_date": "2026-12-10"
           },
           {
             "rank": 3,
-            "title": "[2026-12-09] US prosecutors charge three over Nvidia GPU exports diverted to China",
-            "summary": "US prosecutors disclosed charges concerning GPU exports diverted to Megaspeed. The case involves approximately $2.5 billion in server equipment procurement; Nvidia itself has not been charged.",
+            "title": "[2026-12-10] Meta expands its AI agent Muse to Messenger and Facebook chats",
+            "summary": "Meta is rolling out Muse to Messenger and Facebook chats. Adding to its existing availability on Instagram and WhatsApp, the rollout expands access through everyday chat interfaces.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-            "published_date": "2026-12-09"
+            "source_url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+            "published_date": "2026-12-10"
           },
           {
             "rank": 4,
-            "title": "[2026-12-09] New York Times sues SpaceXAI, alleging copyright infringement by Grok",
-            "summary": "The New York Times has sued SpaceXAI, alleging that its copyrighted works were used without permission to train Grok. The company had not responded to the lawsuit at the time of the article.",
+            "title": "[2026-12-10] ChatGPT tops annual US free iPhone app chart, with Gemini in second place",
+            "summary": "ChatGPT retained the top spot among free iPhone apps in Apple's 2026 US download rankings. Gemini rose from 10th place the previous year to second.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-            "published_date": "2026-12-09"
+            "source_url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+            "published_date": "2026-12-10"
           },
           {
             "rank": 5,
-            "title": "[2026-12-09] Canva introduces Cora, an AI agent spanning its creative tools",
-            "summary": "Canva has introduced the AI agent Cora. It creates designs across multiple formats and, according to the company, costs over 90% less to operate than its previous AI assistant.",
-            "source": "The Verge",
-            "source_url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-            "published_date": "2026-12-09"
+            "title": "[2026-12-10] Enterprise AI developer Hercules raises $41 million in Series A funding",
+            "summary": "Hercules raised $41 million in a round led by General Catalyst. It offers a service that lets established companies build business systems through conversations with AI.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+            "published_date": "2026-12-10"
           },
           {
             "rank": 6,
-            "title": "[2026-12-09] Roblox offers Build, an AI tool that creates games from text, in the US",
-            "summary": "Roblox has expanded its mobile AI game creation tool Build to the US. It can generate basic games from text, with a global rollout planned for next year.",
+            "title": "[2026-12-10] [Reported feature] Arizona AI data center land investments face power supply challenges and local opposition",
+            "summary": "Investors have invested approximately $100 million in land in Arizona and plan to invest another $500 million. The article also reports development risks involving electricity supply, water resources and local opposition.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-            "published_date": "2026-12-09"
+            "source_url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+            "published_date": "2026-12-10"
           },
           {
             "rank": 7,
-            "title": "[2026-12-09] Nothing announces $199 earbuds with meeting recording and AI transcription",
-            "summary": "Nothing has announced Ear (note). Its case can record meetings, while its app provides transcription and summaries. It has a recording notification feature, but obtaining participants' consent remains an issue.",
+            "title": "[2026-12-10] AgentPhone raises $4.5 million for phone and messaging infrastructure for AI agents",
+            "summary": "AgentPhone raised $4.5 million in seed funding. It provides phone numbers and calling and messaging infrastructure for AI agents and will expand the countries it supports and its communications routes.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-            "published_date": "2026-12-09"
-          },
-          {
-            "rank": 8,
-            "title": "[2026-12-09] Nori launches family AI agent to help with meal planning and shopping",
-            "summary": "Nori has launched SuperNori. It manages family schedules and meal plans and also supports purchases subject to approval and phone calls. It is being offered first to hub users, with a rollout to the standalone app planned for the following month.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-            "published_date": "2026-12-09"
-          },
-          {
-            "rank": 9,
-            "title": "[2026-12-09] Quiver releases news reader that organizes articles by topic using on-device AI",
-            "summary": "Quiver aggregates articles, videos, podcasts and other content, using on-device AI to categorize them by topic. It does not use AI to write or summarize articles or transmit information externally.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-            "published_date": "2026-12-09"
+            "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+            "published_date": "2026-12-10"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "81f523fc2c15cbd498b8a58df0925daf2c2296f2337e0177c776e00f4c62b51c"
+        "source_manga_sha256": "3bbd8bedd7d4963e4dd63871819ac15775e20c739770f2fdf722989d7276e959"
       }
     },
-    "media_updated_at": "2026-12-09"
+    "media_updated_at": "2026-12-10"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -104,26 +88,25 @@
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
   "breaking": [
-    "【2026-12-09】Google、画像のレイヤー分解に対応するNano Banana 3を公開",
-    "【2026-12-09】米検察、Nvidia製GPUの対中迂回輸出を巡り3人を起訴",
-    "【2026-12-09】NYタイムズ、Grokの著作権侵害を主張しSpaceXAIを提訴",
-    "【2026-12-09】Canva、制作機能を横断するAIエージェントCoraを投入",
-    "【2026-12-09】Roblox、文章からゲームを作るAIツールBuildを米国で提供",
-    "【2026-12-09】Nothing、会議の録音・AI文字起こしに対応する199ドルのイヤホン",
-    "【2026-12-09】Nori、献立や買い物を支援する家族向けAIエージェントを開始"
+    "【2026-12-10】【解説】AIによる暗号の弱点発見、耐量子暗号への移行を急ぐ難しさ",
+    "【2026-12-10】MetaのAIエージェントMuse、MessengerとFacebookのチャットへ拡大",
+    "【2026-12-10】ChatGPTが米国の無料iPhoneアプリ年間首位、Geminiが2位に",
+    "【2026-12-10】企業向けAI開発のHercules、シリーズAで4100万ドル調達",
+    "【2026-12-10】【取材記事】アリゾナのAIデータセンター用地投資、電力と住民反対が課題",
+    "【2026-12-10】AgentPhone、AIエージェント向け電話・メッセージ基盤に450万ドル調達"
   ],
   "topCards": [
     {
       "rank": 2,
-      "title": "【2026-12-09】Google、画像のレイヤー分解に対応するNano Banana 3を公開",
-      "summary": "Googleが画像生成モデルNano Banana 3を公開。画像のレイヤー分解や個別オブジェクトの編集、透明背景、SVG出力に対応する。",
+      "title": "【2026-12-10】【解説】AIによる暗号の弱点発見、耐量子暗号への移行を急ぐ難しさ",
+      "summary": "The Vergeが暗号移行の課題を解説。専門家は移行加速を支持する一方、AIが発見した弱点の詳細や必要な期限は不明と指摘。",
       "manga_url": "",
       "video_url": ""
     },
     {
       "rank": 3,
-      "title": "【2026-12-09】米検察、Nvidia製GPUの対中迂回輸出を巡り3人を起訴",
-      "summary": "米検察はMegaspeed向けのGPU迂回輸出を巡る起訴内容を公表。約25億ドルのサーバー機器調達が対象で、Nvidia自体は起訴されていない。",
+      "title": "【2026-12-10】MetaのAIエージェントMuse、MessengerとFacebookのチャットへ拡大",
+      "summary": "MetaがMuseをMessengerとFacebookのチャットへ展開。既存のInstagram、WhatsAppに加え、日常の会話画面から利用できる範囲を広げる。",
       "manga_url": "",
       "video_url": ""
     }
@@ -131,30 +114,30 @@
   "topList": [
     {
       "rank": 4,
-      "title": "【2026-12-09】NYタイムズ、Grokの著作権侵害を主張しSpaceXAIを提訴"
+      "title": "【2026-12-10】ChatGPTが米国の無料iPhoneアプリ年間首位、Geminiが2位に"
     },
     {
       "rank": 5,
-      "title": "【2026-12-09】Canva、制作機能を横断するAIエージェントCoraを投入"
+      "title": "【2026-12-10】企業向けAI開発のHercules、シリーズAで4100万ドル調達"
     },
     {
       "rank": 6,
-      "title": "【2026-12-09】Roblox、文章からゲームを作るAIツールBuildを米国で提供"
+      "title": "【2026-12-10】【取材記事】アリゾナのAIデータセンター用地投資、電力と住民反対が課題"
     },
     {
       "rank": 7,
-      "title": "【2026-12-09】Nothing、会議の録音・AI文字起こしに対応する199ドルのイヤホン"
-    },
-    {
-      "rank": 8,
-      "title": "【2026-12-09】Nori、献立や買い物を支援する家族向けAIエージェントを開始"
-    },
-    {
-      "rank": 9,
-      "title": "【2026-12-09】Quiver、端末内AIで記事を話題別に整理するニュースリーダーを公開"
+      "title": "【2026-12-10】AgentPhone、AIエージェント向け電話・メッセージ基盤に450万ドル調達"
     }
   ],
   "archive": [
+    {
+      "no": "267",
+      "kind": "✨ ラミッカ",
+      "date": "12.09",
+      "img": "news/top1_manga_2026-12-09.png",
+      "title": "【2026-12-09】Anthropic、Claudeによる主要暗号の脆弱性研究を禁止",
+      "source_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    },
     {
       "no": "266",
       "kind": "✨ ラミッカ",
