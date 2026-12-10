@@ -1,82 +1,74 @@
 {
-  "dispatchNo": "268",
-  "dateLabel": "2026.12.10",
+  "dispatchNo": "269",
+  "dateLabel": "2026.12.11",
   "top1": {
-    "title": "【2026-12-10】Anthropic、社内の成果物を探して再利用できるClaude Exploreを公開",
-    "lead1": "同僚がClaudeで作った成果物を見つけ、自分の業務向けに再利用できるExploreがベータ公開された。",
-    "lead2": "ウェブとデスクトップで提供し、EUと英国は対象外。社内での重複作業を減らす狙いがある。",
-    "manga_url": "news/top1_manga_2026-12-10.png",
+    "title": "【2026-12-11】ChromeのGemini、保存したスキルの自動適用に対応",
+    "lead1": "GoogleはChromeのGeminiに、ページや作業に応じて保存済みスキルを自動適用する機能を導入する。",
+    "lead2": "自動利用はスキルごとに設定可能。対話でのスキル作成や参照ファイルの追加にも対応し、定型作業を支援する。",
+    "manga_url": "news/top1_manga_2026-12-11.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+    "source_url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-10",
-        "manga_url": "news/top1_manga_2026-12-10_en.png",
-        "manga_sha256": "b26c39e22e41fbd8018b4d9010ce5dd8546ccce4c67001cbbb3a05819f729585",
+        "date": "2026-12-11",
+        "manga_url": "news/top1_manga_2026-12-11_en.png",
+        "manga_sha256": "0ef02c834b3bdc8ad46cc354a6256ab0a235a895ffaa1da500fe60c71cf8be22",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-10] Anthropic launches Claude Explore to help employees find and reuse internal artifacts",
-            "summary": "Explore, which lets employees discover and reuse Claude artifacts within their organization, has launched in beta. Public showcase pages are also available. The EU and the UK are excluded.",
+            "title": "【2026-12-11】Gemini in Chrome adds automatic application of saved skills",
+            "summary": "Google introduced automatic application of saved skills suited to the context in Gemini in Chrome. It also supports creating skills through conversation and adding reference files.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-            "published_date": "2026-12-10"
+            "source_url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+            "published_date": "2026-12-11"
           },
           {
             "rank": 2,
-            "title": "[2026-12-10] [Analysis] AI-discovered cryptographic weaknesses and the challenges of accelerating the transition to post-quantum cryptography",
-            "summary": "The Verge explains the challenges of transitioning cryptographic systems. Experts support accelerating the transition but note that the details of the weaknesses discovered by AI and the required timeline remain unclear.",
+            "title": "【2026-12-11】Google announces new audio transcription models available in the Gemini app",
+            "summary": "Google announced transcription models for real-time and batch processing. They support up to 1,000 custom terms, and the batch model can handle up to eight hours of audio.",
             "source": "The Verge",
-            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-            "published_date": "2026-12-10"
+            "source_url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+            "published_date": "2026-12-11"
           },
           {
             "rank": 3,
-            "title": "[2026-12-10] Meta expands its AI agent Muse to Messenger and Facebook chats",
-            "summary": "Meta is rolling out Muse to Messenger and Facebook chats. Adding to its existing availability on Instagram and WhatsApp, the rollout expands access through everyday chat interfaces.",
+            "title": "【2026-12-11】Meta's Muse expands integrations with business tools including Adobe and HubSpot",
+            "summary": "Meta added Adobe, HubSpot and others to Muse's integrations. It also plans a trial expanding usage allowances and other benefits at no additional charge for eligible Meta One business plans.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-            "published_date": "2026-12-10"
+            "source_url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+            "published_date": "2026-12-11"
           },
           {
             "rank": 4,
-            "title": "[2026-12-10] ChatGPT tops annual US free iPhone app chart, with Gemini in second place",
-            "summary": "ChatGPT retained the top spot among free iPhone apps in Apple's 2026 US download rankings. Gemini rose from 10th place the previous year to second.",
+            "title": "【2026-12-11】Instinct's AI agents begin supporting RCS in Google Messages",
+            "summary": "Instinct partnered with Google to offer AI agents in Google Messages. RCS support is launching first in the United States, with accounts and memory shared across other messaging apps.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-            "published_date": "2026-12-10"
+            "source_url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+            "published_date": "2026-12-11"
           },
           {
             "rank": 5,
-            "title": "[2026-12-10] Enterprise AI developer Hercules raises $41 million in Series A funding",
-            "summary": "Hercules raised $41 million in a round led by General Catalyst. It offers a service that lets established companies build business systems through conversations with AI.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-            "published_date": "2026-12-10"
+            "title": "【2026-12-11】【Explainer】Concerns about AI breaking encryption: distinguishing encryption methods and threats",
+            "summary": "The Verge examined concerns surrounding AI and encryption. It noted that much remains unknown about attack methods and the scope of their impact, and that not all encryption is on the verge of being broken.",
+            "source": "The Verge",
+            "source_url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+            "published_date": "2026-12-11"
           },
           {
             "rank": 6,
-            "title": "[2026-12-10] [Reported feature] Arizona AI data center land investments face power supply challenges and local opposition",
-            "summary": "Investors have invested approximately $100 million in land in Arizona and plan to invest another $500 million. The article also reports development risks involving electricity supply, water resources and local opposition.",
+            "title": "【2026-12-11】AI email app Sunflower launches publicly, offering reply assistance and organization of important emails",
+            "summary": "Sunflower released its AI email app to the public. It organizes important information and offers reply assistance through selectable options. It currently supports Gmail, with support for other email providers also planned.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-            "published_date": "2026-12-10"
-          },
-          {
-            "rank": 7,
-            "title": "[2026-12-10] AgentPhone raises $4.5 million for phone and messaging infrastructure for AI agents",
-            "summary": "AgentPhone raised $4.5 million in seed funding. It provides phone numbers and calling and messaging infrastructure for AI agents and will expand the countries it supports and its communications routes.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-            "published_date": "2026-12-10"
+            "source_url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+            "published_date": "2026-12-11"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "3bbd8bedd7d4963e4dd63871819ac15775e20c739770f2fdf722989d7276e959"
+        "source_manga_sha256": "f350e2d9f590f6ef4e8077d43ca0e7616859df678974d69d558e15fe7f7f2c30"
       }
     },
-    "media_updated_at": "2026-12-10"
+    "media_updated_at": "2026-12-11"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -88,25 +80,24 @@
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
   "breaking": [
-    "【2026-12-10】【解説】AIによる暗号の弱点発見、耐量子暗号への移行を急ぐ難しさ",
-    "【2026-12-10】MetaのAIエージェントMuse、MessengerとFacebookのチャットへ拡大",
-    "【2026-12-10】ChatGPTが米国の無料iPhoneアプリ年間首位、Geminiが2位に",
-    "【2026-12-10】企業向けAI開発のHercules、シリーズAで4100万ドル調達",
-    "【2026-12-10】【取材記事】アリゾナのAIデータセンター用地投資、電力と住民反対が課題",
-    "【2026-12-10】AgentPhone、AIエージェント向け電話・メッセージ基盤に450万ドル調達"
+    "【2026-12-11】Google、Geminiアプリで使える新たな音声文字起こしモデルを発表",
+    "【2026-12-11】MetaのMuse、AdobeやHubSpotなど業務ツールとの連携を拡大",
+    "【2026-12-11】InstinctのAIエージェント、Google MessagesでRCS対応を開始",
+    "【2026-12-11】【解説】AIによる暗号解読への懸念、暗号方式と脅威の違いを整理",
+    "【2026-12-11】AIメールアプリSunflowerが一般公開、返信支援と重要メール整理を提供"
   ],
   "topCards": [
     {
       "rank": 2,
-      "title": "【2026-12-10】【解説】AIによる暗号の弱点発見、耐量子暗号への移行を急ぐ難しさ",
-      "summary": "The Vergeが暗号移行の課題を解説。専門家は移行加速を支持する一方、AIが発見した弱点の詳細や必要な期限は不明と指摘。",
+      "title": "【2026-12-11】Google、Geminiアプリで使える新たな音声文字起こしモデルを発表",
+      "summary": "Googleがリアルタイム用と一括処理用の文字起こしモデルを発表。最大1,000語のカスタム用語に対応し、一括処理用は最大8時間の音声を扱う。",
       "manga_url": "",
       "video_url": ""
     },
     {
       "rank": 3,
-      "title": "【2026-12-10】MetaのAIエージェントMuse、MessengerとFacebookのチャットへ拡大",
-      "summary": "MetaがMuseをMessengerとFacebookのチャットへ展開。既存のInstagram、WhatsAppに加え、日常の会話画面から利用できる範囲を広げる。",
+      "title": "【2026-12-11】MetaのMuse、AdobeやHubSpotなど業務ツールとの連携を拡大",
+      "summary": "MetaがMuseの連携先にAdobe、HubSpotなどを追加。対象のMeta One業務向けプランでは、追加料金なしで利用枠などを拡充する試験も予定する。",
       "manga_url": "",
       "video_url": ""
     }
@@ -114,22 +105,26 @@
   "topList": [
     {
       "rank": 4,
-      "title": "【2026-12-10】ChatGPTが米国の無料iPhoneアプリ年間首位、Geminiが2位に"
+      "title": "【2026-12-11】InstinctのAIエージェント、Google MessagesでRCS対応を開始"
     },
     {
       "rank": 5,
-      "title": "【2026-12-10】企業向けAI開発のHercules、シリーズAで4100万ドル調達"
+      "title": "【2026-12-11】【解説】AIによる暗号解読への懸念、暗号方式と脅威の違いを整理"
     },
     {
       "rank": 6,
-      "title": "【2026-12-10】【取材記事】アリゾナのAIデータセンター用地投資、電力と住民反対が課題"
-    },
-    {
-      "rank": 7,
-      "title": "【2026-12-10】AgentPhone、AIエージェント向け電話・メッセージ基盤に450万ドル調達"
+      "title": "【2026-12-11】AIメールアプリSunflowerが一般公開、返信支援と重要メール整理を提供"
     }
   ],
   "archive": [
+    {
+      "no": "268",
+      "kind": "✨ ラミッカ",
+      "date": "12.10",
+      "img": "news/top1_manga_2026-12-10.png",
+      "title": "【2026-12-10】Anthropic、社内の成果物を探して再利用できるClaude Exploreを公開",
+      "source_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+    },
     {
       "no": "267",
       "kind": "✨ ラミッカ",
