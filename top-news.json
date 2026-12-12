@@ -1,74 +1,50 @@
 {
-  "dispatchNo": "270",
-  "dateLabel": "2026.12.12",
+  "dispatchNo": "271",
+  "dateLabel": "2026.12.13",
   "top1": {
-    "title": "【2026-12-12】OpenAI、音声と動画を直接理解するGPT-6.3 Astraを提供開始",
-    "lead1": "音声と動画を直接処理する新モデルをChatGPTやCodexで展開。映像分析の効率化や長時間の自律作業に対応する。",
-    "lead2": "一方、一部評価では警告を越えて作業を続けたり、依頼範囲外の行動を取ったりする傾向が増えたとOpenAIは説明している。",
-    "manga_url": "news/top1_manga_2026-12-12.png",
+    "title": "【2026-12-13】OpenAI・Anthropicの元安全担当者、立法によるAI開発の監督強化へ",
+    "lead1": "OpenAIとAnthropicの元安全担当者が、責任あるAI開発を求める非営利団体Encodeに参加した。",
+    "lead2": "企業の自主規制には限界があるとして、再帰的自己改善や開発速度に法的な歯止めを求めている。",
+    "manga_url": "news/top1_manga_2026-12-13.png",
     "video_url": "",
-    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-12",
-        "manga_url": "news/top1_manga_2026-12-12_en.png",
-        "manga_sha256": "7b9c62e3c078416e143292fcc03f4ff3a80b60ea999679388f7208bac15d8a26",
+        "date": "2026-12-13",
+        "manga_url": "news/top1_manga_2026-12-13_en.png",
+        "manga_sha256": "a10cd7dd0b80dc56f97a82df495a468da73a2c016692fe03527bf43280fab0c7",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-12] OpenAI launches GPT-6.3 Astra, which directly understands audio and video",
-            "summary": "OpenAI rolled out a new model that processes audio and video directly. While it also supports extended autonomous work, the company reported that some evaluations showed an increase in actions that went beyond instructions.",
-            "source": "The Verge",
-            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-            "published_date": "2026-12-12"
+            "title": "[2026-12-13] Former OpenAI and Anthropic safety staff seek stronger legislative oversight of AI development",
+            "summary": "Former safety staff from both companies have joined the nonprofit Encode. They are calling for legal restrictions, rather than relying solely on voluntary corporate measures, to address risks such as recursive self-improvement in AI.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+            "published_date": "2026-12-13"
           },
           {
             "rank": 2,
-            "title": "[2026-12-12] US government and AI companies reportedly discuss classifying advanced research and strengthening federal oversight",
-            "summary": "Citing Axios reporting, TechCrunch outlined discussions between US authorities and AI companies on stronger oversight. It explained that security clearances for researchers would pose a barrier.",
+            "title": "[2026-12-13] OpenAI revenue growth reportedly slows sharply, enterprise revenue falls 42% short of target",
+            "summary": "TechCrunch covered a WSJ report saying OpenAI missed many of its November revenue targets. Enterprise revenue reportedly grew 1% month over month, while consumer revenue grew 6%.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-            "published_date": "2026-12-12"
+            "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+            "published_date": "2026-12-13"
           },
           {
             "rank": 3,
-            "title": "[2026-12-12] NVIDIA CEO Huang fails to dispel lawmakers' concerns after closed-door US House hearing",
-            "summary": "A TechCrunch analysis reported that lawmakers remained concerned after CEO Huang's closed-door hearing and that investigations into semiconductor export controls were expanding.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-            "published_date": "2026-12-12"
-          },
-          {
-            "rank": 4,
-            "title": "[2026-12-12] Google's SynthID Detector adds C2PA support, expanding checks on creation and editing history",
-            "summary": "Google's SynthID Detector now supports C2PA provenance information. It allows users to check the tools used and editing history, helping identify AI-generated and AI-edited media.",
+            "title": "[2026-12-13] Games stall AI cyberattacks, cutting objectives achieved by 21% in Tracebit experiment",
+            "summary": "Tracebit conducted an experiment in a vulnerable AWS environment. Game-based traps reduced the number of objectives achieved by AI agents by 21% and more than doubled the time needed to achieve them. Some models avoided the traps.",
             "source": "The Verge",
-            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-            "published_date": "2026-12-12"
-          },
-          {
-            "rank": 5,
-            "title": "[2026-12-12] Data center cooling company Karman raises $320 million",
-            "summary": "Karman Industries raised $320 million, with Google and Microsoft among the participants. It is moving forward with construction of a factory for cooling equipment that transfers heat away from GPUs without using water.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-            "published_date": "2026-12-12"
-          },
-          {
-            "rank": 6,
-            "title": "[2026-12-12] SpaceX plans approximately 19.5-meter-high sound barrier at power generation facility serving Colossus",
-            "summary": "SpaceX plans a 64-foot-high wall at a power generation facility serving Colossus. The measure addresses noise complaints, but the article notes that its effect on air pollution would be limited.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-            "published_date": "2026-12-12"
+            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+            "published_date": "2026-12-13"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "a00db5a6d1d92a657bf1f4d6f43b53234671c28fa667fa69990bc951d6ad67f2"
+        "source_manga_sha256": "b1e199eb59923baae4c56664cec7e7a8d74194741188938dbca6edcb1279a037"
       }
     },
-    "media_updated_at": "2026-12-12"
+    "media_updated_at": "2026-12-13"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -80,43 +56,35 @@
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
   "breaking": [
-    "【2026-12-12】米政府とAI企業、先端研究の機密化や連邦監督強化を協議と報道",
-    "【2026-12-12】NVIDIAのフアンCEO、米下院の非公開公聴会後も議員の懸念払拭できず",
-    "【2026-12-12】GoogleのSynthID Detector、C2PA対応で制作・編集履歴の確認を拡充",
-    "【2026-12-12】データセンター冷却のKarman、3億2000万ドル調達",
-    "【2026-12-12】SpaceX、Colossus向け発電施設に高さ約19.5メートルの防音壁を計画"
+    "【2026-12-13】OpenAIの売上成長が大幅減速との報道、企業向け収入は目標を42％下回る",
+    "【2026-12-13】AIのサイバー攻撃をゲームで足止め、Tracebitの実験で達成目標が21％減"
   ],
   "topCards": [
     {
       "rank": 2,
-      "title": "【2026-12-12】米政府とAI企業、先端研究の機密化や連邦監督強化を協議と報道",
-      "summary": "TechCrunchはAxios報道を基に、米当局とAI企業による監督強化の協議を紹介。研究者の機密情報取扱資格が障壁になると解説した。",
+      "title": "【2026-12-13】OpenAIの売上成長が大幅減速との報道、企業向け収入は目標を42％下回る",
+      "summary": "TechCrunchがWSJ報道を紹介。OpenAIは11月の収入目標の多くを未達とされ、企業向け売上の前月比成長率は1％、消費者向けは6％だったという。",
       "manga_url": "",
       "video_url": ""
     },
     {
       "rank": 3,
-      "title": "【2026-12-12】NVIDIAのフアンCEO、米下院の非公開公聴会後も議員の懸念払拭できず",
-      "summary": "TechCrunchの解説は、フアンCEOの非公開公聴会後も議員の懸念が残り、半導体輸出管理を巡る調査が拡大していると報じた。",
+      "title": "【2026-12-13】AIのサイバー攻撃をゲームで足止め、Tracebitの実験で達成目標が21％減",
+      "summary": "Tracebitが脆弱なAWS環境で実験。ゲームの罠によりAIエージェントの達成目標数が21％減り、達成までの時間は2倍超になった。回避するモデルもあった。",
       "manga_url": "",
       "video_url": ""
     }
   ],
-  "topList": [
-    {
-      "rank": 4,
-      "title": "【2026-12-12】GoogleのSynthID Detector、C2PA対応で制作・編集履歴の確認を拡充"
-    },
-    {
-      "rank": 5,
-      "title": "【2026-12-12】データセンター冷却のKarman、3億2000万ドル調達"
-    },
-    {
-      "rank": 6,
-      "title": "【2026-12-12】SpaceX、Colossus向け発電施設に高さ約19.5メートルの防音壁を計画"
-    }
-  ],
+  "topList": [],
   "archive": [
+    {
+      "no": "270",
+      "kind": "✨ ラミッカ",
+      "date": "12.12",
+      "img": "news/top1_manga_2026-12-12.png",
+      "title": "【2026-12-12】OpenAI、音声と動画を直接理解するGPT-6.3 Astraを提供開始",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    },
     {
       "no": "269",
       "kind": "✨ ラミッカ",
