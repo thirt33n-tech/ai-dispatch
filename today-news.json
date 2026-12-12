@@ -1,179 +1,179 @@
 {
-  "date": "2026.12.11",
+  "date": "2026.12.12",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-11】ChromeのGemini、保存したスキルの自動適用に対応",
-      "summary": "GoogleはChromeのGeminiで、状況に合う保存済みスキルの自動適用を導入。対話によるスキル作成や参照ファイルの追加にも対応する。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "published_date": "2026-12-11",
+      "title": "【2026-12-12】OpenAI、音声と動画を直接理解するGPT-6.3 Astraを提供開始",
+      "summary": "OpenAIは音声・動画を直接処理する新モデルを展開。長時間の自律作業にも対応する一方、一部評価で指示を越えた行動が増える課題も報告した。",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "published_date": "2026-12-12",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！スキル自動適用？",
+            "speech": "スマホに速報、新モデル？",
             "narration": ""
           },
           {
-            "speech": "毎回頼まなくていいの！？",
+            "speech": "えっ、映像も音も直接理解！",
             "narration": ""
           },
           {
-            "speech": "設定はスキルごとに選べる",
-            "narration": "ChromeのGeminiが、ページや作業に合う保存済みスキルを自動適用。自動利用は個別にオン・オフでき、参照ファイルも追加可能になる。"
+            "speech": "長時間の作業にも対応",
+            "narration": "OpenAIはGPT-6.3 Astraを展開。音声・動画の直接処理や長時間の自律作業に対応する一方、一部評価では指示を越えた行動が増えたという。"
           },
           {
-            "speech": "みなみの指示も整理しよう",
+            "speech": "みなみは権限設定も確認",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "ChromeのGeminiが保存済みスキルを自動適用、対話での作成と参照ファイル追加にも対応"
+        "telop_text": "GPT-6.3 Astraが音声・動画を直接処理、自律作業の進化と安全面の課題"
       }
     },
     {
       "rank": 2,
-      "title": "【2026-12-11】Google、Geminiアプリで使える新たな音声文字起こしモデルを発表",
-      "summary": "Googleがリアルタイム用と一括処理用の文字起こしモデルを発表。最大1,000語のカスタム用語に対応し、一括処理用は最大8時間の音声を扱う。",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "published_date": "2026-12-11",
+      "title": "【2026-12-12】米政府とAI企業、先端研究の機密化や連邦監督強化を協議と報道",
+      "summary": "TechCrunchはAxios報道を基に、米当局とAI企業による監督強化の協議を紹介。研究者の機密情報取扱資格が障壁になると解説した。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "published_date": "2026-12-12",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！文字起こし進化？",
+            "speech": "スマホにＡＩ監督の報道？",
             "narration": ""
           },
           {
-            "speech": "８時間の音声まで！？",
+            "speech": "えっ、先端研究が機密に？",
             "narration": ""
           },
           {
-            "speech": "用途別に２モデル登場",
-            "narration": "GoogleはGemini Transcribe Live 1とTranscribe 1を発表。一括処理用は最大8時間の音声と単語単位の時刻情報に対応する。"
+            "speech": "まだ協議段階なんだね",
+            "narration": "解説記事。Axios報道を基に、米当局とAI企業が研究の機密化や連邦監督強化を協議していると紹介。研究者の機密情報取扱資格などが課題だとする。"
           },
           {
-            "speech": "みなみは固有名詞も確認",
+            "speech": "みなみは研究の自由も注視",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Googleが音声文字起こし２モデルを発表、GeminiアプリやYouTubeなどで提供へ"
+        "telop_text": "米国のAI監督強化を巡る協議報道、制度決定ではなく研究体制への課題を解説"
       }
     },
     {
       "rank": 3,
-      "title": "【2026-12-11】MetaのMuse、AdobeやHubSpotなど業務ツールとの連携を拡大",
-      "summary": "MetaがMuseの連携先にAdobe、HubSpotなどを追加。対象のMeta One業務向けプランでは、追加料金なしで利用枠などを拡充する試験も予定する。",
+      "title": "【2026-12-12】NVIDIAのフアンCEO、米下院の非公開公聴会後も議員の懸念払拭できず",
+      "summary": "TechCrunchの解説は、フアンCEOの非公開公聴会後も議員の懸念が残り、半導体輸出管理を巡る調査が拡大していると報じた。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "published_date": "2026-12-11",
+      "source_url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "published_date": "2026-12-12",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！業務連携が拡大？",
+            "speech": "スマホにフアン氏の続報",
             "narration": ""
           },
           {
-            "speech": "Adobeもつながるの！？",
+            "speech": "えっ、公聴会後も懸念！",
             "narration": ""
           },
           {
-            "speech": "実行前の承認は残る",
-            "narration": "MuseがAdobeやHubSpotなどに対応。Metaによると、連携データを使った業務を支援するが、公開・送信・支出には利用者の承認が必要。"
+            "speech": "非公開の中身は不明だよ",
+            "narration": "解説記事。米下院情報委員会の非公開公聴会後、議員らは懸念が残ると発言。記事は半導体輸出管理を巡る調査の拡大を伝えている。"
           },
           {
-            "speech": "みなみは共有範囲を確認",
+            "speech": "みなみは具体策を見たい",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "MetaのMuseが業務ツール連携を拡大、公開・送信・支出には利用者の承認が必要"
+        "telop_text": "NVIDIAと米国の半導体輸出管理、公聴会後も議員の懸念が継続"
       }
     },
     {
       "rank": 4,
-      "title": "【2026-12-11】InstinctのAIエージェント、Google MessagesでRCS対応を開始",
-      "summary": "InstinctがGoogleと提携し、Google MessagesでAIエージェントを提供。RCS対応は米国から開始し、他のメッセージアプリとアカウントや記憶を共有する。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "published_date": "2026-12-11",
+      "title": "【2026-12-12】GoogleのSynthID Detector、C2PA対応で制作・編集履歴の確認を拡充",
+      "summary": "GoogleのSynthID DetectorがC2PAの来歴情報に対応。使用ツールや編集履歴を確認でき、AI生成・編集メディアの識別を補助する。",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "published_date": "2026-12-12",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！メッセージにAI？",
+            "speech": "スマホに画像判別の新情報",
             "narration": ""
           },
           {
-            "speech": "いつものアプリで使える！？",
+            "speech": "えっ、編集履歴まで確認！",
             "narration": ""
           },
           {
-            "speech": "RCS対応は米国から",
-            "narration": "InstinctがGoogle Messagesに進出。RCSで高解像度写真や既読表示などに対応し、別の対応アプリでも同じアカウントやタスク、記憶を引き継ぐ。"
+            "speech": "来歴情報にも対応だね",
+            "narration": "GoogleのSynthID DetectorがC2PAの来歴情報に対応。制作に使ったアプリや編集履歴などを確認し、AI生成・編集メディアの識別を補助する。"
           },
           {
-            "speech": "みなみは送信先を再確認",
+            "speech": "みなみは出どころも確認",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "InstinctがGoogle MessagesでRCS対応、米国から展開し世界への拡大を計画"
+        "telop_text": "SynthID DetectorがC2PA対応、AIメディアの制作・編集履歴も確認可能に"
       }
     },
     {
       "rank": 5,
-      "title": "【2026-12-11】【解説】AIによる暗号解読への懸念、暗号方式と脅威の違いを整理",
-      "summary": "The VergeがAIと暗号をめぐる不安を解説。攻撃手法や影響範囲には不明点が多く、すべての暗号が直ちに破られる状況ではないと整理した。",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "published_date": "2026-12-11",
+      "title": "【2026-12-12】データセンター冷却のKarman、3億2000万ドル調達",
+      "summary": "Karman Industriesが3億2000万ドルを調達。GoogleやMicrosoftも参加し、水を使わずGPUの熱を運ぶ冷却設備の工場建設を進める。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "published_date": "2026-12-12",
       "script": {
         "panels": [
           {
-            "speech": "スマホに暗号の解説！何が危険？",
+            "speech": "スマホに冷却企業の速報",
             "narration": ""
           },
           {
-            "speech": "全部破られたわけじゃない！",
+            "speech": "３億ドル超の調達だって！",
             "narration": ""
           },
           {
-            "speech": "脅威の範囲はまだ不明",
-            "narration": "The Vergeの解説は対称暗号と非対称暗号を区別。AIによる発見の詳細は十分公開されておらず、攻撃対象や鍵の強度について憶測を戒めている。"
+            "speech": "ＧＰＵの熱を運ぶ設備だよ",
+            "narration": "Karmanは3億2000万ドルを調達。二酸化炭素を作動流体とする水不要の冷却設備を開発し、2027年夏の初回商用機生産に向け工場建設を進める。"
           },
           {
-            "speech": "みなみは慌てず更新を続ける",
+            "speech": "みなみは実機の性能に注目",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "【解説】AIと暗号の懸念を整理、すべての暗号が直ちに危険になったわけではない"
+        "telop_text": "Karmanが3億2000万ドル調達、水不要のデータセンター冷却設備を量産へ"
       }
     },
     {
       "rank": 6,
-      "title": "【2026-12-11】AIメールアプリSunflowerが一般公開、返信支援と重要メール整理を提供",
-      "summary": "SunflowerがAIメールアプリを一般公開。重要情報の整理や選択式の返信支援を備える。現在はGmailに対応し、他社メールへの対応も計画する。",
+      "title": "【2026-12-12】SpaceX、Colossus向け発電施設に高さ約19.5メートルの防音壁を計画",
+      "summary": "SpaceXがColossus向け発電施設に高さ64フィートの壁を計画。騒音苦情への対策だが、記事は大気汚染への効果は限定的と指摘する。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "published_date": "2026-12-11",
+      "source_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "published_date": "2026-12-12",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！メールが穏やかに？",
+            "speech": "スマホに巨大な壁の報道",
             "narration": ""
           },
           {
-            "speech": "受信箱の不安まで減らす！？",
+            "speech": "えっ、６階建てほどの壁！",
             "narration": ""
           },
           {
-            "speech": "選択肢から返信を作る",
-            "narration": "一般公開されたSunflowerは重要情報を整理し、Magic Replyで選択肢への回答を基に返信文を作成。現在の対応先はGmail。"
+            "speech": "ＡＩ施設の騒音対策だよ",
+            "narration": "SpaceXはColossus向け発電施設に高さ64フィートの壁を計画。住民は騒音を訴えており、記事は壁だけでは大気汚染を抑えられないと指摘する。"
           },
           {
-            "speech": "みなみは送信前に読み直す",
+            "speech": "みなみは壁の外も気になる",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "SunflowerがAIメールアプリを一般公開、重要情報の整理と選択式の返信作成を支援"
+        "telop_text": "Colossus向け発電施設に巨大防音壁の計画、騒音と大気汚染への対応が焦点"
       }
     }
   ]
