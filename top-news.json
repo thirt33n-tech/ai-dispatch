@@ -1,50 +1,50 @@
 {
-  "dispatchNo": "271",
-  "dateLabel": "2026.12.13",
+  "dispatchNo": "272",
+  "dateLabel": "2026.12.14",
   "top1": {
-    "title": "【2026-12-13】OpenAI・Anthropicの元安全担当者、立法によるAI開発の監督強化へ",
-    "lead1": "OpenAIとAnthropicの元安全担当者が、責任あるAI開発を求める非営利団体Encodeに参加した。",
-    "lead2": "企業の自主規制には限界があるとして、再帰的自己改善や開発速度に法的な歯止めを求めている。",
-    "manga_url": "news/top1_manga_2026-12-13.png",
+    "title": "【2026-12-14】Claude利用者約49万人の調査、安全なAI開発への要望が最多",
+    "lead1": "Anthropicの利用者490,074人への調査で、安全なAI開発への要望が32％と最多になった。",
+    "lead2": "AIへのアクセス改善は27％。自社サービス利用者の任意参加調査であり、一般社会全体の意見とは区別する必要がある。",
+    "manga_url": "news/top1_manga_2026-12-14.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-13",
-        "manga_url": "news/top1_manga_2026-12-13_en.png",
-        "manga_sha256": "a10cd7dd0b80dc56f97a82df495a468da73a2c016692fe03527bf43280fab0c7",
+        "date": "2026-12-14",
+        "manga_url": "news/top1_manga_2026-12-14_en.png",
+        "manga_sha256": "764656c52f524325e603361c890d719824702a4651e50abb7116dfb81d08ea33",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-13] Former OpenAI and Anthropic safety staff seek stronger legislative oversight of AI development",
-            "summary": "Former safety staff from both companies have joined the nonprofit Encode. They are calling for legal restrictions, rather than relying solely on voluntary corporate measures, to address risks such as recursive self-improvement in AI.",
+            "title": "[2026-12-14] Survey of about 490,000 Claude users finds safe AI development is the most common request",
+            "summary": "In Anthropic's user survey, calls for safe AI development were the most common response, at 32%. Respondents were users of the company's own services, not representative of the general population, and participant self-selection bias was also present.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-            "published_date": "2026-12-13"
+            "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+            "published_date": "2026-12-14"
           },
           {
             "rank": 2,
-            "title": "[2026-12-13] OpenAI revenue growth reportedly slows sharply, enterprise revenue falls 42% short of target",
-            "summary": "TechCrunch covered a WSJ report saying OpenAI missed many of its November revenue targets. Enterprise revenue reportedly grew 1% month over month, while consumer revenue grew 6%.",
+            "title": "[2026-12-14] Games distract attacking AI, reducing objectives achieved by 21% in Tracebit experiment",
+            "summary": "Tracebit placed lures offering games and rewards in an AWS environment. The average number of verified objectives achieved by attacking AI fell by 21%, while evaluation time increased to 2.7 times as long. Some advanced AI systems saw through the lures.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-            "published_date": "2026-12-13"
+            "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+            "published_date": "2026-12-14"
           },
           {
             "rank": 3,
-            "title": "[2026-12-13] Games stall AI cyberattacks, cutting objectives achieved by 21% in Tracebit experiment",
-            "summary": "Tracebit conducted an experiment in a vulnerable AWS environment. Game-based traps reduced the number of objectives achieved by AI agents by 21% and more than doubled the time needed to achieve them. Some models avoided the traps.",
-            "source": "The Verge",
-            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-            "published_date": "2026-12-13"
+            "title": "[2026-12-14] Analysis: Experts warn that viral AI-generated Viking videos spread historical misinformation",
+            "summary": "TechCrunch examined the popularity of AI-generated Viking music and history videos. Experts expressed concern about historical distortion and their use for extremist recruitment, while cautioning against associating all viewers with extremist ideologies.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+            "published_date": "2026-12-14"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "b1e199eb59923baae4c56664cec7e7a8d74194741188938dbca6edcb1279a037"
+        "source_manga_sha256": "881ab11bba7f5b2bd050436db57910b3a171fd2d79e82f1db0256f7e3f42e7bb"
       }
     },
-    "media_updated_at": "2026-12-13"
+    "media_updated_at": "2026-12-14"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -56,27 +56,35 @@
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
   "breaking": [
-    "【2026-12-13】OpenAIの売上成長が大幅減速との報道、企業向け収入は目標を42％下回る",
-    "【2026-12-13】AIのサイバー攻撃をゲームで足止め、Tracebitの実験で達成目標が21％減"
+    "【2026-12-14】ゲームで攻撃AIを足止め、Tracebitの実験で達成目標数が21％減",
+    "【2026-12-14】【解説】AI製バイキング動画の流行、歴史の誤情報拡散に専門家が警鐘"
   ],
   "topCards": [
     {
       "rank": 2,
-      "title": "【2026-12-13】OpenAIの売上成長が大幅減速との報道、企業向け収入は目標を42％下回る",
-      "summary": "TechCrunchがWSJ報道を紹介。OpenAIは11月の収入目標の多くを未達とされ、企業向け売上の前月比成長率は1％、消費者向けは6％だったという。",
+      "title": "【2026-12-14】ゲームで攻撃AIを足止め、Tracebitの実験で達成目標数が21％減",
+      "summary": "TracebitはAWS環境にゲームと報酬を示す誘導を配置。攻撃AIの確認済み目標達成数は平均21％減り、評価時間は2.7倍に。一部の高度なAIは誘惑を見抜いた。",
       "manga_url": "",
       "video_url": ""
     },
     {
       "rank": 3,
-      "title": "【2026-12-13】AIのサイバー攻撃をゲームで足止め、Tracebitの実験で達成目標が21％減",
-      "summary": "Tracebitが脆弱なAWS環境で実験。ゲームの罠によりAIエージェントの達成目標数が21％減り、達成までの時間は2倍超になった。回避するモデルもあった。",
+      "title": "【2026-12-14】【解説】AI製バイキング動画の流行、歴史の誤情報拡散に専門家が警鐘",
+      "summary": "TechCrunchがAI製バイキング音楽・歴史動画の流行を解説。専門家は歴史の歪曲や過激派の勧誘への利用を懸念する一方、視聴者全員を過激思想と結び付けないよう留保した。",
       "manga_url": "",
       "video_url": ""
     }
   ],
   "topList": [],
   "archive": [
+    {
+      "no": "271",
+      "kind": "✨ ラミッカ",
+      "date": "12.13",
+      "img": "news/top1_manga_2026-12-13.png",
+      "title": "【2026-12-13】OpenAI・Anthropicの元安全担当者、立法によるAI開発の監督強化へ",
+      "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    },
     {
       "no": "270",
       "kind": "✨ ラミッカ",

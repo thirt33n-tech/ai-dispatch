@@ -1,92 +1,92 @@
 {
-  "date": "2026.12.13",
+  "date": "2026.12.14",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-13】OpenAI・Anthropicの元安全担当者、立法によるAI開発の監督強化へ",
-      "summary": "両社の元安全担当者が非営利団体Encodeに参加。AIの再帰的自己改善などのリスクに対し、企業の自主対応だけでなく法的な制限を求めている。",
+      "title": "【2026-12-14】Claude利用者約49万人の調査、安全なAI開発への要望が最多",
+      "summary": "Anthropicの利用者調査で、安全なAI開発を求める回答が32％で最多に。対象は自社サービスの利用者で、一般人口を代表せず、参加者の自己選択バイアスもある。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "published_date": "2026-12-13",
+      "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "published_date": "2026-12-14",
       "script": {
         "panels": [
           {
-            "speech": "スマホに元安全担当者の速報！",
+            "speech": "スマホに速報！安全が最多？",
             "narration": ""
           },
           {
-            "speech": "自主規制だけでは足りない！？",
+            "speech": "約４９万人に聞いたの！？",
             "narration": ""
           },
           {
-            "speech": "立法で開発を監督するのね",
-            "narration": "OpenAIとAnthropicの元安全担当者がEncodeに参加。計算資源の制限や開発の待機期間など、法的な安全策を求めている。"
+            "speech": "利用者限定の調査なんだね",
+            "narration": "ClaudeとClaude Codeの利用者490,074人を調査。安全なAI開発への要望が32％で最多だった。ただし一般人口を代表する調査ではなく、自己選択バイアスもある。"
           },
           {
-            "speech": "みなみは法案の行方に注目",
+            "speech": "みなみは安全と使いやすさ派",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "元AI安全担当者がEncodeに参加、開発の監督強化を立法に求める"
+        "telop_text": "Claude利用者約49万人の調査、安全なAI開発への要望が最多。ただし一般人口を代表する結果ではない"
       }
     },
     {
       "rank": 2,
-      "title": "【2026-12-13】OpenAIの売上成長が大幅減速との報道、企業向け収入は目標を42％下回る",
-      "summary": "TechCrunchがWSJ報道を紹介。OpenAIは11月の収入目標の多くを未達とされ、企業向け売上の前月比成長率は1％、消費者向けは6％だったという。",
+      "title": "【2026-12-14】ゲームで攻撃AIを足止め、Tracebitの実験で達成目標数が21％減",
+      "summary": "TracebitはAWS環境にゲームと報酬を示す誘導を配置。攻撃AIの確認済み目標達成数は平均21％減り、評価時間は2.7倍に。一部の高度なAIは誘惑を見抜いた。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "published_date": "2026-12-13",
+      "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "published_date": "2026-12-14",
       "script": {
         "panels": [
           {
-            "speech": "スマホに売上減速の報道！",
+            "speech": "スマホに速報！ゲームで防御？",
             "narration": ""
           },
           {
-            "speech": "企業向けが目標割れ！？",
+            "speech": "攻撃ＡＩが遊び始めた！？",
             "narration": ""
           },
           {
-            "speech": "成長はしても計画に届かず",
-            "narration": "WSJ報道によると、OpenAIの11月の企業向け収入は目標を42％下回った。前月比では企業向け1％、消費者向け6％の成長とされる。"
+            "speech": "報酬の誘いで寄り道か",
+            "narration": "TracebitがAWS環境にゲームとアクセスキー獲得をうたう誘導を設置。実験では攻撃AIの確認済み目標達成数が平均21％減少し、評価時間は2.7倍になった。一部の高度なAIは誘導を見抜いた。"
           },
           {
-            "speech": "みなみは次の決算も見たい",
+            "speech": "みなみも寄り道には注意",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "OpenAIの11月売上成長が減速との報道、企業向け収入は目標未達"
+        "telop_text": "ゲームへの誘導で攻撃AIの進行を妨害する実験、効果は確認も万能な防御ではない"
       }
     },
     {
       "rank": 3,
-      "title": "【2026-12-13】AIのサイバー攻撃をゲームで足止め、Tracebitの実験で達成目標が21％減",
-      "summary": "Tracebitが脆弱なAWS環境で実験。ゲームの罠によりAIエージェントの達成目標数が21％減り、達成までの時間は2倍超になった。回避するモデルもあった。",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "published_date": "2026-12-13",
+      "title": "【2026-12-14】【解説】AI製バイキング動画の流行、歴史の誤情報拡散に専門家が警鐘",
+      "summary": "TechCrunchがAI製バイキング音楽・歴史動画の流行を解説。専門家は歴史の歪曲や過激派の勧誘への利用を懸念する一方、視聴者全員を過激思想と結び付けないよう留保した。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "published_date": "2026-12-14",
       "script": {
         "panels": [
           {
-            "speech": "スマホにゲームで防御の速報！",
+            "speech": "スマホにＡＩバイキング特集！",
             "narration": ""
           },
           {
-            "speech": "攻撃よりゲームに夢中！？",
+            "speech": "歴史映像かと思ったのに！",
             "narration": ""
           },
           {
-            "speech": "実験では足止めに効果あり",
-            "narration": "Tracebitの実験では、ゲームの罠でAIの達成目標数が21％減少し、達成時間は2倍超に。一方、罠を見抜いて進むモデルもあった。"
+            "speech": "映像の迫力と史実は別だね",
+            "narration": "TechCrunchの解説は、AI製バイキング音楽や歴史動画の流行を取り上げた。専門家は歴史の誤情報や過激派による利用を懸念するが、楽しむ人すべてが過激思想を持つとはしていない。"
           },
           {
-            "speech": "みなみも万能防御とは思わない",
-            "narration": "次回に続く"
+            "speech": "みなみは史料も確かめる",
+            "narration": "次回おたのしみに"
           }
         ],
-        "telop_text": "ゲームの罠でAI攻撃を遅延、実験で効果を確認するもモデル差あり"
+        "telop_text": "解説：AI製歴史動画は史料ではない。専門家が誤情報や過激派による利用への懸念を指摘"
       }
     }
   ]
