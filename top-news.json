@@ -1,50 +1,66 @@
 {
-  "dispatchNo": "272",
-  "dateLabel": "2026.12.14",
+  "dispatchNo": "273",
+  "dateLabel": "2026.12.15",
   "top1": {
-    "title": "【2026-12-14】Claude利用者約49万人の調査、安全なAI開発への要望が最多",
-    "lead1": "Anthropicの利用者490,074人への調査で、安全なAI開発への要望が32％と最多になった。",
-    "lead2": "AIへのアクセス改善は27％。自社サービス利用者の任意参加調査であり、一般社会全体の意見とは区別する必要がある。",
-    "manga_url": "news/top1_manga_2026-12-14.png",
+    "title": "【2026-12-15】OpenAI、音声でPCを高速操作するChatGPT新機能「Skydive」を公開",
+    "lead1": "OpenAIが、音声でPCを操作するChatGPTの新機能SkydiveをPro向けに公開した。",
+    "lead2": "同社は従来の音声機能比17倍の速度を主張。一方、計算資源の消費が大きく、利用時間の制約に注意が必要だ。",
+    "manga_url": "news/top1_manga_2026-12-15.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-14",
-        "manga_url": "news/top1_manga_2026-12-14_en.png",
-        "manga_sha256": "764656c52f524325e603361c890d719824702a4651e50abb7116dfb81d08ea33",
+        "date": "2026-12-15",
+        "manga_url": "news/top1_manga_2026-12-15_en.png",
+        "manga_sha256": "1be5d29556f53ddd93debe3e4fa6fcff03f0498a54e34cc23fd451bb6c45d8e9",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-14] Survey of about 490,000 Claude users finds safe AI development is the most common request",
-            "summary": "In Anthropic's user survey, calls for safe AI development were the most common response, at 32%. Respondents were users of the company's own services, not representative of the general population, and participant self-selection bias was also present.",
+            "title": "[2026-12-15] OpenAI releases Skydive, a new ChatGPT feature for fast voice-controlled PC operation",
+            "summary": "OpenAI released Skydive for Pro users, integrating voice instructions with PC operation. OpenAI claims it is 17 times faster than its previous voice capabilities, but its high computing resource consumption limits usage time.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-            "published_date": "2026-12-14"
+            "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+            "published_date": "2026-12-15"
           },
           {
             "rank": 2,
-            "title": "[2026-12-14] Games distract attacking AI, reducing objectives achieved by 21% in Tracebit experiment",
-            "summary": "Tracebit placed lures offering games and rewards in an AWS environment. The average number of verified objectives achieved by attacking AI fell by 21%, while evaluation time increased to 2.7 times as long. Some advanced AI systems saw through the lures.",
+            "title": "[2026-12-15] Google launches new Gemini agent supporting shopping and phone calls on users' behalf",
+            "summary": "Google is rolling out its consumer Gemini agent in four countries, including the United States. It works across Google apps within a single conversation to help with product research, orders and calls to stores.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-            "published_date": "2026-12-14"
+            "source_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+            "published_date": "2026-12-15"
           },
           {
             "rank": 3,
-            "title": "[2026-12-14] Analysis: Experts warn that viral AI-generated Viking videos spread historical misinformation",
-            "summary": "TechCrunch examined the popularity of AI-generated Viking music and history videos. Experts expressed concern about historical distortion and their use for extremist recruitment, while cautioning against associating all viewers with extremist ideologies.",
+            "title": "[2026-12-15] Meta reportedly planned to scan up to 20 million books for AI training",
+            "summary": "Reports citing internal documents that surfaced in copyright litigation say Meta was pursuing a plan to purchase and scan large quantities of books. It is unclear whether any books were destroyed, and the company asserts fair use.",
+            "source": "The Verge",
+            "source_url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+            "published_date": "2026-12-15"
+          },
+          {
+            "rank": 4,
+            "title": "[2026-12-15] Apple expands Siri AI app controls, delays full release of two features including conversation summaries",
+            "summary": "Apple's 27.3 update expands capabilities including Siri AI control of Apple's own apps. Meanwhile, the full releases of Siri Recap for conversation summaries and Live Rewind for transcription have been delayed for improvements, with both remaining in beta.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-            "published_date": "2026-12-14"
+            "source_url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+            "published_date": "2026-12-15"
+          },
+          {
+            "rank": 5,
+            "title": "[2026-12-15] Apple CEO Ternus explains strategy that also emphasizes other companies' AI in interview",
+            "summary": "CEO John Ternus outlined Apple's AI strategy in an interview. He said the company aims to make devices best suited to AI, including AI from other companies, and emphasized privacy protection and addressing security risks.",
+            "source": "The Verge",
+            "source_url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+            "published_date": "2026-12-15"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "881ab11bba7f5b2bd050436db57910b3a171fd2d79e82f1db0256f7e3f42e7bb"
+        "source_manga_sha256": "7db931b19872e6bbee157f40855f7de7591f075530a5729c5554d6a60bb0c79b"
       }
     },
-    "media_updated_at": "2026-12-14"
+    "media_updated_at": "2026-12-15"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -56,27 +72,46 @@
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
   "breaking": [
-    "【2026-12-14】ゲームで攻撃AIを足止め、Tracebitの実験で達成目標数が21％減",
-    "【2026-12-14】【解説】AI製バイキング動画の流行、歴史の誤情報拡散に専門家が警鐘"
+    "【2026-12-15】Google、買い物や電話代行に対応する新しいGemini agentを提供開始",
+    "【2026-12-15】Meta、AI学習用に最大2000万冊の書籍スキャンを計画と報道",
+    "【2026-12-15】Apple、Siri AIのアプリ操作を拡充、音声要約など2機能は正式公開を延期",
+    "【2026-12-15】AppleのTernus CEO、インタビューで他社AIも重視する戦略を説明"
   ],
   "topCards": [
     {
       "rank": 2,
-      "title": "【2026-12-14】ゲームで攻撃AIを足止め、Tracebitの実験で達成目標数が21％減",
-      "summary": "TracebitはAWS環境にゲームと報酬を示す誘導を配置。攻撃AIの確認済み目標達成数は平均21％減り、評価時間は2.7倍に。一部の高度なAIは誘惑を見抜いた。",
+      "title": "【2026-12-15】Google、買い物や電話代行に対応する新しいGemini agentを提供開始",
+      "summary": "Googleが個人向けGemini agentを米国など4カ国で展開。単一の会話でGoogleアプリを横断し、商品調査や注文、店舗への電話などを支援する。",
       "manga_url": "",
       "video_url": ""
     },
     {
       "rank": 3,
-      "title": "【2026-12-14】【解説】AI製バイキング動画の流行、歴史の誤情報拡散に専門家が警鐘",
-      "summary": "TechCrunchがAI製バイキング音楽・歴史動画の流行を解説。専門家は歴史の歪曲や過激派の勧誘への利用を懸念する一方、視聴者全員を過激思想と結び付けないよう留保した。",
+      "title": "【2026-12-15】Meta、AI学習用に最大2000万冊の書籍スキャンを計画と報道",
+      "summary": "著作権訴訟で表面化した内部資料について、Metaが大量の書籍を購入・スキャンする計画を進めていたと報道。書籍破壊の有無は不明で、同社はフェアユースを主張する。",
       "manga_url": "",
       "video_url": ""
     }
   ],
-  "topList": [],
+  "topList": [
+    {
+      "rank": 4,
+      "title": "【2026-12-15】Apple、Siri AIのアプリ操作を拡充、音声要約など2機能は正式公開を延期"
+    },
+    {
+      "rank": 5,
+      "title": "【2026-12-15】AppleのTernus CEO、インタビューで他社AIも重視する戦略を説明"
+    }
+  ],
   "archive": [
+    {
+      "no": "272",
+      "kind": "✨ ラミッカ",
+      "date": "12.14",
+      "img": "news/top1_manga_2026-12-14.png",
+      "title": "【2026-12-14】Claude利用者約49万人の調査、安全なAI開発への要望が最多",
+      "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+    },
     {
       "no": "271",
       "kind": "✨ ラミッカ",

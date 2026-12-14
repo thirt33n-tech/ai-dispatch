@@ -1,92 +1,150 @@
 {
-  "date": "2026.12.14",
+  "date": "2026.12.15",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-14】Claude利用者約49万人の調査、安全なAI開発への要望が最多",
-      "summary": "Anthropicの利用者調査で、安全なAI開発を求める回答が32％で最多に。対象は自社サービスの利用者で、一般人口を代表せず、参加者の自己選択バイアスもある。",
+      "title": "【2026-12-15】OpenAI、音声でPCを高速操作するChatGPT新機能「Skydive」を公開",
+      "summary": "音声指示とPC操作を統合したSkydiveをPro向けに公開。OpenAIは従来の音声機能比17倍の速度を主張する一方、計算資源の消費が大きく利用時間に制約がある。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "published_date": "2026-12-14",
+      "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "published_date": "2026-12-15",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！安全が最多？",
+            "speech": "スマホに速報！声でＰＣ操作？",
             "narration": ""
           },
           {
-            "speech": "約４９万人に聞いたの！？",
+            "speech": "１７倍速って本当！？",
             "narration": ""
           },
           {
-            "speech": "利用者限定の調査なんだね",
-            "narration": "ClaudeとClaude Codeの利用者490,074人を調査。安全なAI開発への要望が32％で最多だった。ただし一般人口を代表する調査ではなく、自己選択バイアスもある。"
+            "speech": "速さと利用枠を確認しよう",
+            "narration": "OpenAIがSkydiveをPro向けに公開。音声指示でPCを操作でき、同社は従来の音声機能比17倍の速度を主張。計算資源の消費は大きい。"
           },
           {
-            "speech": "みなみは安全と使いやすさ派",
+            "speech": "みなみは頼む作業を厳選！",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Claude利用者約49万人の調査、安全なAI開発への要望が最多。ただし一般人口を代表する結果ではない"
+        "telop_text": "OpenAIがSkydiveを公開、音声による高速PC操作と大きな計算資源消費が特徴"
       }
     },
     {
       "rank": 2,
-      "title": "【2026-12-14】ゲームで攻撃AIを足止め、Tracebitの実験で達成目標数が21％減",
-      "summary": "TracebitはAWS環境にゲームと報酬を示す誘導を配置。攻撃AIの確認済み目標達成数は平均21％減り、評価時間は2.7倍に。一部の高度なAIは誘惑を見抜いた。",
+      "title": "【2026-12-15】Google、買い物や電話代行に対応する新しいGemini agentを提供開始",
+      "summary": "Googleが個人向けGemini agentを米国など4カ国で展開。単一の会話でGoogleアプリを横断し、商品調査や注文、店舗への電話などを支援する。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "published_date": "2026-12-14",
+      "source_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "published_date": "2026-12-15",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！ゲームで防御？",
+            "speech": "スマホに速報！代理で電話？",
             "narration": ""
           },
           {
-            "speech": "攻撃ＡＩが遊び始めた！？",
+            "speech": "買い物まで任せられる！？",
             "narration": ""
           },
           {
-            "speech": "報酬の誘いで寄り道か",
-            "narration": "TracebitがAWS環境にゲームとアクセスキー獲得をうたう誘導を設置。実験では攻撃AIの確認済み目標達成数が平均21％減少し、評価時間は2.7倍になった。一部の高度なAIは誘導を見抜いた。"
+            "speech": "まずは４カ国で展開だね",
+            "narration": "新しいGemini agentはGmailやCalendarなどと連携し、商品調査や注文、電話代行に対応。米国、カナダ、豪州、韓国で提供を開始。"
           },
           {
-            "speech": "みなみも寄り道には注意",
+            "speech": "みなみの予約も頼めるかな",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "ゲームへの誘導で攻撃AIの進行を妨害する実験、効果は確認も万能な防御ではない"
+        "telop_text": "Googleが新Gemini agentを4カ国で展開、アプリ横断の作業や買い物・電話代行を支援"
       }
     },
     {
       "rank": 3,
-      "title": "【2026-12-14】【解説】AI製バイキング動画の流行、歴史の誤情報拡散に専門家が警鐘",
-      "summary": "TechCrunchがAI製バイキング音楽・歴史動画の流行を解説。専門家は歴史の歪曲や過激派の勧誘への利用を懸念する一方、視聴者全員を過激思想と結び付けないよう留保した。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "published_date": "2026-12-14",
+      "title": "【2026-12-15】Meta、AI学習用に最大2000万冊の書籍スキャンを計画と報道",
+      "summary": "著作権訴訟で表面化した内部資料について、Metaが大量の書籍を購入・スキャンする計画を進めていたと報道。書籍破壊の有無は不明で、同社はフェアユースを主張する。",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "published_date": "2026-12-15",
       "script": {
         "panels": [
           {
-            "speech": "スマホにＡＩバイキング特集！",
+            "speech": "スマホに速報！本をＡＩ学習に？",
             "narration": ""
           },
           {
-            "speech": "歴史映像かと思ったのに！",
+            "speech": "最大２０００万冊の計画！？",
             "narration": ""
           },
           {
-            "speech": "映像の迫力と史実は別だね",
-            "narration": "TechCrunchの解説は、AI製バイキング音楽や歴史動画の流行を取り上げた。専門家は歴史の誤情報や過激派による利用を懸念するが、楽しむ人すべてが過激思想を持つとはしていない。"
+            "speech": "計画と実施は分けて見よう",
+            "narration": "訴訟で明らかになった内部資料に、最大2000万冊の購入・スキャン計画があったと報道。書籍破壊の有無は不明。Metaはフェアユースを主張する。"
           },
           {
-            "speech": "みなみは史料も確かめる",
+            "speech": "買えば学習も自由なのかな",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "Metaの大量書籍スキャン計画が報道、AI学習と著作権をめぐる対立が焦点"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "【2026-12-15】Apple、Siri AIのアプリ操作を拡充、音声要約など2機能は正式公開を延期",
+      "summary": "Appleの27.3更新でSiri AIによる純正アプリ操作などが拡充。一方、会話要約のSiri Recapと文字起こしのLive Rewindは改善のため正式公開を延期し、ベータ提供を続ける。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "published_date": "2026-12-15",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホに速報！Ｓｉｒｉが進化？",
+            "narration": ""
+          },
+          {
+            "speech": "でも音声２機能は延期！？",
+            "narration": ""
+          },
+          {
+            "speech": "正式版とベータは別なんだ",
+            "narration": "27.3更新でSiri AIの純正アプリ操作などを拡充。Siri RecapとLive Rewindは改善や意見への対応のため正式公開を延期し、ベータ提供を継続する。"
+          },
+          {
+            "speech": "みなみは完成度を待ちたい",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "AppleがSiri AIの操作機能を拡充、Siri RecapとLive Rewindの正式公開は延期"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "【2026-12-15】AppleのTernus CEO、インタビューで他社AIも重視する戦略を説明",
+      "summary": "John Ternus CEOがインタビューでAI戦略を説明。他社製も含むAIに最適な端末を目指すと述べ、プライバシー保護とセキュリティーリスクへの対応を強調した。",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "published_date": "2026-12-15",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホに社長のＡＩ発言！",
+            "narration": ""
+          },
+          {
+            "speech": "Ｓｉｒｉ以外も使うんだ！？",
+            "narration": ""
+          },
+          {
+            "speech": "新製品でなく戦略の話だね",
+            "narration": "インタビューでTernus CEOは他社製AIも試すと説明。Apple端末を幅広いAIに適したものにする方針と、プライバシー・安全対策の重要性を語った。"
+          },
+          {
+            "speech": "みなみも用途で選びたい",
             "narration": "次回おたのしみに"
           }
         ],
-        "telop_text": "解説：AI製歴史動画は史料ではない。専門家が誤情報や過激派による利用への懸念を指摘"
+        "telop_text": "インタビュー：AppleのTernus CEO、他社AIも重視する端末戦略と安全対策を説明"
       }
     }
   ]
