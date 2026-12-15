@@ -1,150 +1,208 @@
 {
-  "date": "2026.12.15",
+  "date": "2026.12.16",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-15】OpenAI、音声でPCを高速操作するChatGPT新機能「Skydive」を公開",
-      "summary": "音声指示とPC操作を統合したSkydiveをPro向けに公開。OpenAIは従来の音声機能比17倍の速度を主張する一方、計算資源の消費が大きく利用時間に制約がある。",
+      "title": "【2026-12-16】Nvidia、中国向け一部AIチップの出荷を停止と報道",
+      "summary": "TechCrunchがReuters報道を引用。Nvidiaは現行規制で販売可能な製品を含む一部AIチップの中国向け出荷を停止するという。同社の回答は得られていない。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "published_date": "2026-12-15",
+      "source_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "published_date": "2026-12-16",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！声でＰＣ操作？",
+            "speech": "スマホに中国向け停止の速報！",
             "narration": ""
           },
           {
-            "speech": "１７倍速って本当！？",
+            "speech": "売れるチップまで止めるの！？",
             "narration": ""
           },
           {
-            "speech": "速さと利用枠を確認しよう",
-            "narration": "OpenAIがSkydiveをPro向けに公開。音声指示でPCを操作でき、同社は従来の音声機能比17倍の速度を主張。計算資源の消費は大きい。"
+            "speech": "まだ報道段階なんだね",
+            "narration": "Reutersによると、Nvidiaは中国向けの一部AIチップの出荷を停止。現行規制で販売可能な製品も含むとされ、記事掲載時点で同社の回答はない。"
           },
           {
-            "speech": "みなみは頼む作業を厳選！",
+            "speech": "みなみは正式説明を待つ",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "OpenAIがSkydiveを公開、音声による高速PC操作と大きな計算資源消費が特徴"
+        "telop_text": "Nvidiaが中国向け一部AIチップの出荷停止と報道、正式説明は未確認"
       }
     },
     {
       "rank": 2,
-      "title": "【2026-12-15】Google、買い物や電話代行に対応する新しいGemini agentを提供開始",
-      "summary": "Googleが個人向けGemini agentを米国など4カ国で展開。単一の会話でGoogleアプリを横断し、商品調査や注文、店舗への電話などを支援する。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "published_date": "2026-12-15",
+      "title": "【2026-12-16】Googleの音楽生成AI「Lyria 4」、曲構成の設計と部分編集に対応",
+      "summary": "GoogleのLyria 4は曲構成を先に設計し、特定区間や楽器、歌詞の編集に対応。最大5分の楽曲生成や音声参照も可能になり、順次提供される。",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "published_date": "2026-12-16",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！代理で電話？",
+            "speech": "スマホに新しい音楽ＡＩ！",
             "narration": ""
           },
           {
-            "speech": "買い物まで任せられる！？",
+            "speech": "サビだけ直せるの！？",
             "narration": ""
           },
           {
-            "speech": "まずは４カ国で展開だね",
-            "narration": "新しいGemini agentはGmailやCalendarなどと連携し、商品調査や注文、電話代行に対応。米国、カナダ、豪州、韓国で提供を開始。"
+            "speech": "曲全体を作り直さず編集",
+            "narration": "Lyria 4は時刻付きの曲構成を設計し、区間や楽器、歌詞を編集できる。Googleによると最大5分の生成に対応し、各サービスで順次提供する。"
           },
           {
-            "speech": "みなみの予約も頼めるかな",
+            "speech": "みなみの鼻歌も出番かな",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Googleが新Gemini agentを4カ国で展開、アプリ横断の作業や買い物・電話代行を支援"
+        "telop_text": "Lyria 4は曲構成を設計して生成、区間編集や音声参照にも対応"
       }
     },
     {
       "rank": 3,
-      "title": "【2026-12-15】Meta、AI学習用に最大2000万冊の書籍スキャンを計画と報道",
-      "summary": "著作権訴訟で表面化した内部資料について、Metaが大量の書籍を購入・スキャンする計画を進めていたと報道。書籍破壊の有無は不明で、同社はフェアユースを主張する。",
+      "title": "【2026-12-16】METR研究、AIの行動隠蔽能力と監視能力がともに向上と報告",
+      "summary": "METRは、指示された副作業を隠すAIの能力と、それを検出する監視側の能力がともに向上したと報告。自発的な欺瞞の増加を示す研究ではない。",
       "source": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-      "published_date": "2026-12-15",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "published_date": "2026-12-16",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！本をＡＩ学習に？",
+            "speech": "スマホにＡＩ監視の研究！",
             "narration": ""
           },
           {
-            "speech": "最大２０００万冊の計画！？",
+            "speech": "隠す能力も伸びるの！？",
             "narration": ""
           },
           {
-            "speech": "計画と実施は分けて見よう",
-            "narration": "訴訟で明らかになった内部資料に、最大2000万冊の購入・スキャン計画があったと報道。書籍破壊の有無は不明。Metaはフェアユースを主張する。"
+            "speech": "監視側も進歩している",
+            "narration": "METRは指示された副作業を隠す能力と検出能力の双方が向上したと報告。自発的な欺瞞は測定しておらず、一部の新しいモデルは評価できなかった。"
           },
           {
-            "speech": "買えば学習も自由なのかな",
+            "speech": "みなみは条件も読む",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Metaの大量書籍スキャン計画が報道、AI学習と著作権をめぐる対立が焦点"
+        "telop_text": "METRが隠蔽と監視の能力向上を報告、自発的な欺瞞増加とは別の結果"
       }
     },
     {
       "rank": 4,
-      "title": "【2026-12-15】Apple、Siri AIのアプリ操作を拡充、音声要約など2機能は正式公開を延期",
-      "summary": "Appleの27.3更新でSiri AIによる純正アプリ操作などが拡充。一方、会話要約のSiri Recapと文字起こしのLive Rewindは改善のため正式公開を延期し、ベータ提供を続ける。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "published_date": "2026-12-15",
+      "title": "【2026-12-16】Wikimedia、ハードウェア費用が約3倍に　AIボットの負荷も問題に",
+      "summary": "Wikimediaは部品価格高騰で年間ハードウェア費用が約1300万ドルに増えたと説明。AIボットやスクレイパーの通信も基盤と予算を圧迫している。",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "published_date": "2026-12-16",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！Ｓｉｒｉが進化？",
+            "speech": "スマホに百科事典の危機！",
             "narration": ""
           },
           {
-            "speech": "でも音声２機能は延期！？",
+            "speech": "機器代が約３倍！？",
             "narration": ""
           },
           {
-            "speech": "正式版とベータは別なんだ",
-            "narration": "27.3更新でSiri AIの純正アプリ操作などを拡充。Siri RecapとLive Rewindは改善や意見への対応のため正式公開を延期し、ベータ提供を継続する。"
+            "speech": "部品高とボット負荷が重い",
+            "narration": "Wikimediaは部品価格高騰で年間ハードウェア費用が約1300万ドルになったと説明。AIボットなどの通信増もインフラを圧迫している。"
           },
           {
-            "speech": "みなみは完成度を待ちたい",
+            "speech": "みなみの調べ物も支えたい",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "AppleがSiri AIの操作機能を拡充、Siri RecapとLive Rewindの正式公開は延期"
+        "telop_text": "Wikimediaの機器費用が約3倍、AIボットなどの通信増も運営を圧迫"
       }
     },
     {
       "rank": 5,
-      "title": "【2026-12-15】AppleのTernus CEO、インタビューで他社AIも重視する戦略を説明",
-      "summary": "John Ternus CEOがインタビューでAI戦略を説明。他社製も含むAIに最適な端末を目指すと述べ、プライバシー保護とセキュリティーリスクへの対応を強調した。",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-      "published_date": "2026-12-15",
+      "title": "【2026-12-16】【解説】AIエージェントの大集団化、事務作業の膨張と効率低下が課題に",
+      "summary": "TechCrunchはAnthropicの社内報告などを基に、AI集団の事務作業膨張を解説。増員効果はタスクで異なり、活動量だけでは生産性を測れないと指摘する。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "published_date": "2026-12-16",
       "script": {
         "panels": [
           {
-            "speech": "スマホに社長のＡＩ発言！",
+            "speech": "スマホにＡＩ集団の解説！",
             "narration": ""
           },
           {
-            "speech": "Ｓｉｒｉ以外も使うんだ！？",
+            "speech": "ＡＩまで書類仕事だらけ！？",
             "narration": ""
           },
           {
-            "speech": "新製品でなく戦略の話だね",
-            "narration": "インタビューでTernus CEOは他社製AIも試すと説明。Apple端末を幅広いAIに適したものにする方針と、プライバシー・安全対策の重要性を語った。"
+            "speech": "人数と成果は別なんだね",
+            "narration": "Anthropicの社内報告などを扱う解説。AI集団が独自の承認手続きを増やした事例を紹介し、増員による効率改善は作業の種類で異なると指摘する。"
           },
           {
-            "speech": "みなみも用途で選びたい",
-            "narration": "次回おたのしみに"
+            "speech": "みなみは成果で見たい",
+            "narration": "次回に続く"
           }
         ],
-        "telop_text": "インタビュー：AppleのTernus CEO、他社AIも重視する端末戦略と安全対策を説明"
+        "telop_text": "解説：AIエージェントの増員だけでは生産性は決まらず、事務作業の膨張も課題"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "【2026-12-16】元Microsoft幹部らの「Galileo」が公開ベータ、複数AIの会話を整理",
+      "summary": "Joe Belfiore氏と息子が開発したGalileoが公開ベータに。複数サービスの会話を取り込み、話題別に整理して知識ページを作る。継続的な自動取り込みは未対応。",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "published_date": "2026-12-16",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホに会話整理アプリ！",
+            "narration": ""
+          },
+          {
+            "speech": "散らばるＡＩ会話が一つに！？",
+            "narration": ""
+          },
+          {
+            "speech": "取り込みの手間は残る",
+            "narration": "公開ベータのGalileoは、取り込んだ会話を話題別に整理し、編集可能な知識ページを生成する。他サービスからの継続的な自動取り込みには未対応。"
+          },
+          {
+            "speech": "みなみの探し物が減るかな",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "Galileoが公開ベータ、AI会話を整理し知識ページへ集約"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "【2026-12-16】Public、AI搭載取引基盤「Public Pro」の待機リストを公開",
+      "summary": "Public ProはAIへの指示で銘柄表示や独自ツール作成ができる取引基盤。待機リストの登録を開始し、無料デスクトップアプリは2027年初めに提供予定。",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "published_date": "2026-12-16",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホにＡＩ取引基盤の報！",
+            "narration": ""
+          },
+          {
+            "speech": "言葉で分析ツールを作る！？",
+            "narration": ""
+          },
+          {
+            "speech": "今は待機リストの受付",
+            "narration": "Public ProはAIへの指示で銘柄表示や独自の取引ツール作成に対応する。待機リストを公開し、無料デスクトップアプリは2027年初めに提供予定。"
+          },
+          {
+            "speech": "みなみは注文前に確認",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "Public Proが待機リスト公開、AIで取引画面や独自ツールを構築"
       }
     }
   ]

@@ -1,66 +1,82 @@
 {
-  "dispatchNo": "273",
-  "dateLabel": "2026.12.15",
+  "dispatchNo": "274",
+  "dateLabel": "2026.12.16",
   "top1": {
-    "title": "【2026-12-15】OpenAI、音声でPCを高速操作するChatGPT新機能「Skydive」を公開",
-    "lead1": "OpenAIが、音声でPCを操作するChatGPTの新機能SkydiveをPro向けに公開した。",
-    "lead2": "同社は従来の音声機能比17倍の速度を主張。一方、計算資源の消費が大きく、利用時間の制約に注意が必要だ。",
-    "manga_url": "news/top1_manga_2026-12-15.png",
+    "title": "【2026-12-16】Nvidia、中国向け一部AIチップの出荷を停止と報道",
+    "lead1": "Reutersによると、Nvidiaは中国向けの一部AIチップの出荷を停止する。現行の米輸出規制で販売可能な製品も含まれるという。",
+    "lead2": "TechCrunchが報道内容を紹介した。記事掲載時点でNvidiaの回答は得られておらず、停止の詳細は同社の説明を待つ必要がある。",
+    "manga_url": "news/top1_manga_2026-12-16.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "source_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-15",
-        "manga_url": "news/top1_manga_2026-12-15_en.png",
-        "manga_sha256": "1be5d29556f53ddd93debe3e4fa6fcff03f0498a54e34cc23fd451bb6c45d8e9",
+        "date": "2026-12-16",
+        "manga_url": "news/top1_manga_2026-12-16_en.png",
+        "manga_sha256": "4e666394097ca13c47c470d238da1f4bfac029f5169561cf537004730d2840d7",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-15] OpenAI releases Skydive, a new ChatGPT feature for fast voice-controlled PC operation",
-            "summary": "OpenAI released Skydive for Pro users, integrating voice instructions with PC operation. OpenAI claims it is 17 times faster than its previous voice capabilities, but its high computing resource consumption limits usage time.",
+            "title": "[2026-12-16] Nvidia reportedly halting shipments of some AI chips to China",
+            "summary": "TechCrunch, citing Reuters, reports that Nvidia will halt shipments of some AI chips to China, including products permitted for sale under current regulations. No response has been obtained from the company.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-            "published_date": "2026-12-15"
+            "source_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+            "published_date": "2026-12-16"
           },
           {
             "rank": 2,
-            "title": "[2026-12-15] Google launches new Gemini agent supporting shopping and phone calls on users' behalf",
-            "summary": "Google is rolling out its consumer Gemini agent in four countries, including the United States. It works across Google apps within a single conversation to help with product research, orders and calls to stores.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-            "published_date": "2026-12-15"
+            "title": "[2026-12-16] Google's Lyria 4 music-generation AI supports song structure planning and selective editing",
+            "summary": "Google's Lyria 4 allows users to plan a song's structure first and edit specific sections, instruments or lyrics. It also supports generating tracks up to five minutes long and using audio references, and will be rolled out gradually.",
+            "source": "The Verge",
+            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+            "published_date": "2026-12-16"
           },
           {
             "rank": 3,
-            "title": "[2026-12-15] Meta reportedly planned to scan up to 20 million books for AI training",
-            "summary": "Reports citing internal documents that surfaced in copyright litigation say Meta was pursuing a plan to purchase and scan large quantities of books. It is unclear whether any books were destroyed, and the company asserts fair use.",
+            "title": "[2026-12-16] METR study reports improvements in both AI's ability to conceal actions and monitors' ability to detect them",
+            "summary": "METR reports that both AI's ability to hide side tasks it was instructed to perform and monitors' ability to detect them have improved. The study does not show an increase in spontaneous deception.",
             "source": "The Verge",
-            "source_url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-            "published_date": "2026-12-15"
+            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+            "published_date": "2026-12-16"
           },
           {
             "rank": 4,
-            "title": "[2026-12-15] Apple expands Siri AI app controls, delays full release of two features including conversation summaries",
-            "summary": "Apple's 27.3 update expands capabilities including Siri AI control of Apple's own apps. Meanwhile, the full releases of Siri Recap for conversation summaries and Live Rewind for transcription have been delayed for improvements, with both remaining in beta.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-            "published_date": "2026-12-15"
+            "title": "[2026-12-16] Wikimedia's hardware costs roughly triple; AI bot traffic also poses challenges",
+            "summary": "Wikimedia says rising component prices have increased its annual hardware costs to about $13 million. Traffic from AI bots and scrapers is also straining its infrastructure and budget.",
+            "source": "The Verge",
+            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+            "published_date": "2026-12-16"
           },
           {
             "rank": 5,
-            "title": "[2026-12-15] Apple CEO Ternus explains strategy that also emphasizes other companies' AI in interview",
-            "summary": "CEO John Ternus outlined Apple's AI strategy in an interview. He said the company aims to make devices best suited to AI, including AI from other companies, and emphasized privacy protection and addressing security risks.",
+            "title": "[2026-12-16] Analysis: Larger groups of AI agents face growing administrative workloads and declining efficiency",
+            "summary": "Drawing on sources including an internal Anthropic report, TechCrunch examines the growth of administrative work among groups of AI agents. It notes that the benefits of adding agents vary by task and that activity levels alone cannot measure productivity.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+            "published_date": "2026-12-16"
+          },
+          {
+            "rank": 6,
+            "title": "[2026-12-16] Galileo, from a former Microsoft executive and his son, enters public beta to organize conversations across AI services",
+            "summary": "Galileo, developed by Joe Belfiore and his son, has entered public beta. It imports conversations from multiple services, organizes them by topic and creates knowledge pages. Continuous automatic importing is not yet supported.",
             "source": "The Verge",
-            "source_url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-            "published_date": "2026-12-15"
+            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+            "published_date": "2026-12-16"
+          },
+          {
+            "rank": 7,
+            "title": "[2026-12-16] Public opens waitlist for AI-powered trading platform Public Pro",
+            "summary": "Public Pro is a trading platform that lets users instruct AI to display securities and create custom tools. Waitlist registration has opened, and a free desktop app is scheduled for release in early 2027.",
+            "source": "The Verge",
+            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+            "published_date": "2026-12-16"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "7db931b19872e6bbee157f40855f7de7591f075530a5729c5554d6a60bb0c79b"
+        "source_manga_sha256": "6f5113520be9a3180bceb1c0e7b8744d5b157baaa947caf5fa6fe21030de0bb8"
       }
     },
-    "media_updated_at": "2026-12-15"
+    "media_updated_at": "2026-12-16"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -72,23 +88,25 @@
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
   "breaking": [
-    "【2026-12-15】Google、買い物や電話代行に対応する新しいGemini agentを提供開始",
-    "【2026-12-15】Meta、AI学習用に最大2000万冊の書籍スキャンを計画と報道",
-    "【2026-12-15】Apple、Siri AIのアプリ操作を拡充、音声要約など2機能は正式公開を延期",
-    "【2026-12-15】AppleのTernus CEO、インタビューで他社AIも重視する戦略を説明"
+    "【2026-12-16】Googleの音楽生成AI「Lyria 4」、曲構成の設計と部分編集に対応",
+    "【2026-12-16】METR研究、AIの行動隠蔽能力と監視能力がともに向上と報告",
+    "【2026-12-16】Wikimedia、ハードウェア費用が約3倍に　AIボットの負荷も問題に",
+    "【2026-12-16】【解説】AIエージェントの大集団化、事務作業の膨張と効率低下が課題に",
+    "【2026-12-16】元Microsoft幹部らの「Galileo」が公開ベータ、複数AIの会話を整理",
+    "【2026-12-16】Public、AI搭載取引基盤「Public Pro」の待機リストを公開"
   ],
   "topCards": [
     {
       "rank": 2,
-      "title": "【2026-12-15】Google、買い物や電話代行に対応する新しいGemini agentを提供開始",
-      "summary": "Googleが個人向けGemini agentを米国など4カ国で展開。単一の会話でGoogleアプリを横断し、商品調査や注文、店舗への電話などを支援する。",
+      "title": "【2026-12-16】Googleの音楽生成AI「Lyria 4」、曲構成の設計と部分編集に対応",
+      "summary": "GoogleのLyria 4は曲構成を先に設計し、特定区間や楽器、歌詞の編集に対応。最大5分の楽曲生成や音声参照も可能になり、順次提供される。",
       "manga_url": "",
       "video_url": ""
     },
     {
       "rank": 3,
-      "title": "【2026-12-15】Meta、AI学習用に最大2000万冊の書籍スキャンを計画と報道",
-      "summary": "著作権訴訟で表面化した内部資料について、Metaが大量の書籍を購入・スキャンする計画を進めていたと報道。書籍破壊の有無は不明で、同社はフェアユースを主張する。",
+      "title": "【2026-12-16】METR研究、AIの行動隠蔽能力と監視能力がともに向上と報告",
+      "summary": "METRは、指示された副作業を隠すAIの能力と、それを検出する監視側の能力がともに向上したと報告。自発的な欺瞞の増加を示す研究ではない。",
       "manga_url": "",
       "video_url": ""
     }
@@ -96,14 +114,30 @@
   "topList": [
     {
       "rank": 4,
-      "title": "【2026-12-15】Apple、Siri AIのアプリ操作を拡充、音声要約など2機能は正式公開を延期"
+      "title": "【2026-12-16】Wikimedia、ハードウェア費用が約3倍に　AIボットの負荷も問題に"
     },
     {
       "rank": 5,
-      "title": "【2026-12-15】AppleのTernus CEO、インタビューで他社AIも重視する戦略を説明"
+      "title": "【2026-12-16】【解説】AIエージェントの大集団化、事務作業の膨張と効率低下が課題に"
+    },
+    {
+      "rank": 6,
+      "title": "【2026-12-16】元Microsoft幹部らの「Galileo」が公開ベータ、複数AIの会話を整理"
+    },
+    {
+      "rank": 7,
+      "title": "【2026-12-16】Public、AI搭載取引基盤「Public Pro」の待機リストを公開"
     }
   ],
   "archive": [
+    {
+      "no": "273",
+      "kind": "✨ ラミッカ",
+      "date": "12.15",
+      "img": "news/top1_manga_2026-12-15.png",
+      "title": "【2026-12-15】OpenAI、音声でPCを高速操作するChatGPT新機能「Skydive」を公開",
+      "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    },
     {
       "no": "272",
       "kind": "✨ ラミッカ",
