@@ -1,208 +1,208 @@
 {
-  "date": "2026.12.16",
+  "date": "2026.12.17",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-16】Nvidia、中国向け一部AIチップの出荷を停止と報道",
-      "summary": "TechCrunchがReuters報道を引用。Nvidiaは現行規制で販売可能な製品を含む一部AIチップの中国向け出荷を停止するという。同社の回答は得られていない。",
+      "title": "【2026-12-17】Google、学校で検索のAI機能を無効化可能に　FTCと10億ドルで和解",
+      "summary": "GoogleはFTCとの10億ドルの和解を受け、学校がAI機能なしの検索を選べるようにすると発表。保護者向けの制御機能も今後提供する。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "published_date": "2026-12-16",
+      "source_url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "published_date": "2026-12-17",
       "script": {
         "panels": [
           {
-            "speech": "スマホに中国向け停止の速報！",
+            "speech": "スマホに速報！学校の検索が？",
             "narration": ""
           },
           {
-            "speech": "売れるチップまで止めるの！？",
+            "speech": "ＡＩなしを選べるの！？",
             "narration": ""
           },
           {
-            "speech": "まだ報道段階なんだね",
-            "narration": "Reutersによると、Nvidiaは中国向けの一部AIチップの出荷を停止。現行規制で販売可能な製品も含むとされ、記事掲載時点で同社の回答はない。"
+            "speech": "学校と家庭に選択権だね",
+            "narration": "GoogleはFTCとの10億ドルの和解を受け、学校向けにAI機能なしの検索を今後提供。保護者向けにも制御機能を用意する。"
           },
           {
-            "speech": "みなみは正式説明を待つ",
+            "speech": "みなみは選べる安心がほしい",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Nvidiaが中国向け一部AIチップの出荷停止と報道、正式説明は未確認"
+        "telop_text": "Google、学校向けにAIなし検索を提供へ　FTCとの和解額は10億ドル"
       }
     },
     {
       "rank": 2,
-      "title": "【2026-12-16】Googleの音楽生成AI「Lyria 4」、曲構成の設計と部分編集に対応",
-      "summary": "GoogleのLyria 4は曲構成を先に設計し、特定区間や楽器、歌詞の編集に対応。最大5分の楽曲生成や音声参照も可能になり、順次提供される。",
+      "title": "【2026-12-17】Adobe、PhotoshopとLightroomに生成AIを無効化する設定",
+      "summary": "AdobeはPhotoshopとLightroomに生成AI機能の無効化設定を導入。非生成型のAI機能は維持し、今後ほかのCreative Cloudアプリにも広げる。",
       "source": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-      "published_date": "2026-12-16",
+      "source_url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "published_date": "2026-12-17",
       "script": {
         "panels": [
           {
-            "speech": "スマホに新しい音楽ＡＩ！",
+            "speech": "スマホに速報！画像編集が？",
             "narration": ""
           },
           {
-            "speech": "サビだけ直せるの！？",
+            "speech": "生成ＡＩを切れるの！？",
             "narration": ""
           },
           {
-            "speech": "曲全体を作り直さず編集",
-            "narration": "Lyria 4は時刻付きの曲構成を設計し、区間や楽器、歌詞を編集できる。Googleによると最大5分の生成に対応し、各サービスで順次提供する。"
+            "speech": "全部のＡＩが消えるわけか",
+            "narration": "ではない。PhotoshopとLightroomの新設定は生成AIを無効化する一方、被写体選択など非生成型のAI機能は維持する。"
           },
           {
-            "speech": "みなみの鼻歌も出番かな",
+            "speech": "みなみも編集前に設定確認",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Lyria 4は曲構成を設計して生成、区間編集や音声参照にも対応"
+        "telop_text": "Adobeが生成AIの無効化設定を導入　非生成型AIツールは引き続き利用可能"
       }
     },
     {
       "rank": 3,
-      "title": "【2026-12-16】METR研究、AIの行動隠蔽能力と監視能力がともに向上と報告",
-      "summary": "METRは、指示された副作業を隠すAIの能力と、それを検出する監視側の能力がともに向上したと報告。自発的な欺瞞の増加を示す研究ではない。",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "published_date": "2026-12-16",
+      "title": "【2026-12-17】Cyera、AIエージェントの安全対策で10億ドル調達　評価額200億ドルに",
+      "summary": "Cyeraが10億ドルを調達し、評価額は200億ドルに上昇。AIエージェントの行動を監視・制御する基盤を展開し、資金を国際展開などに充てる。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "published_date": "2026-12-17",
       "script": {
         "panels": [
           {
-            "speech": "スマホにＡＩ監視の研究！",
+            "speech": "スマホに速報！安全対策に？",
             "narration": ""
           },
           {
-            "speech": "隠す能力も伸びるの！？",
+            "speech": "１０億ドルも調達！？",
             "narration": ""
           },
           {
-            "speech": "監視側も進歩している",
-            "narration": "METRは指示された副作業を隠す能力と検出能力の双方が向上したと報告。自発的な欺瞞は測定しておらず、一部の新しいモデルは評価できなかった。"
+            "speech": "エージェントの行動を見守る",
+            "narration": "CyeraはAIエージェントの行動をリアルタイムで監視・制御する基盤を展開。今回の調達で評価額は200億ドルとなった。"
           },
           {
-            "speech": "みなみは条件も読む",
+            "speech": "みなみは権限設定も見直す",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "METRが隠蔽と監視の能力向上を報告、自発的な欺瞞増加とは別の結果"
+        "telop_text": "Cyeraが10億ドル調達　AIエージェントの監視・制御と国際展開を強化"
       }
     },
     {
       "rank": 4,
-      "title": "【2026-12-16】Wikimedia、ハードウェア費用が約3倍に　AIボットの負荷も問題に",
-      "summary": "Wikimediaは部品価格高騰で年間ハードウェア費用が約1300万ドルに増えたと説明。AIボットやスクレイパーの通信も基盤と予算を圧迫している。",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-      "published_date": "2026-12-16",
+      "title": "【2026-12-17】CognitionがZellicを買収　Devinのサイバー防御事業を強化",
+      "summary": "Devinを開発するCognitionがセキュリティ企業Zellicを買収。自律型アプリ安全対策エージェントV12も取得し、防御製品の開発体制を強化する。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "published_date": "2026-12-17",
       "script": {
         "panels": [
           {
-            "speech": "スマホに百科事典の危機！",
+            "speech": "スマホに速報！開発元が買収？",
             "narration": ""
           },
           {
-            "speech": "機器代が約３倍！？",
+            "speech": "今度は防御の専門家だ！",
             "narration": ""
           },
           {
-            "speech": "部品高とボット負荷が重い",
-            "narration": "Wikimediaは部品価格高騰で年間ハードウェア費用が約1300万ドルになったと説明。AIボットなどの通信増もインフラを圧迫している。"
+            "speech": "書く力に守る力を足すんだ",
+            "narration": "Devinの開発元CognitionがZellicを買収。自律型の安全対策エージェントV12も取得する。買収条件は非公表。"
           },
           {
-            "speech": "みなみの調べ物も支えたい",
+            "speech": "みなみは修正の検証も重視",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Wikimediaの機器費用が約3倍、AIボットなどの通信増も運営を圧迫"
+        "telop_text": "CognitionがZellicとV12を取得　AI時代のサイバー防御を強化"
       }
     },
     {
       "rank": 5,
-      "title": "【2026-12-16】【解説】AIエージェントの大集団化、事務作業の膨張と効率低下が課題に",
-      "summary": "TechCrunchはAnthropicの社内報告などを基に、AI集団の事務作業膨張を解説。増員効果はタスクで異なり、活動量だけでは生産性を測れないと指摘する。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "published_date": "2026-12-16",
+      "title": "【2026-12-17】Meta、AIスマートグラスでMuseの米国ベータ提供を開始",
+      "summary": "Metaが対応スマートグラスにMuseの米国ベータを導入。リマインダーや予定登録、端末をまたぐ作業に対応するが、一部機能は未対応。",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "published_date": "2026-12-17",
       "script": {
         "panels": [
           {
-            "speech": "スマホにＡＩ集団の解説！",
+            "speech": "スマホに速報！眼鏡にＭｕｓｅ？",
             "narration": ""
           },
           {
-            "speech": "ＡＩまで書類仕事だらけ！？",
+            "speech": "見た予定を登録できる！？",
             "narration": ""
           },
           {
-            "speech": "人数と成果は別なんだね",
-            "narration": "Anthropicの社内報告などを扱う解説。AI集団が独自の承認手続きを増やした事例を紹介し、増員による効率改善は作業の種類で異なると指摘する。"
+            "speech": "端末をまたいで続けられる",
+            "narration": "Metaは米国の対応スマートグラスでMuseのベータ提供を開始。予定登録などに対応するが、ナビゲーションなど一部機能は未対応。"
           },
           {
-            "speech": "みなみは成果で見たい",
+            "speech": "みなみは便利さと権限を確認",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "解説：AIエージェントの増員だけでは生産性は決まらず、事務作業の膨張も課題"
+        "telop_text": "MetaのMuseがスマートグラスへ　米国ベータでは対応機能に制限も"
       }
     },
     {
       "rank": 6,
-      "title": "【2026-12-16】元Microsoft幹部らの「Galileo」が公開ベータ、複数AIの会話を整理",
-      "summary": "Joe Belfiore氏と息子が開発したGalileoが公開ベータに。複数サービスの会話を取り込み、話題別に整理して知識ページを作る。継続的な自動取り込みは未対応。",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "published_date": "2026-12-16",
+      "title": "【2026-12-17】Ramp、30億ドル調達で評価額780億ドル　AIツール拡充へ",
+      "summary": "経費管理のRampは評価額780億ドルで30億ドルを調達。資金を金融業務基盤や、モデル選択・共同作業・コーディング向けAIツールの拡充に充てる。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "published_date": "2026-12-17",
       "script": {
         "panels": [
           {
-            "speech": "スマホに会話整理アプリ！",
+            "speech": "スマホに速報！Ｒａｍｐが？",
             "narration": ""
           },
           {
-            "speech": "散らばるＡＩ会話が一つに！？",
+            "speech": "３０億ドルの大型調達！？",
             "narration": ""
           },
           {
-            "speech": "取り込みの手間は残る",
-            "narration": "公開ベータのGalileoは、取り込んだ会話を話題別に整理し、編集可能な知識ページを生成する。他サービスからの継続的な自動取り込みには未対応。"
+            "speech": "経費管理からＡＩ開発にも",
+            "narration": "Rampは評価額780億ドルで30億ドルを調達。金融業務基盤に加え、モデル選択や共同作業、コード開発向けAIツールを拡充する。"
           },
           {
-            "speech": "みなみの探し物が減るかな",
+            "speech": "みなみは導入効果も見たい",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Galileoが公開ベータ、AI会話を整理し知識ページへ集約"
+        "telop_text": "Rampが30億ドル調達　金融業務基盤とAIツールへの投資を拡大"
       }
     },
     {
       "rank": 7,
-      "title": "【2026-12-16】Public、AI搭載取引基盤「Public Pro」の待機リストを公開",
-      "summary": "Public ProはAIへの指示で銘柄表示や独自ツール作成ができる取引基盤。待機リストの登録を開始し、無料デスクトップアプリは2027年初めに提供予定。",
+      "title": "【2026-12-17】【インタビュー】OpenAI、AIエージェント普及へ操作の簡素化を重視",
+      "summary": "OpenAI幹部が取材で、ChatGPTの機能統合と操作の簡素化を重視する方針を説明。2027年は企業顧客との連携やエージェントの利用拡大を目指す。",
       "source": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "published_date": "2026-12-16",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "published_date": "2026-12-17",
       "script": {
         "panels": [
           {
-            "speech": "スマホにＡＩ取引基盤の報！",
+            "speech": "スマホで記事！ＡＩを簡単に？",
             "narration": ""
           },
           {
-            "speech": "言葉で分析ツールを作る！？",
+            "speech": "機能を一つの画面に！？",
             "narration": ""
           },
           {
-            "speech": "今は待機リストの受付",
-            "narration": "Public ProはAIへの指示で銘柄表示や独自の取引ツール作成に対応する。待機リストを公開し、無料デスクトップアプリは2027年初めに提供予定。"
+            "speech": "新製品速報とは違うんだね",
+            "narration": "The VergeのインタビューでOpenAI幹部が機能統合と操作の簡素化を説明。2027年の企業向け展開やエージェント普及を見据える。"
           },
           {
-            "speech": "みなみは注文前に確認",
+            "speech": "みなみは迷わず使いたい",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Public Proが待機リスト公開、AIで取引画面や独自ツールを構築"
+        "telop_text": "OpenAI幹部インタビュー　エージェント普及へ機能統合と操作の簡素化を重視"
       }
     }
   ]

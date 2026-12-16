@@ -1,82 +1,82 @@
 {
-  "dispatchNo": "274",
-  "dateLabel": "2026.12.16",
+  "dispatchNo": "275",
+  "dateLabel": "2026.12.17",
   "top1": {
-    "title": "【2026-12-16】Nvidia、中国向け一部AIチップの出荷を停止と報道",
-    "lead1": "Reutersによると、Nvidiaは中国向けの一部AIチップの出荷を停止する。現行の米輸出規制で販売可能な製品も含まれるという。",
-    "lead2": "TechCrunchが報道内容を紹介した。記事掲載時点でNvidiaの回答は得られておらず、停止の詳細は同社の説明を待つ必要がある。",
-    "manga_url": "news/top1_manga_2026-12-16.png",
+    "title": "【2026-12-17】Google、学校で検索のAI機能を無効化可能に　FTCと10億ドルで和解",
+    "lead1": "Googleは、学校管理者がAI機能のない検索を選べるようにすると発表した。",
+    "lead2": "FTCとの10億ドルの和解を受けた対応。今後数カ月で展開し、保護者向けにもAI利用を制御する機能を提供する。",
+    "manga_url": "news/top1_manga_2026-12-17.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "source_url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-16",
-        "manga_url": "news/top1_manga_2026-12-16_en.png",
-        "manga_sha256": "4e666394097ca13c47c470d238da1f4bfac029f5169561cf537004730d2840d7",
+        "date": "2026-12-17",
+        "manga_url": "news/top1_manga_2026-12-17_en.png",
+        "manga_sha256": "03637ba82432946084be21f1bb88b94eae99cceaf3cffc195889cc2a62f07bb3",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-16] Nvidia reportedly halting shipments of some AI chips to China",
-            "summary": "TechCrunch, citing Reuters, reports that Nvidia will halt shipments of some AI chips to China, including products permitted for sale under current regulations. No response has been obtained from the company.",
+            "title": "[2026-12-17] Google to let schools disable AI search features after $1 billion FTC settlement",
+            "summary": "Google announced that, following a $1 billion settlement with the FTC, it will let schools choose search without AI features. Parental controls will also be offered in the future.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-            "published_date": "2026-12-16"
+            "source_url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+            "published_date": "2026-12-17"
           },
           {
             "rank": 2,
-            "title": "[2026-12-16] Google's Lyria 4 music-generation AI supports song structure planning and selective editing",
-            "summary": "Google's Lyria 4 allows users to plan a song's structure first and edit specific sections, instruments or lyrics. It also supports generating tracks up to five minutes long and using audio references, and will be rolled out gradually.",
+            "title": "[2026-12-17] Adobe adds settings to disable generative AI in Photoshop and Lightroom",
+            "summary": "Adobe has introduced settings to disable generative AI features in Photoshop and Lightroom. Non-generative AI features will remain available, and the settings will be extended to other Creative Cloud apps in the future.",
             "source": "The Verge",
-            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-            "published_date": "2026-12-16"
+            "source_url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+            "published_date": "2026-12-17"
           },
           {
             "rank": 3,
-            "title": "[2026-12-16] METR study reports improvements in both AI's ability to conceal actions and monitors' ability to detect them",
-            "summary": "METR reports that both AI's ability to hide side tasks it was instructed to perform and monitors' ability to detect them have improved. The study does not show an increase in spontaneous deception.",
-            "source": "The Verge",
-            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-            "published_date": "2026-12-16"
+            "title": "[2026-12-17] Cyera raises $1 billion for AI agent safeguards, reaching $20 billion valuation",
+            "summary": "Cyera has raised $1 billion, lifting its valuation to $20 billion. It is rolling out a platform to monitor and control AI agents' actions and will use the funding for international expansion and other purposes.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+            "published_date": "2026-12-17"
           },
           {
             "rank": 4,
-            "title": "[2026-12-16] Wikimedia's hardware costs roughly triple; AI bot traffic also poses challenges",
-            "summary": "Wikimedia says rising component prices have increased its annual hardware costs to about $13 million. Traffic from AI bots and scrapers is also straining its infrastructure and budget.",
-            "source": "The Verge",
-            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-            "published_date": "2026-12-16"
+            "title": "[2026-12-17] Cognition acquires Zellic to strengthen Devin's cyber defense business",
+            "summary": "Cognition, the developer of Devin, has acquired security company Zellic. It is also acquiring V12, an autonomous application security agent, strengthening its defense product development capabilities.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+            "published_date": "2026-12-17"
           },
           {
             "rank": 5,
-            "title": "[2026-12-16] Analysis: Larger groups of AI agents face growing administrative workloads and declining efficiency",
-            "summary": "Drawing on sources including an internal Anthropic report, TechCrunch examines the growth of administrative work among groups of AI agents. It notes that the benefits of adding agents vary by task and that activity levels alone cannot measure productivity.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-            "published_date": "2026-12-16"
+            "title": "[2026-12-17] Meta launches U.S. beta of Muse on AI smart glasses",
+            "summary": "Meta has introduced the U.S. beta of Muse on compatible smart glasses. It supports reminders, scheduling events and tasks across devices, but some features are not yet supported.",
+            "source": "The Verge",
+            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+            "published_date": "2026-12-17"
           },
           {
             "rank": 6,
-            "title": "[2026-12-16] Galileo, from a former Microsoft executive and his son, enters public beta to organize conversations across AI services",
-            "summary": "Galileo, developed by Joe Belfiore and his son, has entered public beta. It imports conversations from multiple services, organizes them by topic and creates knowledge pages. Continuous automatic importing is not yet supported.",
-            "source": "The Verge",
-            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-            "published_date": "2026-12-16"
+            "title": "[2026-12-17] Ramp raises $3 billion at $78 billion valuation to expand AI tools",
+            "summary": "Expense management company Ramp has raised $3 billion at a $78 billion valuation. It will use the funding to expand its financial operations platform and AI tools for model selection, collaboration and coding.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+            "published_date": "2026-12-17"
           },
           {
             "rank": 7,
-            "title": "[2026-12-16] Public opens waitlist for AI-powered trading platform Public Pro",
-            "summary": "Public Pro is a trading platform that lets users instruct AI to display securities and create custom tools. Waitlist registration has opened, and a free desktop app is scheduled for release in early 2027.",
+            "title": "[2026-12-17] [Interview] OpenAI emphasizes simpler operation to drive AI agent adoption",
+            "summary": "In an interview, an OpenAI executive outlined a strategy emphasizing the integration of ChatGPT's features and simpler operation. In 2027, the company aims to collaborate with enterprise customers and expand the use of agents.",
             "source": "The Verge",
-            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-            "published_date": "2026-12-16"
+            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+            "published_date": "2026-12-17"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "6f5113520be9a3180bceb1c0e7b8744d5b157baaa947caf5fa6fe21030de0bb8"
+        "source_manga_sha256": "3c0d968256655acb9101ebc6ec52b782bb23391584e97d0aec5d56027ad6177e"
       }
     },
-    "media_updated_at": "2026-12-16"
+    "media_updated_at": "2026-12-17"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -88,25 +88,25 @@
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
   "breaking": [
-    "【2026-12-16】Googleの音楽生成AI「Lyria 4」、曲構成の設計と部分編集に対応",
-    "【2026-12-16】METR研究、AIの行動隠蔽能力と監視能力がともに向上と報告",
-    "【2026-12-16】Wikimedia、ハードウェア費用が約3倍に　AIボットの負荷も問題に",
-    "【2026-12-16】【解説】AIエージェントの大集団化、事務作業の膨張と効率低下が課題に",
-    "【2026-12-16】元Microsoft幹部らの「Galileo」が公開ベータ、複数AIの会話を整理",
-    "【2026-12-16】Public、AI搭載取引基盤「Public Pro」の待機リストを公開"
+    "【2026-12-17】Adobe、PhotoshopとLightroomに生成AIを無効化する設定",
+    "【2026-12-17】Cyera、AIエージェントの安全対策で10億ドル調達　評価額200億ドルに",
+    "【2026-12-17】CognitionがZellicを買収　Devinのサイバー防御事業を強化",
+    "【2026-12-17】Meta、AIスマートグラスでMuseの米国ベータ提供を開始",
+    "【2026-12-17】Ramp、30億ドル調達で評価額780億ドル　AIツール拡充へ",
+    "【2026-12-17】【インタビュー】OpenAI、AIエージェント普及へ操作の簡素化を重視"
   ],
   "topCards": [
     {
       "rank": 2,
-      "title": "【2026-12-16】Googleの音楽生成AI「Lyria 4」、曲構成の設計と部分編集に対応",
-      "summary": "GoogleのLyria 4は曲構成を先に設計し、特定区間や楽器、歌詞の編集に対応。最大5分の楽曲生成や音声参照も可能になり、順次提供される。",
+      "title": "【2026-12-17】Adobe、PhotoshopとLightroomに生成AIを無効化する設定",
+      "summary": "AdobeはPhotoshopとLightroomに生成AI機能の無効化設定を導入。非生成型のAI機能は維持し、今後ほかのCreative Cloudアプリにも広げる。",
       "manga_url": "",
       "video_url": ""
     },
     {
       "rank": 3,
-      "title": "【2026-12-16】METR研究、AIの行動隠蔽能力と監視能力がともに向上と報告",
-      "summary": "METRは、指示された副作業を隠すAIの能力と、それを検出する監視側の能力がともに向上したと報告。自発的な欺瞞の増加を示す研究ではない。",
+      "title": "【2026-12-17】Cyera、AIエージェントの安全対策で10億ドル調達　評価額200億ドルに",
+      "summary": "Cyeraが10億ドルを調達し、評価額は200億ドルに上昇。AIエージェントの行動を監視・制御する基盤を展開し、資金を国際展開などに充てる。",
       "manga_url": "",
       "video_url": ""
     }
@@ -114,22 +114,30 @@
   "topList": [
     {
       "rank": 4,
-      "title": "【2026-12-16】Wikimedia、ハードウェア費用が約3倍に　AIボットの負荷も問題に"
+      "title": "【2026-12-17】CognitionがZellicを買収　Devinのサイバー防御事業を強化"
     },
     {
       "rank": 5,
-      "title": "【2026-12-16】【解説】AIエージェントの大集団化、事務作業の膨張と効率低下が課題に"
+      "title": "【2026-12-17】Meta、AIスマートグラスでMuseの米国ベータ提供を開始"
     },
     {
       "rank": 6,
-      "title": "【2026-12-16】元Microsoft幹部らの「Galileo」が公開ベータ、複数AIの会話を整理"
+      "title": "【2026-12-17】Ramp、30億ドル調達で評価額780億ドル　AIツール拡充へ"
     },
     {
       "rank": 7,
-      "title": "【2026-12-16】Public、AI搭載取引基盤「Public Pro」の待機リストを公開"
+      "title": "【2026-12-17】【インタビュー】OpenAI、AIエージェント普及へ操作の簡素化を重視"
     }
   ],
   "archive": [
+    {
+      "no": "274",
+      "kind": "✨ ラミッカ",
+      "date": "12.16",
+      "img": "news/top1_manga_2026-12-16.png",
+      "title": "【2026-12-16】Nvidia、中国向け一部AIチップの出荷を停止と報道",
+      "source_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+    },
     {
       "no": "273",
       "kind": "✨ ラミッカ",
