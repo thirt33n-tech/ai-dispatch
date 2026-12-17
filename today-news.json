@@ -1,208 +1,237 @@
 {
-  "date": "2026.12.17",
+  "date": "2026.12.18",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-17】Google、学校で検索のAI機能を無効化可能に　FTCと10億ドルで和解",
-      "summary": "GoogleはFTCとの10億ドルの和解を受け、学校がAI機能なしの検索を選べるようにすると発表。保護者向けの制御機能も今後提供する。",
+      "title": "【2026-12-18】Mistral、オープンウェイトの新モデル「Nano」「Flash 5」を公開",
+      "summary": "Mistralが新モデル2種を公開。小型化と推論効率を重視し、企業の自社環境での運用やエージェント用途を狙う。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "published_date": "2026-12-17",
+      "source_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "published_date": "2026-12-18",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！学校の検索が？",
+            "speech": "スマホに新モデル速報！？",
             "narration": ""
           },
           {
-            "speech": "ＡＩなしを選べるの！？",
+            "speech": "２種類も一気に公開！？",
             "narration": ""
           },
           {
-            "speech": "学校と家庭に選択権だね",
-            "narration": "GoogleはFTCとの10億ドルの和解を受け、学校向けにAI機能なしの検索を今後提供。保護者向けにも制御機能を用意する。"
+            "speech": "小ささと効率が勝負だね",
+            "narration": "MistralがNanoとFlash 5を公開。オープンウェイトで、自社環境での運用やエージェント用途を重視する。"
           },
           {
-            "speech": "みなみは選べる安心がほしい",
+            "speech": "みなみは運用費も比べたい",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Google、学校向けにAIなし検索を提供へ　FTCとの和解額は10億ドル"
+        "telop_text": "MistralがNanoとFlash 5を公開、小型化と推論効率で競争"
       }
     },
     {
       "rank": 2,
-      "title": "【2026-12-17】Adobe、PhotoshopとLightroomに生成AIを無効化する設定",
-      "summary": "AdobeはPhotoshopとLightroomに生成AI機能の無効化設定を導入。非生成型のAI機能は維持し、今後ほかのCreative Cloudアプリにも広げる。",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "published_date": "2026-12-17",
+      "title": "【2026-12-18】米商務長官、中国へ密輸された規制対象AIチップの停止義務化を検討",
+      "summary": "ラトニック米商務長官が、規制対象チップの所在地を把握し、中国へ流入すると停止させる規則を検討中だと議会で証言した。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "published_date": "2026-12-18",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！画像編集が？",
+            "speech": "スマホにチップ規制速報！？",
             "narration": ""
           },
           {
-            "speech": "生成ＡＩを切れるの！？",
+            "speech": "中国に入ると停止！？",
             "narration": ""
           },
           {
-            "speech": "全部のＡＩが消えるわけか",
-            "narration": "ではない。PhotoshopとLightroomの新設定は生成AIを無効化する一方、被写体選択など非生成型のAI機能は維持する。"
+            "speech": "まだ検討中の規則なんだ",
+            "narration": "米商務長官は、輸出規制対象チップの所在地を追跡し、中国へ流入すれば停止させる仕組みの義務化を検討中と証言。"
           },
           {
-            "speech": "みなみも編集前に設定確認",
+            "speech": "誤停止の備えも必要だね",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Adobeが生成AIの無効化設定を導入　非生成型AIツールは引き続き利用可能"
+        "telop_text": "米商務長官、密輸AIチップの停止機能を義務化する規則を検討"
       }
     },
     {
       "rank": 3,
-      "title": "【2026-12-17】Cyera、AIエージェントの安全対策で10億ドル調達　評価額200億ドルに",
-      "summary": "Cyeraが10億ドルを調達し、評価額は200億ドルに上昇。AIエージェントの行動を監視・制御する基盤を展開し、資金を国際展開などに充てる。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "published_date": "2026-12-17",
+      "title": "【2026-12-18】Claude、音声でのタスク実行や他アプリへの入力に対応",
+      "summary": "Claudeが音声によるタスク指示やQuick Writeを導入。音声モードは50言語、音声入力は60言語に拡大し、ライブ翻訳もベータ提供する。",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "published_date": "2026-12-18",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！安全対策に？",
+            "speech": "スマホに音声機能の速報！？",
             "narration": ""
           },
           {
-            "speech": "１０億ドルも調達！？",
+            "speech": "別アプリにも入力できる！？",
             "narration": ""
           },
           {
-            "speech": "エージェントの行動を見守る",
-            "narration": "CyeraはAIエージェントの行動をリアルタイムで監視・制御する基盤を展開。今回の調達で評価額は200億ドルとなった。"
+            "speech": "話して作業を頼めるんだ",
+            "narration": "ClaudeのQuick Writeは他アプリへの音声入力や下書き生成に対応。対象プランでは音声によるタスク指示も可能になった。"
           },
           {
-            "speech": "みなみは権限設定も見直す",
+            "speech": "送信前の確認は忘れずに",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Cyeraが10億ドル調達　AIエージェントの監視・制御と国際展開を強化"
+        "telop_text": "Claudeが音声入力とタスク指示を拡張、ライブ翻訳もベータ提供"
       }
     },
     {
       "rank": 4,
-      "title": "【2026-12-17】CognitionがZellicを買収　Devinのサイバー防御事業を強化",
-      "summary": "Devinを開発するCognitionがセキュリティ企業Zellicを買収。自律型アプリ安全対策エージェントV12も取得し、防御製品の開発体制を強化する。",
+      "title": "【2026-12-18】Meta、音声対話モデル「Muse Realtime Voice」を開発者に提供",
+      "summary": "MetaがMuseで使用する音声対話モデルをAPIで提供。素早い応答を狙い、200種類超の音声と性格・話し方の調整に対応する。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "published_date": "2026-12-17",
+      "source_url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "published_date": "2026-12-18",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！開発元が買収？",
+            "speech": "スマホに音声ＡＩの速報！？",
             "narration": ""
           },
           {
-            "speech": "今度は防御の専門家だ！",
+            "speech": "声が２００種類以上！？",
             "narration": ""
           },
           {
-            "speech": "書く力に守る力を足すんだ",
-            "narration": "Devinの開発元CognitionがZellicを買収。自律型の安全対策エージェントV12も取得する。買収条件は非公表。"
+            "speech": "アプリに会話機能を足せる",
+            "narration": "MetaがMuse Realtime VoiceをAPIで開放。Museで使われてきた音声対話モデルを、開発者が自分のアプリに組み込める。"
           },
           {
-            "speech": "みなみは修正の検証も重視",
-            "narration": "次回に続く"
+            "speech": "声選びだけで日が暮れそう",
+            "narration": "次回おたのしみに"
           }
         ],
-        "telop_text": "CognitionがZellicとV12を取得　AI時代のサイバー防御を強化"
+        "telop_text": "MetaがMuse Realtime VoiceをAPI提供、200種類超の音声に対応"
       }
     },
     {
       "rank": 5,
-      "title": "【2026-12-17】Meta、AIスマートグラスでMuseの米国ベータ提供を開始",
-      "summary": "Metaが対応スマートグラスにMuseの米国ベータを導入。リマインダーや予定登録、端末をまたぐ作業に対応するが、一部機能は未対応。",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "published_date": "2026-12-17",
+      "title": "【2026-12-18】独立評価者のAIチャット安全性検証、製品へのアクセス制限が障壁に",
+      "summary": "Transluceの新報告が、精神面への影響などを検証する独立評価者のアクセス不足を指摘。消費者向け製品の自動テストを認める枠組みを求める。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "published_date": "2026-12-18",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！眼鏡にＭｕｓｅ？",
+            "speech": "スマホに安全検証の報道！？",
             "narration": ""
           },
           {
-            "speech": "見た予定を登録できる！？",
+            "speech": "外部から十分に試せない！？",
             "narration": ""
           },
           {
-            "speech": "端末をまたいで続けられる",
-            "narration": "Metaは米国の対応スマートグラスでMuseのベータ提供を開始。予定登録などに対応するが、ナビゲーションなど一部機能は未対応。"
+            "speech": "製品そのものの検証が必要",
+            "narration": "Transluceの新報告は、消費者向けAIの精神面への影響などを調べる際、規約や技術的制限が自動テストを妨げていると指摘。"
           },
           {
-            "speech": "みなみは便利さと権限を確認",
+            "speech": "安全の根拠も見えるといいね",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "MetaのMuseがスマートグラスへ　米国ベータでは対応機能に制限も"
+        "telop_text": "Transluce新報告、消費者向けAIの独立安全評価を妨げるアクセス制限を指摘"
       }
     },
     {
       "rank": 6,
-      "title": "【2026-12-17】Ramp、30億ドル調達で評価額780億ドル　AIツール拡充へ",
-      "summary": "経費管理のRampは評価額780億ドルで30億ドルを調達。資金を金融業務基盤や、モデル選択・共同作業・コーディング向けAIツールの拡充に充てる。",
+      "title": "【2026-12-18】Lovable、AIへの指示でiOS・Androidのネイティブアプリ開発に対応",
+      "summary": "Lovableが全サブスクリプションでネイティブアプリ開発を提供。既存Webアプリの変換や新規作成、実機テスト、ストア申請を支援する。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "published_date": "2026-12-17",
+      "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "published_date": "2026-12-18",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！Ｒａｍｐが？",
+            "speech": "スマホにアプリ開発速報！？",
             "narration": ""
           },
           {
-            "speech": "３０億ドルの大型調達！？",
+            "speech": "指示だけでネイティブ化！？",
             "narration": ""
           },
           {
-            "speech": "経費管理からＡＩ開発にも",
-            "narration": "Rampは評価額780億ドルで30億ドルを調達。金融業務基盤に加え、モデル選択や共同作業、コード開発向けAIツールを拡充する。"
+            "speech": "申請の準備も支援するんだ",
+            "narration": "LovableがiOS・Androidのネイティブアプリ作成に対応。ExpoとReact Nativeを使い、実機テストやストア申請も支援する。"
           },
           {
-            "speech": "みなみは導入効果も見たい",
+            "speech": "審査まで自動合格ではないね",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Rampが30億ドル調達　金融業務基盤とAIツールへの投資を拡大"
+        "telop_text": "Lovableがネイティブアプリ開発に対応、実機テストからストア申請まで支援"
       }
     },
     {
       "rank": 7,
-      "title": "【2026-12-17】【インタビュー】OpenAI、AIエージェント普及へ操作の簡素化を重視",
-      "summary": "OpenAI幹部が取材で、ChatGPTの機能統合と操作の簡素化を重視する方針を説明。2027年は企業顧客との連携やエージェントの利用拡大を目指す。",
+      "title": "【2026-12-18】【検証報道】GPT-6.3 Astraの読唇・暗証番号推測動画、再現性にばらつき",
+      "summary": "The Vergeが拡散動画の主張を検証。読唇や暗証番号推測は再現性が乏しい一方、ペンの動きから短文を読み取れた例を報告した。",
       "source": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "published_date": "2026-12-17",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "published_date": "2026-12-18",
       "script": {
         "panels": [
           {
-            "speech": "スマホで記事！ＡＩを簡単に？",
+            "speech": "スマホに読唇ＡＩの報道！？",
             "narration": ""
           },
           {
-            "speech": "機能を一つの画面に！？",
+            "speech": "その動画、本当に再現可能！？",
             "narration": ""
           },
           {
-            "speech": "新製品速報とは違うんだね",
-            "narration": "The VergeのインタビューでOpenAI幹部が機能統合と操作の簡素化を説明。2027年の企業向け展開やエージェント普及を見据える。"
+            "speech": "検証結果は一様じゃない",
+            "narration": "The Vergeの検証では読唇や暗証番号推測は不確かだった一方、ペンの動きから短文を読み取れた例もあり、プライバシー上の懸念が残る。"
           },
           {
-            "speech": "みなみは迷わず使いたい",
+            "speech": "拡散より先に根拠を確認",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "OpenAI幹部インタビュー　エージェント普及へ機能統合と操作の簡素化を重視"
+        "telop_text": "GPT-6.3 Astraの監視能力を検証、拡散動画の主張と実測には隔たり"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "【2026-12-18】Pocket、AI録音端末60万台超の販売を公表、業務自動化エージェントを予告",
+      "summary": "Pocketが端末販売60万台超と発表。会話メモを基にメール下書きや予定管理を提案するエージェントを、翌月のCESで披露する計画だ。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "published_date": "2026-12-18",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホに録音端末の速報！？",
+            "narration": ""
+          },
+          {
+            "speech": "６０万台超も売れたの！？",
+            "narration": ""
+          },
+          {
+            "speech": "次はメモから業務支援へ",
+            "narration": "Pocketは端末販売60万台超と公表。メモからメール下書きや予定管理などの行動を提案する製品を、翌月のCESで披露する予定。"
+          },
+          {
+            "speech": "記録の次は実行が勝負だね",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "Pocketが端末販売60万台超を公表、CESで業務自動化エージェントを披露予定"
       }
     }
   ]

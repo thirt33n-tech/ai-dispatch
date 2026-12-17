@@ -1,82 +1,90 @@
 {
-  "dispatchNo": "275",
-  "dateLabel": "2026.12.17",
+  "dispatchNo": "276",
+  "dateLabel": "2026.12.18",
   "top1": {
-    "title": "【2026-12-17】Google、学校で検索のAI機能を無効化可能に　FTCと10億ドルで和解",
-    "lead1": "Googleは、学校管理者がAI機能のない検索を選べるようにすると発表した。",
-    "lead2": "FTCとの10億ドルの和解を受けた対応。今後数カ月で展開し、保護者向けにもAI利用を制御する機能を提供する。",
-    "manga_url": "news/top1_manga_2026-12-17.png",
+    "title": "【2026-12-18】Mistral、オープンウェイトの新モデル「Nano」「Flash 5」を公開",
+    "lead1": "Mistralが新たなオープンウェイトモデル2種を公開。小型化と推論効率を軸に、企業向けAIの競争に挑む。",
+    "lead2": "同社によるとNanoはH100 GPU1基で動作。Flash 5は金融、エージェント開発、サイバー防御などを想定する。",
+    "manga_url": "news/top1_manga_2026-12-18.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+    "source_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-17",
-        "manga_url": "news/top1_manga_2026-12-17_en.png",
-        "manga_sha256": "03637ba82432946084be21f1bb88b94eae99cceaf3cffc195889cc2a62f07bb3",
+        "date": "2026-12-18",
+        "manga_url": "news/top1_manga_2026-12-18_en.png",
+        "manga_sha256": "76da1b05500a2729211b5d19f4bde925cc4b691da7409cc2ae7408fab916d677",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-17] Google to let schools disable AI search features after $1 billion FTC settlement",
-            "summary": "Google announced that, following a $1 billion settlement with the FTC, it will let schools choose search without AI features. Parental controls will also be offered in the future.",
+            "title": "[2026-12-18] Mistral releases new open-weight models Nano and Flash 5",
+            "summary": "Mistral has released two new models. Emphasizing smaller size and inference efficiency, they target deployment in companies' own environments and agent applications.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-            "published_date": "2026-12-17"
+            "source_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+            "published_date": "2026-12-18"
           },
           {
             "rank": 2,
-            "title": "[2026-12-17] Adobe adds settings to disable generative AI in Photoshop and Lightroom",
-            "summary": "Adobe has introduced settings to disable generative AI features in Photoshop and Lightroom. Non-generative AI features will remain available, and the settings will be extended to other Creative Cloud apps in the future.",
-            "source": "The Verge",
-            "source_url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-            "published_date": "2026-12-17"
+            "title": "[2026-12-18] U.S. commerce secretary considers mandatory disabling of restricted AI chips smuggled into China",
+            "summary": "U.S. Commerce Secretary Lutnick testified before Congress that he is considering rules to track the locations of restricted chips and disable them if they enter China.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+            "published_date": "2026-12-18"
           },
           {
             "rank": 3,
-            "title": "[2026-12-17] Cyera raises $1 billion for AI agent safeguards, reaching $20 billion valuation",
-            "summary": "Cyera has raised $1 billion, lifting its valuation to $20 billion. It is rolling out a platform to monitor and control AI agents' actions and will use the funding for international expansion and other purposes.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-            "published_date": "2026-12-17"
+            "title": "[2026-12-18] Claude adds voice-directed task execution and text entry into other apps",
+            "summary": "Claude has introduced voice-based task instructions and Quick Write. Voice mode is expanding to 50 languages and voice input to 60 languages, with live translation also available in beta.",
+            "source": "The Verge",
+            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+            "published_date": "2026-12-18"
           },
           {
             "rank": 4,
-            "title": "[2026-12-17] Cognition acquires Zellic to strengthen Devin's cyber defense business",
-            "summary": "Cognition, the developer of Devin, has acquired security company Zellic. It is also acquiring V12, an autonomous application security agent, strengthening its defense product development capabilities.",
+            "title": "[2026-12-18] Meta makes Muse Realtime Voice conversational voice model available to developers",
+            "summary": "Meta is offering the conversational voice model used in Muse through an API. Aimed at fast responses, it supports more than 200 voices and adjustments to personality and speaking style.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-            "published_date": "2026-12-17"
+            "source_url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+            "published_date": "2026-12-18"
           },
           {
             "rank": 5,
-            "title": "[2026-12-17] Meta launches U.S. beta of Muse on AI smart glasses",
-            "summary": "Meta has introduced the U.S. beta of Muse on compatible smart glasses. It supports reminders, scheduling events and tasks across devices, but some features are not yet supported.",
-            "source": "The Verge",
-            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-            "published_date": "2026-12-17"
+            "title": "[2026-12-18] Product access restrictions hinder independent evaluators' AI chat safety testing",
+            "summary": "A new Transluce report highlights insufficient access for independent evaluators examining issues such as mental health effects. It calls for a framework permitting automated testing of consumer products.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+            "published_date": "2026-12-18"
           },
           {
             "rank": 6,
-            "title": "[2026-12-17] Ramp raises $3 billion at $78 billion valuation to expand AI tools",
-            "summary": "Expense management company Ramp has raised $3 billion at a $78 billion valuation. It will use the funding to expand its financial operations platform and AI tools for model selection, collaboration and coding.",
+            "title": "[2026-12-18] Lovable adds native iOS and Android app development through AI instructions",
+            "summary": "Lovable is offering native app development across all subscription plans. It supports converting existing web apps, creating new apps, testing on physical devices and submitting apps to app stores.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-            "published_date": "2026-12-17"
+            "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+            "published_date": "2026-12-18"
           },
           {
             "rank": 7,
-            "title": "[2026-12-17] [Interview] OpenAI emphasizes simpler operation to drive AI agent adoption",
-            "summary": "In an interview, an OpenAI executive outlined a strategy emphasizing the integration of ChatGPT's features and simpler operation. In 2027, the company aims to collaborate with enterprise customers and expand the use of agents.",
+            "title": "[2026-12-18] Fact-check report: GPT-6.3 Astra lip-reading and PIN-guessing videos show inconsistent reproducibility",
+            "summary": "The Verge tested claims made in viral videos. While lip-reading and PIN guessing proved difficult to reproduce, it reported an instance in which a short passage could be read from pen movements.",
             "source": "The Verge",
-            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-            "published_date": "2026-12-17"
+            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+            "published_date": "2026-12-18"
+          },
+          {
+            "rank": 8,
+            "title": "[2026-12-18] Pocket announces sales of over 600,000 AI recording devices, previews work automation agent",
+            "summary": "Pocket announced that it has sold more than 600,000 devices. It plans to unveil an agent at CES the following month that uses conversation notes to suggest email drafts and schedule management.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+            "published_date": "2026-12-18"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "3c0d968256655acb9101ebc6ec52b782bb23391584e97d0aec5d56027ad6177e"
+        "source_manga_sha256": "7944296c7c0950beeb68732f43a4787178b981a16298f6674eb9a8eb4fad39db"
       }
     },
-    "media_updated_at": "2026-12-17"
+    "media_updated_at": "2026-12-18"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -88,25 +96,26 @@
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
   "breaking": [
-    "【2026-12-17】Adobe、PhotoshopとLightroomに生成AIを無効化する設定",
-    "【2026-12-17】Cyera、AIエージェントの安全対策で10億ドル調達　評価額200億ドルに",
-    "【2026-12-17】CognitionがZellicを買収　Devinのサイバー防御事業を強化",
-    "【2026-12-17】Meta、AIスマートグラスでMuseの米国ベータ提供を開始",
-    "【2026-12-17】Ramp、30億ドル調達で評価額780億ドル　AIツール拡充へ",
-    "【2026-12-17】【インタビュー】OpenAI、AIエージェント普及へ操作の簡素化を重視"
+    "【2026-12-18】米商務長官、中国へ密輸された規制対象AIチップの停止義務化を検討",
+    "【2026-12-18】Claude、音声でのタスク実行や他アプリへの入力に対応",
+    "【2026-12-18】Meta、音声対話モデル「Muse Realtime Voice」を開発者に提供",
+    "【2026-12-18】独立評価者のAIチャット安全性検証、製品へのアクセス制限が障壁に",
+    "【2026-12-18】Lovable、AIへの指示でiOS・Androidのネイティブアプリ開発に対応",
+    "【2026-12-18】【検証報道】GPT-6.3 Astraの読唇・暗証番号推測動画、再現性にばらつき",
+    "【2026-12-18】Pocket、AI録音端末60万台超の販売を公表、業務自動化エージェントを予告"
   ],
   "topCards": [
     {
       "rank": 2,
-      "title": "【2026-12-17】Adobe、PhotoshopとLightroomに生成AIを無効化する設定",
-      "summary": "AdobeはPhotoshopとLightroomに生成AI機能の無効化設定を導入。非生成型のAI機能は維持し、今後ほかのCreative Cloudアプリにも広げる。",
+      "title": "【2026-12-18】米商務長官、中国へ密輸された規制対象AIチップの停止義務化を検討",
+      "summary": "ラトニック米商務長官が、規制対象チップの所在地を把握し、中国へ流入すると停止させる規則を検討中だと議会で証言した。",
       "manga_url": "",
       "video_url": ""
     },
     {
       "rank": 3,
-      "title": "【2026-12-17】Cyera、AIエージェントの安全対策で10億ドル調達　評価額200億ドルに",
-      "summary": "Cyeraが10億ドルを調達し、評価額は200億ドルに上昇。AIエージェントの行動を監視・制御する基盤を展開し、資金を国際展開などに充てる。",
+      "title": "【2026-12-18】Claude、音声でのタスク実行や他アプリへの入力に対応",
+      "summary": "Claudeが音声によるタスク指示やQuick Writeを導入。音声モードは50言語、音声入力は60言語に拡大し、ライブ翻訳もベータ提供する。",
       "manga_url": "",
       "video_url": ""
     }
@@ -114,22 +123,34 @@
   "topList": [
     {
       "rank": 4,
-      "title": "【2026-12-17】CognitionがZellicを買収　Devinのサイバー防御事業を強化"
+      "title": "【2026-12-18】Meta、音声対話モデル「Muse Realtime Voice」を開発者に提供"
     },
     {
       "rank": 5,
-      "title": "【2026-12-17】Meta、AIスマートグラスでMuseの米国ベータ提供を開始"
+      "title": "【2026-12-18】独立評価者のAIチャット安全性検証、製品へのアクセス制限が障壁に"
     },
     {
       "rank": 6,
-      "title": "【2026-12-17】Ramp、30億ドル調達で評価額780億ドル　AIツール拡充へ"
+      "title": "【2026-12-18】Lovable、AIへの指示でiOS・Androidのネイティブアプリ開発に対応"
     },
     {
       "rank": 7,
-      "title": "【2026-12-17】【インタビュー】OpenAI、AIエージェント普及へ操作の簡素化を重視"
+      "title": "【2026-12-18】【検証報道】GPT-6.3 Astraの読唇・暗証番号推測動画、再現性にばらつき"
+    },
+    {
+      "rank": 8,
+      "title": "【2026-12-18】Pocket、AI録音端末60万台超の販売を公表、業務自動化エージェントを予告"
     }
   ],
   "archive": [
+    {
+      "no": "275",
+      "kind": "✨ ラミッカ",
+      "date": "12.17",
+      "img": "news/top1_manga_2026-12-17.png",
+      "title": "【2026-12-17】Google、学校で検索のAI機能を無効化可能に　FTCと10億ドルで和解",
+      "source_url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    },
     {
       "no": "274",
       "kind": "✨ ラミッカ",
