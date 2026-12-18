@@ -1,237 +1,34 @@
 {
-  "date": "2026.12.18",
+  "date": "2026.12.19",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-18】Mistral、オープンウェイトの新モデル「Nano」「Flash 5」を公開",
-      "summary": "Mistralが新モデル2種を公開。小型化と推論効率を重視し、企業の自社環境での運用やエージェント用途を狙う。",
+      "title": "【2026-12-19】OpenAI、ChatGPTの音声モードに映像対応「GPT-Live-1.2」を導入",
+      "summary": "OpenAIが映像を理解するGPT-Live-1.2を公開。有料プランの音声モードでカメラ映像・画面共有に対応し、開発者向けAPIも提供する。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "published_date": "2026-12-18",
+      "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "published_date": "2026-12-19",
       "script": {
         "panels": [
           {
-            "speech": "スマホに新モデル速報！？",
+            "speech": "えっ、スマホに映像対応の速報！",
             "narration": ""
           },
           {
-            "speech": "２種類も一気に公開！？",
+            "speech": "カメラを見ながら話せるの！？",
             "narration": ""
           },
           {
-            "speech": "小ささと効率が勝負だね",
-            "narration": "MistralがNanoとFlash 5を公開。オープンウェイトで、自社環境での運用やエージェント用途を重視する。"
+            "speech": "画面も共有できるんだ",
+            "narration": "GPT-Live-1.2は有料プランの音声モードで映像・画面共有に対応。メニューの翻訳や家具の組み立て案内などに使えるとOpenAIは説明している。"
           },
           {
-            "speech": "みなみは運用費も比べたい",
+            "speech": "みなみの家具作り、進むかな",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "MistralがNanoとFlash 5を公開、小型化と推論効率で競争"
-      }
-    },
-    {
-      "rank": 2,
-      "title": "【2026-12-18】米商務長官、中国へ密輸された規制対象AIチップの停止義務化を検討",
-      "summary": "ラトニック米商務長官が、規制対象チップの所在地を把握し、中国へ流入すると停止させる規則を検討中だと議会で証言した。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "published_date": "2026-12-18",
-      "script": {
-        "panels": [
-          {
-            "speech": "スマホにチップ規制速報！？",
-            "narration": ""
-          },
-          {
-            "speech": "中国に入ると停止！？",
-            "narration": ""
-          },
-          {
-            "speech": "まだ検討中の規則なんだ",
-            "narration": "米商務長官は、輸出規制対象チップの所在地を追跡し、中国へ流入すれば停止させる仕組みの義務化を検討中と証言。"
-          },
-          {
-            "speech": "誤停止の備えも必要だね",
-            "narration": "次回に続く"
-          }
-        ],
-        "telop_text": "米商務長官、密輸AIチップの停止機能を義務化する規則を検討"
-      }
-    },
-    {
-      "rank": 3,
-      "title": "【2026-12-18】Claude、音声でのタスク実行や他アプリへの入力に対応",
-      "summary": "Claudeが音声によるタスク指示やQuick Writeを導入。音声モードは50言語、音声入力は60言語に拡大し、ライブ翻訳もベータ提供する。",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "published_date": "2026-12-18",
-      "script": {
-        "panels": [
-          {
-            "speech": "スマホに音声機能の速報！？",
-            "narration": ""
-          },
-          {
-            "speech": "別アプリにも入力できる！？",
-            "narration": ""
-          },
-          {
-            "speech": "話して作業を頼めるんだ",
-            "narration": "ClaudeのQuick Writeは他アプリへの音声入力や下書き生成に対応。対象プランでは音声によるタスク指示も可能になった。"
-          },
-          {
-            "speech": "送信前の確認は忘れずに",
-            "narration": "次回に続く"
-          }
-        ],
-        "telop_text": "Claudeが音声入力とタスク指示を拡張、ライブ翻訳もベータ提供"
-      }
-    },
-    {
-      "rank": 4,
-      "title": "【2026-12-18】Meta、音声対話モデル「Muse Realtime Voice」を開発者に提供",
-      "summary": "MetaがMuseで使用する音声対話モデルをAPIで提供。素早い応答を狙い、200種類超の音声と性格・話し方の調整に対応する。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "published_date": "2026-12-18",
-      "script": {
-        "panels": [
-          {
-            "speech": "スマホに音声ＡＩの速報！？",
-            "narration": ""
-          },
-          {
-            "speech": "声が２００種類以上！？",
-            "narration": ""
-          },
-          {
-            "speech": "アプリに会話機能を足せる",
-            "narration": "MetaがMuse Realtime VoiceをAPIで開放。Museで使われてきた音声対話モデルを、開発者が自分のアプリに組み込める。"
-          },
-          {
-            "speech": "声選びだけで日が暮れそう",
-            "narration": "次回おたのしみに"
-          }
-        ],
-        "telop_text": "MetaがMuse Realtime VoiceをAPI提供、200種類超の音声に対応"
-      }
-    },
-    {
-      "rank": 5,
-      "title": "【2026-12-18】独立評価者のAIチャット安全性検証、製品へのアクセス制限が障壁に",
-      "summary": "Transluceの新報告が、精神面への影響などを検証する独立評価者のアクセス不足を指摘。消費者向け製品の自動テストを認める枠組みを求める。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "published_date": "2026-12-18",
-      "script": {
-        "panels": [
-          {
-            "speech": "スマホに安全検証の報道！？",
-            "narration": ""
-          },
-          {
-            "speech": "外部から十分に試せない！？",
-            "narration": ""
-          },
-          {
-            "speech": "製品そのものの検証が必要",
-            "narration": "Transluceの新報告は、消費者向けAIの精神面への影響などを調べる際、規約や技術的制限が自動テストを妨げていると指摘。"
-          },
-          {
-            "speech": "安全の根拠も見えるといいね",
-            "narration": "次回に続く"
-          }
-        ],
-        "telop_text": "Transluce新報告、消費者向けAIの独立安全評価を妨げるアクセス制限を指摘"
-      }
-    },
-    {
-      "rank": 6,
-      "title": "【2026-12-18】Lovable、AIへの指示でiOS・Androidのネイティブアプリ開発に対応",
-      "summary": "Lovableが全サブスクリプションでネイティブアプリ開発を提供。既存Webアプリの変換や新規作成、実機テスト、ストア申請を支援する。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "published_date": "2026-12-18",
-      "script": {
-        "panels": [
-          {
-            "speech": "スマホにアプリ開発速報！？",
-            "narration": ""
-          },
-          {
-            "speech": "指示だけでネイティブ化！？",
-            "narration": ""
-          },
-          {
-            "speech": "申請の準備も支援するんだ",
-            "narration": "LovableがiOS・Androidのネイティブアプリ作成に対応。ExpoとReact Nativeを使い、実機テストやストア申請も支援する。"
-          },
-          {
-            "speech": "審査まで自動合格ではないね",
-            "narration": "次回に続く"
-          }
-        ],
-        "telop_text": "Lovableがネイティブアプリ開発に対応、実機テストからストア申請まで支援"
-      }
-    },
-    {
-      "rank": 7,
-      "title": "【2026-12-18】【検証報道】GPT-6.3 Astraの読唇・暗証番号推測動画、再現性にばらつき",
-      "summary": "The Vergeが拡散動画の主張を検証。読唇や暗証番号推測は再現性が乏しい一方、ペンの動きから短文を読み取れた例を報告した。",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "published_date": "2026-12-18",
-      "script": {
-        "panels": [
-          {
-            "speech": "スマホに読唇ＡＩの報道！？",
-            "narration": ""
-          },
-          {
-            "speech": "その動画、本当に再現可能！？",
-            "narration": ""
-          },
-          {
-            "speech": "検証結果は一様じゃない",
-            "narration": "The Vergeの検証では読唇や暗証番号推測は不確かだった一方、ペンの動きから短文を読み取れた例もあり、プライバシー上の懸念が残る。"
-          },
-          {
-            "speech": "拡散より先に根拠を確認",
-            "narration": "次回に続く"
-          }
-        ],
-        "telop_text": "GPT-6.3 Astraの監視能力を検証、拡散動画の主張と実測には隔たり"
-      }
-    },
-    {
-      "rank": 8,
-      "title": "【2026-12-18】Pocket、AI録音端末60万台超の販売を公表、業務自動化エージェントを予告",
-      "summary": "Pocketが端末販売60万台超と発表。会話メモを基にメール下書きや予定管理を提案するエージェントを、翌月のCESで披露する計画だ。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "published_date": "2026-12-18",
-      "script": {
-        "panels": [
-          {
-            "speech": "スマホに録音端末の速報！？",
-            "narration": ""
-          },
-          {
-            "speech": "６０万台超も売れたの！？",
-            "narration": ""
-          },
-          {
-            "speech": "次はメモから業務支援へ",
-            "narration": "Pocketは端末販売60万台超と公表。メモからメール下書きや予定管理などの行動を提案する製品を、翌月のCESで披露する予定。"
-          },
-          {
-            "speech": "記録の次は実行が勝負だね",
-            "narration": "次回に続く"
-          }
-        ],
-        "telop_text": "Pocketが端末販売60万台超を公表、CESで業務自動化エージェントを披露予定"
+        "telop_text": "ChatGPTに映像対応GPT-Live-1.2、有料プランの音声モードでカメラ・画面共有が可能に"
       }
     }
   ]
