@@ -1,34 +1,63 @@
 {
-  "date": "2026.12.19",
+  "date": "2026.12.20",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-19】OpenAI、ChatGPTの音声モードに映像対応「GPT-Live-1.2」を導入",
-      "summary": "OpenAIが映像を理解するGPT-Live-1.2を公開。有料プランの音声モードでカメラ映像・画面共有に対応し、開発者向けAPIも提供する。",
+      "title": "【2026-12-20】米FAAのAI導入に内部告発、管制官の混乱と負担増を指摘",
+      "summary": "米FAAの管制官が、AIツール「SMART」の拙速な導入で混乱や追加作業が生じていると議会に内部告発。安全へのリスクを訴えた。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "published_date": "2026-12-19",
+      "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "published_date": "2026-12-20",
       "script": {
         "panels": [
           {
-            "speech": "えっ、スマホに映像対応の速報！",
+            "speech": "スマホに速報、管制ＡＩで混乱？",
             "narration": ""
           },
           {
-            "speech": "カメラを見ながら話せるの！？",
+            "speech": "えっ、現場の負担が増えたの！",
             "narration": ""
           },
           {
-            "speech": "画面も共有できるんだ",
-            "narration": "GPT-Live-1.2は有料プランの音声モードで映像・画面共有に対応。メニューの翻訳や家具の組み立て案内などに使えるとOpenAIは説明している。"
+            "speech": "専門家の判断と食い違うの？",
+            "narration": "FAAの管制官が議会に内部告発。AIツールSMARTの推奨が現場の専門家の判断と食い違い、混乱や追加作業を生んだと主張している。"
           },
           {
-            "speech": "みなみの家具作り、進むかな",
+            "speech": "みなみは導入前の検証が大事だと思う",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "ChatGPTに映像対応GPT-Live-1.2、有料プランの音声モードでカメラ・画面共有が可能に"
+        "telop_text": "米FAAのSMART導入に内部告発、管制官が混乱・負担増と安全リスクを指摘"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "【2026-12-20】【解説】AnthropicのAI研究利用制限、安全対策か競争阻害か",
+      "summary": "Anthropicは次期Opusで事前学習に関する研究を制限する方針を示した。安全上の理由を説明する一方、競争阻害との批判が出ている。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "published_date": "2026-12-20",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホに速報、研究利用を制限？",
+            "narration": ""
+          },
+          {
+            "speech": "ええっ、事前学習の研究も！",
+            "narration": ""
+          },
+          {
+            "speech": "安全策か、競争の壁か",
+            "narration": "Anthropicは次期Opusで事前学習の研究を制限する方針。危険なモデルの拡散防止を理由に挙げるが、競争を妨げるとの批判もある。記事は両者の主張を解説している。"
+          },
+          {
+            "speech": "みなみは制限の透明性も見たい",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "解説：Anthropicの次期Opus研究利用制限、安全上の説明と競争阻害への批判"
       }
     }
   ]

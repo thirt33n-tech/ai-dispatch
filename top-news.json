@@ -1,34 +1,42 @@
 {
-  "dispatchNo": "277",
-  "dateLabel": "2026.12.19",
+  "dispatchNo": "278",
+  "dateLabel": "2026.12.20",
   "top1": {
-    "title": "【2026-12-19】OpenAI、ChatGPTの音声モードに映像対応「GPT-Live-1.2」を導入",
-    "lead1": "OpenAIが映像を理解する音声対話モデルGPT-Live-1.2を公開。スマホのカメラ映像や画面を共有して質問できる。",
-    "lead2": "Plus・Pro・Business・Enterpriseの音声モードに導入。Free・GoではQuip版を標準とし、開発者向けAPIも提供する。",
-    "manga_url": "news/top1_manga_2026-12-19.png",
+    "title": "【2026-12-20】米FAAのAI導入に内部告発、管制官の混乱と負担増を指摘",
+    "lead1": "米FAAの管制官が、AIツール「SMART」の拙速な導入をめぐり議会に内部告発した。",
+    "lead2": "推奨内容が現場の専門家の判断と食い違い、混乱や追加作業を生んだと主張。飛行の安全へのリスクを訴えている。",
+    "manga_url": "news/top1_manga_2026-12-20.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-19",
-        "manga_url": "news/top1_manga_2026-12-19_en.png",
-        "manga_sha256": "3ce5e7a4ee25bc6cdc82c7e04ec4d3bcab34aa6a9ffdd31db0b00a958768a2d7",
+        "date": "2026-12-20",
+        "manga_url": "news/top1_manga_2026-12-20_en.png",
+        "manga_sha256": "3f9e2734cebd6bccbaa050389f8d6200dcf15341119e8827c26a2b5d0c4a0b8b",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-19] OpenAI introduces GPT-Live-1.2 with video support in ChatGPT's voice mode",
-            "summary": "OpenAI has released GPT-Live-1.2, which understands video. It supports camera feeds and screen sharing in voice mode on paid plans, and an API is also available for developers.",
+            "title": "[2026-12-20] Whistleblower report flags controller confusion and increased workload from U.S. FAA's AI rollout",
+            "summary": "A U.S. FAA air traffic controller reported to Congress as a whistleblower that the rushed rollout of the AI tool SMART is causing confusion and additional work, warning of safety risks.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-            "published_date": "2026-12-19"
+            "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+            "published_date": "2026-12-20"
+          },
+          {
+            "rank": 2,
+            "title": "[2026-12-20] Analysis: Are Anthropic's restrictions on AI research use a safety measure or a barrier to competition?",
+            "summary": "Anthropic indicated plans to restrict research related to pretraining with its next Opus model. While the company cited safety reasons, critics argue the restrictions hinder competition.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+            "published_date": "2026-12-20"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "4c16948a54f0c6c2f5158b7e5cf184d6876462b360bc9d1a95d9564fdd7a002c"
+        "source_manga_sha256": "6f33d585c41abaa846a56a9d438be1f4c716a4044f626b847349a6ae07ec3750"
       }
     },
-    "media_updated_at": "2026-12-19"
+    "media_updated_at": "2026-12-20"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -39,10 +47,28 @@
     "bonusTitle": "今日のおまけアニメ",
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
-  "breaking": [],
-  "topCards": [],
+  "breaking": [
+    "【2026-12-20】【解説】AnthropicのAI研究利用制限、安全対策か競争阻害か"
+  ],
+  "topCards": [
+    {
+      "rank": 2,
+      "title": "【2026-12-20】【解説】AnthropicのAI研究利用制限、安全対策か競争阻害か",
+      "summary": "Anthropicは次期Opusで事前学習に関する研究を制限する方針を示した。安全上の理由を説明する一方、競争阻害との批判が出ている。",
+      "manga_url": "",
+      "video_url": ""
+    }
+  ],
   "topList": [],
   "archive": [
+    {
+      "no": "277",
+      "kind": "✨ ラミッカ",
+      "date": "12.19",
+      "img": "news/top1_manga_2026-12-19.png",
+      "title": "【2026-12-19】OpenAI、ChatGPTの音声モードに映像対応「GPT-Live-1.2」を導入",
+      "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    },
     {
       "no": "276",
       "kind": "✨ ラミッカ",
