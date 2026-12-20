@@ -1,42 +1,42 @@
 {
-  "dispatchNo": "278",
-  "dateLabel": "2026.12.20",
+  "dispatchNo": "279",
+  "dateLabel": "2026.12.21",
   "top1": {
-    "title": "【2026-12-20】米FAAのAI導入に内部告発、管制官の混乱と負担増を指摘",
-    "lead1": "米FAAの管制官が、AIツール「SMART」の拙速な導入をめぐり議会に内部告発した。",
-    "lead2": "推奨内容が現場の専門家の判断と食い違い、混乱や追加作業を生んだと主張。飛行の安全へのリスクを訴えている。",
-    "manga_url": "news/top1_manga_2026-12-20.png",
+    "title": "【2026-12-21】ティモシー・シャラメ、SNLでAI業界に安全策の整備を訴え",
+    "lead1": "俳優ティモシー・シャラメがSNLの締めくくりで、AI業界に安全策の整備を呼びかけた。",
+    "lead2": "自身は専門家ではないと断りつつ懸念を表明。AIの安全性を巡る議論が、テック業界の外にも広がっている。",
+    "manga_url": "news/top1_manga_2026-12-21.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "source_url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-20",
-        "manga_url": "news/top1_manga_2026-12-20_en.png",
-        "manga_sha256": "3f9e2734cebd6bccbaa050389f8d6200dcf15341119e8827c26a2b5d0c4a0b8b",
+        "date": "2026-12-21",
+        "manga_url": "news/top1_manga_2026-12-21_en.png",
+        "manga_sha256": "889b5a1277345536cf112e3ab4b4208c814d82db5fc3c4a4dc34ab3b33a7ef94",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-20] Whistleblower report flags controller confusion and increased workload from U.S. FAA's AI rollout",
-            "summary": "A U.S. FAA air traffic controller reported to Congress as a whistleblower that the rushed rollout of the AI tool SMART is causing confusion and additional work, warning of safety risks.",
+            "title": "[2026-12-21] Timothée Chalamet calls on AI industry to establish safeguards on SNL",
+            "summary": "At the close of SNL, actor Timothée Chalamet called on those with authority over AI to establish safeguards. He expressed concern while acknowledging that he is not an expert.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-            "published_date": "2026-12-20"
+            "source_url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+            "published_date": "2026-12-21"
           },
           {
             "rank": 2,
-            "title": "[2026-12-20] Analysis: Are Anthropic's restrictions on AI research use a safety measure or a barrier to competition?",
-            "summary": "Anthropic indicated plans to restrict research related to pretraining with its next Opus model. While the company cited safety reasons, critics argue the restrictions hinder competition.",
+            "title": "[2026-12-21] [Reported feature] a16z's Casado tests agents' limits with AI virtual worlds and home automation",
+            "summary": "a16z's Martin Casado described his experiments with persistent AI virtual worlds and home automation. He discussed practical challenges, including context degradation and device integration.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-            "published_date": "2026-12-20"
+            "source_url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+            "published_date": "2026-12-21"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "6f33d585c41abaa846a56a9d438be1f4c716a4044f626b847349a6ae07ec3750"
+        "source_manga_sha256": "b2cb9d8527da53a9493e17dbafb3555a38248a1917f9318d67add54646cd59de"
       }
     },
-    "media_updated_at": "2026-12-20"
+    "media_updated_at": "2026-12-21"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -48,19 +48,27 @@
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
   "breaking": [
-    "【2026-12-20】【解説】AnthropicのAI研究利用制限、安全対策か競争阻害か"
+    "【2026-12-21】【取材記事】a16zのカサド氏、AI仮想世界と自宅自動化でエージェントの限界を検証"
   ],
   "topCards": [
     {
       "rank": 2,
-      "title": "【2026-12-20】【解説】AnthropicのAI研究利用制限、安全対策か競争阻害か",
-      "summary": "Anthropicは次期Opusで事前学習に関する研究を制限する方針を示した。安全上の理由を説明する一方、競争阻害との批判が出ている。",
+      "title": "【2026-12-21】【取材記事】a16zのカサド氏、AI仮想世界と自宅自動化でエージェントの限界を検証",
+      "summary": "a16zのマーティン・カサド氏が、持続型のAI仮想世界と自宅自動化の試行を紹介。文脈の劣化や機器連携など、実用上の課題を語った。",
       "manga_url": "",
       "video_url": ""
     }
   ],
   "topList": [],
   "archive": [
+    {
+      "no": "278",
+      "kind": "✨ ラミッカ",
+      "date": "12.20",
+      "img": "news/top1_manga_2026-12-20.png",
+      "title": "【2026-12-20】米FAAのAI導入に内部告発、管制官の混乱と負担増を指摘",
+      "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    },
     {
       "no": "277",
       "kind": "✨ ラミッカ",

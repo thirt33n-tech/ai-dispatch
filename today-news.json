@@ -1,63 +1,63 @@
 {
-  "date": "2026.12.20",
+  "date": "2026.12.21",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-20】米FAAのAI導入に内部告発、管制官の混乱と負担増を指摘",
-      "summary": "米FAAの管制官が、AIツール「SMART」の拙速な導入で混乱や追加作業が生じていると議会に内部告発。安全へのリスクを訴えた。",
+      "title": "【2026-12-21】ティモシー・シャラメ、SNLでAI業界に安全策の整備を訴え",
+      "summary": "俳優ティモシー・シャラメがSNLの締めくくりで、AIに権限を持つ人々に安全策の整備を要請。専門家ではないと断った上で懸念を表明した。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "published_date": "2026-12-20",
+      "source_url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "published_date": "2026-12-21",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報、管制ＡＩで混乱？",
+            "speech": "スマホに速報！シャラメが？",
             "narration": ""
           },
           {
-            "speech": "えっ、現場の負担が増えたの！",
+            "speech": "生放送の最後にＡＩへ警告！",
             "narration": ""
           },
           {
-            "speech": "専門家の判断と食い違うの？",
-            "narration": "FAAの管制官が議会に内部告発。AIツールSMARTの推奨が現場の専門家の判断と食い違い、混乱や追加作業を生んだと主張している。"
+            "speech": "専門家ではないと断りつつ",
+            "narration": "シャラメはSNLの締めくくりで、AIに権限を持つ人々へ安全策の整備を訴えた。"
           },
           {
-            "speech": "みなみは導入前の検証が大事だと思う",
+            "speech": "みなみも安全策を考えたい",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "米FAAのSMART導入に内部告発、管制官が混乱・負担増と安全リスクを指摘"
+        "telop_text": "シャラメがSNLでAIの安全策を要請、安全性の議論が芸能の舞台にも"
       }
     },
     {
       "rank": 2,
-      "title": "【2026-12-20】【解説】AnthropicのAI研究利用制限、安全対策か競争阻害か",
-      "summary": "Anthropicは次期Opusで事前学習に関する研究を制限する方針を示した。安全上の理由を説明する一方、競争阻害との批判が出ている。",
+      "title": "【2026-12-21】【取材記事】a16zのカサド氏、AI仮想世界と自宅自動化でエージェントの限界を検証",
+      "summary": "a16zのマーティン・カサド氏が、持続型のAI仮想世界と自宅自動化の試行を紹介。文脈の劣化や機器連携など、実用上の課題を語った。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "published_date": "2026-12-20",
+      "source_url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "published_date": "2026-12-21",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報、研究利用を制限？",
+            "speech": "スマホに速報！ＡＩの街？",
             "narration": ""
           },
           {
-            "speech": "ええっ、事前学習の研究も！",
+            "speech": "家の買い物まで任せたの！？",
             "narration": ""
           },
           {
-            "speech": "安全策か、競争の壁か",
-            "narration": "Anthropicは次期Opusで事前学習の研究を制限する方針。危険なモデルの拡散防止を理由に挙げるが、競争を妨げるとの批判もある。記事は両者の主張を解説している。"
+            "speech": "動くけれど、まだ不安定",
+            "narration": "カサド氏は持続型のAI仮想世界と自宅自動化を試行。文脈の劣化、定期タスク、機器連携に課題があると語った。"
           },
           {
-            "speech": "みなみは制限の透明性も見たい",
+            "speech": "みなみなら電球から試す",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "解説：Anthropicの次期Opus研究利用制限、安全上の説明と競争阻害への批判"
+        "telop_text": "カサド氏の個人実験、AI仮想世界とスマートホームで見えた実用上の壁"
       }
     }
   ]
