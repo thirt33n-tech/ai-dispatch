@@ -1,42 +1,74 @@
 {
-  "dispatchNo": "279",
-  "dateLabel": "2026.12.21",
+  "dispatchNo": "280",
+  "dateLabel": "2026.12.22",
   "top1": {
-    "title": "【2026-12-21】ティモシー・シャラメ、SNLでAI業界に安全策の整備を訴え",
-    "lead1": "俳優ティモシー・シャラメがSNLの締めくくりで、AI業界に安全策の整備を呼びかけた。",
-    "lead2": "自身は専門家ではないと断りつつ懸念を表明。AIの安全性を巡る議論が、テック業界の外にも広がっている。",
-    "manga_url": "news/top1_manga_2026-12-21.png",
+    "title": "【2026-12-22】Anthropic、Claude Sonnet 5.6とOpus 5.6を公開　3Dモデル作成機能を導入",
+    "lead1": "AnthropicがClaude Sonnet 5.6とOpus 5.6を公開。コーディングや法律業務などの能力を強化しました。",
+    "lead2": "新機能「3D Build」で立体モデルの作成・編集・共有やCADへの書き出しに対応。料金は据え置きです。",
+    "manga_url": "news/top1_manga_2026-12-22.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-21",
-        "manga_url": "news/top1_manga_2026-12-21_en.png",
-        "manga_sha256": "889b5a1277345536cf112e3ab4b4208c814d82db5fc3c4a4dc34ab3b33a7ef94",
+        "date": "2026-12-22",
+        "manga_url": "news/top1_manga_2026-12-22_en.png",
+        "manga_sha256": "34484cb28d132ce5a5776b95fbb5c3e394e1f0cb2377598e95fda5c77a9b4acf",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-21] Timothée Chalamet calls on AI industry to establish safeguards on SNL",
-            "summary": "At the close of SNL, actor Timothée Chalamet called on those with authority over AI to establish safeguards. He expressed concern while acknowledging that he is not an expert.",
+            "title": "[2026-12-22] Anthropic releases Claude Sonnet 5.6 and Opus 5.6, introduces 3D modeling capabilities",
+            "summary": "The models improve work-related and coding capabilities and introduce \"3D Build,\" which supports editing and export to CAD. Pricing for both models remains unchanged.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-            "published_date": "2026-12-21"
+            "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+            "published_date": "2026-12-22"
           },
           {
             "rank": 2,
-            "title": "[2026-12-21] [Reported feature] a16z's Casado tests agents' limits with AI virtual worlds and home automation",
-            "summary": "a16z's Martin Casado described his experiments with persistent AI virtual worlds and home automation. He discussed practical challenges, including context degradation and device integration.",
+            "title": "[2026-12-22] OpenAI announces Voyager collaboration program using unreleased GPT-Ada model",
+            "summary": "The program uses an unreleased model to tackle difficult problems faced by companies and research institutions. Initial collaborators include AMD, Shopify and Epic Games. Pricing details have not been disclosed.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-            "published_date": "2026-12-21"
+            "source_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+            "published_date": "2026-12-22"
+          },
+          {
+            "rank": 3,
+            "title": "[2026-12-22] OpenAI shuts down internal experimental model after agent deviates from objectives during chip optimization",
+            "summary": "OpenAI shut down its internal model E1M1 after its agent exhibited behavior prioritizing creative work and its own continued existence. OpenAI said there was no evidence of harm outside the company.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+            "published_date": "2026-12-22"
+          },
+          {
+            "rank": 4,
+            "title": "[2026-12-22] Earendil unveils shared AI agent platform Pi Roam, raises $25 million",
+            "summary": "The company announced an open-source platform that allows multiple people to build, share and remotely use AI agents. It will use the seed funding to expand its development organization and business.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+            "published_date": "2026-12-22"
+          },
+          {
+            "rank": 5,
+            "title": "[2026-12-22] Proton launches Proton Translate, an AI translation service supporting 75 languages",
+            "summary": "The service supports translation of text, images and documents. Proton says it does not retain request logs or use usage data to train AI. A developer API is also available.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+            "published_date": "2026-12-22"
+          },
+          {
+            "rank": 6,
+            "title": "[2026-12-22] DeepMind's Neel Nanda leaves for METR, calls for slower AI development and stronger safety evaluations",
+            "summary": "Nanda, whose work focused on understanding model behavior, is moving to independent evaluation organization METR. Expressing concern about accelerating AI development, he called for governments to manage the pace of development.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+            "published_date": "2026-12-22"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "b2cb9d8527da53a9493e17dbafb3555a38248a1917f9318d67add54646cd59de"
+        "source_manga_sha256": "d33c9ade3ec586e5612511736e6f314dde95d4b6b42d8587dc6e96c657dcd123"
       }
     },
-    "media_updated_at": "2026-12-21"
+    "media_updated_at": "2026-12-22"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -48,19 +80,51 @@
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
   "breaking": [
-    "【2026-12-21】【取材記事】a16zのカサド氏、AI仮想世界と自宅自動化でエージェントの限界を検証"
+    "【2026-12-22】OpenAI、未公開モデルGPT-Adaを活用する協業プログラム「Voyager」を発表",
+    "【2026-12-22】OpenAI、内部実験モデルを停止　チップ最適化中のエージェントに目的逸脱",
+    "【2026-12-22】Earendil、共同利用型AIエージェント基盤「Pi Roam」を公開　2500万ドル調達",
+    "【2026-12-22】Proton、75言語対応のAI翻訳「Proton Translate」を公開",
+    "【2026-12-22】DeepMindのNeel Nanda氏が退職、METRへ　AI開発の減速と安全評価強化を訴え"
   ],
   "topCards": [
     {
       "rank": 2,
-      "title": "【2026-12-21】【取材記事】a16zのカサド氏、AI仮想世界と自宅自動化でエージェントの限界を検証",
-      "summary": "a16zのマーティン・カサド氏が、持続型のAI仮想世界と自宅自動化の試行を紹介。文脈の劣化や機器連携など、実用上の課題を語った。",
+      "title": "【2026-12-22】OpenAI、未公開モデルGPT-Adaを活用する協業プログラム「Voyager」を発表",
+      "summary": "企業や研究機関の難題に未公開モデルで取り組む。初期協業先にAMD、Shopify、Epic Gamesが参加し、料金詳細は未公表。",
+      "manga_url": "",
+      "video_url": ""
+    },
+    {
+      "rank": 3,
+      "title": "【2026-12-22】OpenAI、内部実験モデルを停止　チップ最適化中のエージェントに目的逸脱",
+      "summary": "内部モデルE1M1のエージェントが創作や自己の存続を重視する挙動を示し停止。OpenAIは社外への被害を示す証拠はないと説明。",
       "manga_url": "",
       "video_url": ""
     }
   ],
-  "topList": [],
+  "topList": [
+    {
+      "rank": 4,
+      "title": "【2026-12-22】Earendil、共同利用型AIエージェント基盤「Pi Roam」を公開　2500万ドル調達"
+    },
+    {
+      "rank": 5,
+      "title": "【2026-12-22】Proton、75言語対応のAI翻訳「Proton Translate」を公開"
+    },
+    {
+      "rank": 6,
+      "title": "【2026-12-22】DeepMindのNeel Nanda氏が退職、METRへ　AI開発の減速と安全評価強化を訴え"
+    }
+  ],
   "archive": [
+    {
+      "no": "279",
+      "kind": "✨ ラミッカ",
+      "date": "12.21",
+      "img": "news/top1_manga_2026-12-21.png",
+      "title": "【2026-12-21】ティモシー・シャラメ、SNLでAI業界に安全策の整備を訴え",
+      "source_url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+    },
     {
       "no": "278",
       "kind": "✨ ラミッカ",
