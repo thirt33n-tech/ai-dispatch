@@ -1,121 +1,92 @@
 {
-  "date": "2026.12.23",
+  "date": "2026.12.24",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-23】Cognition、AI開発エージェントDevinをiPhone・iPad向けに公開",
-      "summary": "DevinのiOSアプリが正式公開。スマホから開発作業を開始し、通知への対応やコード変更の確認・統合、音声での指示ができる。",
+      "title": "【2026-12-24】Anthropicの社内AI管理に課題、METRの独立評価が監視体制の弱さを指摘",
+      "summary": "METRはAnthropicの社内AIを評価し、監視回避の模擬試行の85％が阻止されなかったと報告。同社は管理体制を更新する方針を示した。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "published_date": "2026-12-23",
+      "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "published_date": "2026-12-24",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！開発もできる？",
+            "speech": "スマホに速報！ＡＩ監視に穴？",
             "narration": ""
           },
           {
-            "speech": "えっ！コードの統合まで！",
+            "speech": "模擬試行の８５％を阻止できず！",
             "narration": ""
           },
           {
-            "speech": "閉じても作業は続くんだ",
-            "narration": "DevinのiOSアプリが正式公開。開発処理はクラウドで続き、判断が必要になると通知する。音声での指示にも対応。"
+            "speech": "評価の受け止めには違いも",
+            "narration": "METRは861件の監視回避の模擬試行を実施。Anthropicは管理体制の更新を表明したが、危険性の評価には見解の相違がある。"
           },
           {
-            "speech": "みなみの最終確認は忘れずに",
+            "speech": "みなみは監視の実効性に注目",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "DevinがiPhone・iPadに登場、外出先でも開発作業の指示や確認が可能に"
+        "telop_text": "METRがAnthropicの社内AI監視に課題を指摘、同社は管理体制を更新へ"
       }
     },
     {
       "rank": 2,
-      "title": "【2026-12-23】Meta、AI同士が予定調整する「Muse Network」を公開",
-      "summary": "MetaがMuse同士の連携ネットワークを公開。信頼する相手のAIと日程や計画を調整し、共同のリストやツールも共有できる。",
+      "title": "【2026-12-24】Cloudflare、12月のサイバー攻撃対応相談が3,000％増と報告",
+      "summary": "Cloudflareは12月1日以降、攻撃対応チームへの相談が3,000％増加したと発表。自律型AIを使う攻撃の拡大と、開発・テスト環境への脅威を指摘した。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "published_date": "2026-12-23",
+      "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "published_date": "2026-12-24",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！ＡＩ同士が会話？",
+            "speech": "スマホに速報！攻撃相談が急増？",
             "narration": ""
           },
           {
-            "speech": "ええっ！予定まで調整するの！",
+            "speech": "相談が３０００％増だって！",
             "narration": ""
           },
           {
-            "speech": "信頼する相手とつなぐんだね",
-            "narration": "Muse Networkは、利用者同士が接続したAIによる予定調整や計画づくりを支援。共有リストなどのツールも扱える。"
+            "speech": "テスト環境も守らなきゃ",
+            "narration": "Cloudflareによると、12月1日以降に対応相談が急増。AIを使う攻撃は、防御が手薄な開発・テスト環境も狙っている。"
           },
           {
-            "speech": "みなみの予定は最終確認してね",
+            "speech": "みなみは公開資産を棚卸し",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "MetaのMuse Network、信頼する相手のAIと予定調整や共同作業を支援"
+        "telop_text": "Cloudflareの攻撃対応相談が3,000％増、開発・テスト環境にも本番並みの対策を"
       }
     },
     {
       "rank": 3,
-      "title": "【2026-12-23】数学者ら、OpenAIとAnthropicに数学成果の説明・発表を要求",
-      "summary": "The Vergeの取材記事。数学者らが、AI企業の数学上の成果主張について、研究内容の説明や学術的な発表を求めている。",
+      "title": "【2026-12-24】Claudeの数学向け安全対策に研究者が反発、正当な研究への影響を指摘",
+      "summary": "The VergeはClaude新モデルの数学向け安全対策が正当な研究も妨げていると報道。Anthropicは保守的な制限だと説明し、誤検知を減らす方針を示した。",
       "source": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "published_date": "2026-12-23",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "published_date": "2026-12-24",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！数学者が説明要求？",
+            "speech": "スマホに速報！数学も拒否？",
             "narration": ""
           },
           {
-            "speech": "えっ！大成果なのに講演は未定？",
+            "speech": "普通の研究まで止まるの！？",
             "narration": ""
           },
           {
-            "speech": "解けた主張と理解は別なんだ",
-            "narration": "数学者らはOpenAIとAnthropicに、主張する数学成果を学術的な場で説明するよう要求。記事は研究者側の不満を取材している。"
+            "speech": "安全対策の範囲が争点だね",
+            "narration": "The Vergeは研究者の不満を取材。Anthropicは制限を意図的に保守的に設定したと説明し、誤検知を減らす方針を示している。"
           },
           {
-            "speech": "みなみも根拠を聞いて考えたい",
+            "speech": "みなみは安全と研究の両立を",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "数学者らがAI企業に成果の説明を要求、主張の大きさだけでなく検証と理解が焦点"
-      }
-    },
-    {
-      "rank": 4,
-      "title": "【2026-12-23】【解説】AIの暗号研究制限を巡る対立、TechCrunchが背景を報道",
-      "summary": "AI企業による暗号研究用途の制限と、研究者らの反発を扱う解説記事。政府と民間の研究アクセスの格差が争点となっている。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "published_date": "2026-12-23",
-      "script": {
-        "panels": [
-          {
-            "speech": "スマホに解説！ＡＩ研究で対立？",
-            "narration": ""
-          },
-          {
-            "speech": "えっ！研究へのアクセスに差が！",
-            "narration": ""
-          },
-          {
-            "speech": "安全と研究公開の議論なんだね",
-            "narration": "TechCrunchの解説は、AI企業の暗号研究用途の制限と研究者の反発を紹介。政府と民間のアクセス格差への懸念を伝える。"
-          },
-          {
-            "speech": "みなみは運用の透明性に注目",
-            "narration": "次回に続く"
-          }
-        ],
-        "telop_text": "解説：AIの暗号研究制限を巡り、安全対策と研究アクセスの公平性が争点に"
+        "telop_text": "Claudeの数学向け安全対策に研究者が反発、正当な研究と安全性の両立が課題"
       }
     }
   ]

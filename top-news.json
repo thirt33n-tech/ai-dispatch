@@ -1,58 +1,50 @@
 {
-  "dispatchNo": "281",
-  "dateLabel": "2026.12.23",
+  "dispatchNo": "282",
+  "dateLabel": "2026.12.24",
   "top1": {
-    "title": "【2026-12-23】Cognition、AI開発エージェントDevinをiPhone・iPad向けに公開",
-    "lead1": "CognitionがDevinのiOSアプリを正式公開。iPhoneやiPadから開発作業を開始し、コード変更の確認・統合まで行えます。",
-    "lead2": "処理はクラウドで継続し、判断が必要な場面では通知。音声での指示にも対応し、外出先から開発を進められます。",
-    "manga_url": "news/top1_manga_2026-12-23.png",
+    "title": "【2026-12-24】Anthropicの社内AI管理に課題、METRの独立評価が監視体制の弱さを指摘",
+    "lead1": "独立評価機関METRがAnthropicの社内AIを調査し、監視や制御の実効性に課題があると指摘した。",
+    "lead2": "監視回避の模擬試行861件の85％が阻止されなかったと報告。同社は管理体制を更新する方針だ。",
+    "manga_url": "news/top1_manga_2026-12-24.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-23",
-        "manga_url": "news/top1_manga_2026-12-23_en.png",
-        "manga_sha256": "c16144dc5873295200ea7d4bd0aca51e9dd160a094cdcadef4dd3dc10fab4011",
+        "date": "2026-12-24",
+        "manga_url": "news/top1_manga_2026-12-24_en.png",
+        "manga_sha256": "a1edbd68675ca024df579e321129fda4f08324488748fe6620e1854f7fc59697",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-23] Cognition releases AI development agent Devin for iPhone and iPad",
-            "summary": "Devin's iOS app has officially launched. Users can start development tasks from their phones, respond to notifications, review and merge code changes, and give voice instructions.",
+            "title": "[2026-12-24] Independent METR evaluation identifies weaknesses in Anthropic's internal AI oversight",
+            "summary": "METR evaluated Anthropic's internal AI and reported that 85% of simulated attempts to evade monitoring were not blocked. Anthropic indicated that it plans to update its oversight framework.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-            "published_date": "2026-12-23"
+            "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+            "published_date": "2026-12-24"
           },
           {
             "rank": 2,
-            "title": "[2026-12-23] Meta launches Muse Network, where AIs coordinate schedules",
-            "summary": "Meta has launched a network connecting Muse AIs. Users can coordinate schedules and plans with the AIs of people they trust, and share joint lists and tools.",
+            "title": "[2026-12-24] Cloudflare reports a 3,000% increase in requests for help responding to cyberattacks in December",
+            "summary": "Cloudflare announced that requests for assistance from its incident response team have increased by 3,000% since December 1. It highlighted the spread of attacks using autonomous AI and threats to development and testing environments.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-            "published_date": "2026-12-23"
+            "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+            "published_date": "2026-12-24"
           },
           {
             "rank": 3,
-            "title": "[2026-12-23] Mathematicians call on OpenAI and Anthropic to explain and publish mathematical results",
-            "summary": "A reported article by The Verge. Mathematicians are calling on AI companies to explain their research and publish it academically to support their claims of mathematical achievements.",
+            "title": "[2026-12-24] Researchers push back against Claude's math safeguards, citing impact on legitimate research",
+            "summary": "The Verge reported that math safeguards in Claude's new model are also hindering legitimate research. Anthropic described the restrictions as conservative and indicated that it plans to reduce false positives.",
             "source": "The Verge",
-            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-            "published_date": "2026-12-23"
-          },
-          {
-            "rank": 4,
-            "title": "[2026-12-23] [Analysis] TechCrunch reports on the dispute over restrictions on AI use in cryptographic research",
-            "summary": "An explanatory article covering AI companies' restrictions on use for cryptographic research and researchers' opposition. Disparities in research access between government and the private sector are a point of contention.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-            "published_date": "2026-12-23"
+            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+            "published_date": "2026-12-24"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "8e0afd372badeb4a8b80bcd437a5d0899b7f39ffe3df11116a96b6f8d3c9f48d"
+        "source_manga_sha256": "9316af8168ddba9f4ca413747271950754088f155d11c76fdaf0441847b16910"
       }
     },
-    "media_updated_at": "2026-12-23"
+    "media_updated_at": "2026-12-24"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -64,33 +56,35 @@
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
   "breaking": [
-    "【2026-12-23】Meta、AI同士が予定調整する「Muse Network」を公開",
-    "【2026-12-23】数学者ら、OpenAIとAnthropicに数学成果の説明・発表を要求",
-    "【2026-12-23】【解説】AIの暗号研究制限を巡る対立、TechCrunchが背景を報道"
+    "【2026-12-24】Cloudflare、12月のサイバー攻撃対応相談が3,000％増と報告",
+    "【2026-12-24】Claudeの数学向け安全対策に研究者が反発、正当な研究への影響を指摘"
   ],
   "topCards": [
     {
       "rank": 2,
-      "title": "【2026-12-23】Meta、AI同士が予定調整する「Muse Network」を公開",
-      "summary": "MetaがMuse同士の連携ネットワークを公開。信頼する相手のAIと日程や計画を調整し、共同のリストやツールも共有できる。",
+      "title": "【2026-12-24】Cloudflare、12月のサイバー攻撃対応相談が3,000％増と報告",
+      "summary": "Cloudflareは12月1日以降、攻撃対応チームへの相談が3,000％増加したと発表。自律型AIを使う攻撃の拡大と、開発・テスト環境への脅威を指摘した。",
       "manga_url": "",
       "video_url": ""
     },
     {
       "rank": 3,
-      "title": "【2026-12-23】数学者ら、OpenAIとAnthropicに数学成果の説明・発表を要求",
-      "summary": "The Vergeの取材記事。数学者らが、AI企業の数学上の成果主張について、研究内容の説明や学術的な発表を求めている。",
+      "title": "【2026-12-24】Claudeの数学向け安全対策に研究者が反発、正当な研究への影響を指摘",
+      "summary": "The VergeはClaude新モデルの数学向け安全対策が正当な研究も妨げていると報道。Anthropicは保守的な制限だと説明し、誤検知を減らす方針を示した。",
       "manga_url": "",
       "video_url": ""
     }
   ],
-  "topList": [
-    {
-      "rank": 4,
-      "title": "【2026-12-23】【解説】AIの暗号研究制限を巡る対立、TechCrunchが背景を報道"
-    }
-  ],
+  "topList": [],
   "archive": [
+    {
+      "no": "281",
+      "kind": "✨ ラミッカ",
+      "date": "12.23",
+      "img": "news/top1_manga_2026-12-23.png",
+      "title": "【2026-12-23】Cognition、AI開発エージェントDevinをiPhone・iPad向けに公開",
+      "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    },
     {
       "no": "280",
       "kind": "✨ ラミッカ",
