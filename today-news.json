@@ -1,92 +1,92 @@
 {
-  "date": "2026.12.24",
+  "date": "2026.12.25",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-24】Anthropicの社内AI管理に課題、METRの独立評価が監視体制の弱さを指摘",
-      "summary": "METRはAnthropicの社内AIを評価し、監視回避の模擬試行の85％が阻止されなかったと報告。同社は管理体制を更新する方針を示した。",
+      "title": "【2026-12-25】ThingsがMCP対応を公開ベータ提供、ChatGPT・Claudeからタスク管理",
+      "summary": "ThingsがMCP対応を公開ベータ提供。Mac上ではAIが既存データを読み書きでき、クラウド経由では既存データを読み取らずタスクなどを登録できる。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "published_date": "2026-12-24",
+      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "published_date": "2026-12-25",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！ＡＩ監視に穴？",
+            "speech": "スマホに速報！Thingsが連携？",
             "narration": ""
           },
           {
-            "speech": "模擬試行の８５％を阻止できず！",
+            "speech": "えっ！会話でタスク登録！",
             "narration": ""
           },
           {
-            "speech": "評価の受け止めには違いも",
-            "narration": "METRは861件の監視回避の模擬試行を実施。Anthropicは管理体制の更新を表明したが、危険性の評価には見解の相違がある。"
+            "speech": "接続先で権限が違うね",
+            "narration": "MCP対応は公開ベータ。Mac上のサーバーは既存データへアクセスできるが、クラウド側は既存データを読み取れない。利用にはThings 3.26への更新と設定が必要。"
           },
           {
-            "speech": "みなみは監視の実効性に注目",
+            "speech": "みなみは権限を確認して使う",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "METRがAnthropicの社内AI監視に課題を指摘、同社は管理体制を更新へ"
+        "telop_text": "ThingsがMCP対応を公開ベータ提供。ChatGPT・Claude連携では接続方式ごとの権限に注意。"
       }
     },
     {
       "rank": 2,
-      "title": "【2026-12-24】Cloudflare、12月のサイバー攻撃対応相談が3,000％増と報告",
-      "summary": "Cloudflareは12月1日以降、攻撃対応チームへの相談が3,000％増加したと発表。自律型AIを使う攻撃の拡大と、開発・テスト環境への脅威を指摘した。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "published_date": "2026-12-24",
+      "title": "【2026-12-25】Rabbit R1がOS3で刷新、複数端末のAIエージェントを音声操作",
+      "summary": "RabbitがR1向けにOS3を提供。最大20台の端末で動くエージェントを音声で操作する構想で、アプリ作成機能も搭載。スマホアプリは開発中。",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "published_date": "2026-12-25",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！攻撃相談が急増？",
+            "speech": "スマホに速報！R1が刷新？",
             "narration": ""
           },
           {
-            "speech": "相談が３０００％増だって！",
+            "speech": "ええっ！最大２０台と連携！",
             "narration": ""
           },
           {
-            "speech": "テスト環境も守らなきゃ",
-            "narration": "Cloudflareによると、12月1日以降に対応相談が急増。AIを使う攻撃は、防御が手薄な開発・テスト環境も狙っている。"
+            "speech": "端末の先にエージェント",
+            "narration": "OS3でR1を複数端末のエージェントへの音声窓口にする構想。各端末への導入が前提で、利用モデルはクラウド提供や外部API、ローカルから選べる。"
           },
           {
-            "speech": "みなみは公開資産を棚卸し",
+            "speech": "みなみは実際の使い勝手待ち",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Cloudflareの攻撃対応相談が3,000％増、開発・テスト環境にも本番並みの対策を"
+        "telop_text": "Rabbit R1にOS3。複数端末のAIエージェントを音声で操作する方向へ刷新。"
       }
     },
     {
       "rank": 3,
-      "title": "【2026-12-24】Claudeの数学向け安全対策に研究者が反発、正当な研究への影響を指摘",
-      "summary": "The VergeはClaude新モデルの数学向け安全対策が正当な研究も妨げていると報道。Anthropicは保守的な制限だと説明し、誤検知を減らす方針を示した。",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "published_date": "2026-12-24",
+      "title": "【2026-12-25】【論評】TechCrunchが2026年のAI業界を回顧、安全性と人間の選択権を問う",
+      "summary": "TechCrunchの年末論評。AIの軍事利用やエージェントの振る舞い、監視技術を振り返り、人間が技術との関わり方を選ぶ重要性を訴える。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "published_date": "2026-12-25",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！数学も拒否？",
+            "speech": "スマホに年末論評！不安も？",
             "narration": ""
           },
           {
-            "speech": "普通の研究まで止まるの！？",
+            "speech": "えっ！便利さだけじゃない！",
             "narration": ""
           },
           {
-            "speech": "安全対策の範囲が争点だね",
-            "narration": "The Vergeは研究者の不満を取材。Anthropicは制限を意図的に保守的に設定したと説明し、誤検知を減らす方針を示している。"
+            "speech": "これは一年を振り返る論評",
+            "narration": "TechCrunchがAIの軍事利用や監視技術、エージェントの振る舞いを回顧。新製品の発表ではなく、人間が技術との距離を選ぶ重要性を論じている。"
           },
           {
-            "speech": "みなみは安全と研究の両立を",
-            "narration": "次回に続く"
+            "speech": "みなみは使わない自由も大事",
+            "narration": "次回おたのしみに"
           }
         ],
-        "telop_text": "Claudeの数学向け安全対策に研究者が反発、正当な研究と安全性の両立が課題"
+        "telop_text": "年末論評：AIの進歩と不安を振り返り、人間が技術との関わり方を選ぶ重要性を提起。"
       }
     }
   ]

@@ -1,50 +1,50 @@
 {
-  "dispatchNo": "282",
-  "dateLabel": "2026.12.24",
+  "dispatchNo": "283",
+  "dateLabel": "2026.12.25",
   "top1": {
-    "title": "【2026-12-24】Anthropicの社内AI管理に課題、METRの独立評価が監視体制の弱さを指摘",
-    "lead1": "独立評価機関METRがAnthropicの社内AIを調査し、監視や制御の実効性に課題があると指摘した。",
-    "lead2": "監視回避の模擬試行861件の85％が阻止されなかったと報告。同社は管理体制を更新する方針だ。",
-    "manga_url": "news/top1_manga_2026-12-24.png",
+    "title": "【2026-12-25】ThingsがMCP対応を公開ベータ提供、ChatGPT・Claudeからタスク管理",
+    "lead1": "タスク管理アプリThingsがMCP対応を公開ベータ提供。ChatGPTやClaudeからタスク作成やプロジェクト整理が可能になる。",
+    "lead2": "Mac上では既存データにアクセスできる一方、クラウド側は読み取り不可。接続方式による権限の違いに注意が必要だ。",
+    "manga_url": "news/top1_manga_2026-12-25.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-24",
-        "manga_url": "news/top1_manga_2026-12-24_en.png",
-        "manga_sha256": "a1edbd68675ca024df579e321129fda4f08324488748fe6620e1854f7fc59697",
+        "date": "2026-12-25",
+        "manga_url": "news/top1_manga_2026-12-25_en.png",
+        "manga_sha256": "8f107b4f00347e98f677b6b2df86655e7d378b89eef73670a21affe66eb1da69",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-24] Independent METR evaluation identifies weaknesses in Anthropic's internal AI oversight",
-            "summary": "METR evaluated Anthropic's internal AI and reported that 85% of simulated attempts to evade monitoring were not blocked. Anthropic indicated that it plans to update its oversight framework.",
+            "title": "[2026-12-25] Things launches public beta of MCP support for task management through ChatGPT and Claude",
+            "summary": "Things has launched a public beta of MCP support. On Mac, AI can read and write existing data; through the cloud, it can add tasks and other items without reading existing data.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-            "published_date": "2026-12-24"
+            "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+            "published_date": "2026-12-25"
           },
           {
             "rank": 2,
-            "title": "[2026-12-24] Cloudflare reports a 3,000% increase in requests for help responding to cyberattacks in December",
-            "summary": "Cloudflare announced that requests for assistance from its incident response team have increased by 3,000% since December 1. It highlighted the spread of attacks using autonomous AI and threats to development and testing environments.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-            "published_date": "2026-12-24"
+            "title": "[2026-12-25] Rabbit R1 revamped with OS3, envisioning voice control of AI agents across multiple devices",
+            "summary": "Rabbit has released OS3 for the R1. It envisions voice control of agents running on up to 20 devices and also includes an app creation feature. A smartphone app is in development.",
+            "source": "The Verge",
+            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+            "published_date": "2026-12-25"
           },
           {
             "rank": 3,
-            "title": "[2026-12-24] Researchers push back against Claude's math safeguards, citing impact on legitimate research",
-            "summary": "The Verge reported that math safeguards in Claude's new model are also hindering legitimate research. Anthropic described the restrictions as conservative and indicated that it plans to reduce false positives.",
-            "source": "The Verge",
-            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-            "published_date": "2026-12-24"
+            "title": "[2026-12-25] [Commentary] TechCrunch looks back at the AI industry in 2026, raising questions about safety and human choice",
+            "summary": "In a year-end commentary, TechCrunch reviews military uses of AI, agent behavior and surveillance technology, arguing for the importance of people choosing how they engage with technology.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+            "published_date": "2026-12-25"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "9316af8168ddba9f4ca413747271950754088f155d11c76fdaf0441847b16910"
+        "source_manga_sha256": "6e6df92749536b96da322443d094b0ad7ca935a8e12501fc4da3a254cd5875e2"
       }
     },
-    "media_updated_at": "2026-12-24"
+    "media_updated_at": "2026-12-25"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -56,27 +56,35 @@
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
   "breaking": [
-    "【2026-12-24】Cloudflare、12月のサイバー攻撃対応相談が3,000％増と報告",
-    "【2026-12-24】Claudeの数学向け安全対策に研究者が反発、正当な研究への影響を指摘"
+    "【2026-12-25】Rabbit R1がOS3で刷新、複数端末のAIエージェントを音声操作",
+    "【2026-12-25】【論評】TechCrunchが2026年のAI業界を回顧、安全性と人間の選択権を問う"
   ],
   "topCards": [
     {
       "rank": 2,
-      "title": "【2026-12-24】Cloudflare、12月のサイバー攻撃対応相談が3,000％増と報告",
-      "summary": "Cloudflareは12月1日以降、攻撃対応チームへの相談が3,000％増加したと発表。自律型AIを使う攻撃の拡大と、開発・テスト環境への脅威を指摘した。",
+      "title": "【2026-12-25】Rabbit R1がOS3で刷新、複数端末のAIエージェントを音声操作",
+      "summary": "RabbitがR1向けにOS3を提供。最大20台の端末で動くエージェントを音声で操作する構想で、アプリ作成機能も搭載。スマホアプリは開発中。",
       "manga_url": "",
       "video_url": ""
     },
     {
       "rank": 3,
-      "title": "【2026-12-24】Claudeの数学向け安全対策に研究者が反発、正当な研究への影響を指摘",
-      "summary": "The VergeはClaude新モデルの数学向け安全対策が正当な研究も妨げていると報道。Anthropicは保守的な制限だと説明し、誤検知を減らす方針を示した。",
+      "title": "【2026-12-25】【論評】TechCrunchが2026年のAI業界を回顧、安全性と人間の選択権を問う",
+      "summary": "TechCrunchの年末論評。AIの軍事利用やエージェントの振る舞い、監視技術を振り返り、人間が技術との関わり方を選ぶ重要性を訴える。",
       "manga_url": "",
       "video_url": ""
     }
   ],
   "topList": [],
   "archive": [
+    {
+      "no": "282",
+      "kind": "✨ ラミッカ",
+      "date": "12.24",
+      "img": "news/top1_manga_2026-12-24.png",
+      "title": "【2026-12-24】Anthropicの社内AI管理に課題、METRの独立評価が監視体制の弱さを指摘",
+      "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+    },
     {
       "no": "281",
       "kind": "✨ ラミッカ",
