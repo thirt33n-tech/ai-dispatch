@@ -1,50 +1,34 @@
 {
-  "dispatchNo": "283",
-  "dateLabel": "2026.12.25",
+  "dispatchNo": "284",
+  "dateLabel": "2026.12.26",
   "top1": {
-    "title": "【2026-12-25】ThingsがMCP対応を公開ベータ提供、ChatGPT・Claudeからタスク管理",
-    "lead1": "タスク管理アプリThingsがMCP対応を公開ベータ提供。ChatGPTやClaudeからタスク作成やプロジェクト整理が可能になる。",
-    "lead2": "Mac上では既存データにアクセスできる一方、クラウド側は読み取り不可。接続方式による権限の違いに注意が必要だ。",
-    "manga_url": "news/top1_manga_2026-12-25.png",
+    "title": "【2026-12-26】Claudeがアポロ8号の写真に核実験の閃光候補を発見",
+    "lead1": "Claudeが1968年のアポロ8号撮影写真から中国の核実験らしい光を指摘。専門家も時刻の整合性を支持するが、不確実性は残る。",
+    "lead2": "",
+    "manga_url": "news/top1_manga_2026-12-26.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "source_url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-25",
-        "manga_url": "news/top1_manga_2026-12-25_en.png",
-        "manga_sha256": "8f107b4f00347e98f677b6b2df86655e7d378b89eef73670a21affe66eb1da69",
+        "date": "2026-12-26",
+        "manga_url": "news/top1_manga_2026-12-26_en.png",
+        "manga_sha256": "eca39832befad79d0a93853a209c24b5d5722a62d7cae44c5f230dce96440d6c",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-25] Things launches public beta of MCP support for task management through ChatGPT and Claude",
-            "summary": "Things has launched a public beta of MCP support. On Mac, AI can read and write existing data; through the cloud, it can add tasks and other items without reading existing data.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-            "published_date": "2026-12-25"
-          },
-          {
-            "rank": 2,
-            "title": "[2026-12-25] Rabbit R1 revamped with OS3, envisioning voice control of AI agents across multiple devices",
-            "summary": "Rabbit has released OS3 for the R1. It envisions voice control of agents running on up to 20 devices and also includes an app creation feature. A smartphone app is in development.",
-            "source": "The Verge",
-            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-            "published_date": "2026-12-25"
-          },
-          {
-            "rank": 3,
-            "title": "[2026-12-25] [Commentary] TechCrunch looks back at the AI industry in 2026, raising questions about safety and human choice",
-            "summary": "In a year-end commentary, TechCrunch reviews military uses of AI, agent behavior and surveillance technology, arguing for the importance of people choosing how they engage with technology.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-            "published_date": "2026-12-25"
+            "title": "[2026-12-26] Claude identifies a possible nuclear test flash in an Apollo 8 photograph",
+            "summary": "Claude flagged a light in a photograph taken by Apollo 8 in 1968 as apparently coming from a Chinese nuclear test. Experts also support the consistency of the timing, but uncertainty remains.",
+            "source": "The Next Web",
+            "source_url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
+            "published_date": "2026-12-26"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "6e6df92749536b96da322443d094b0ad7ca935a8e12501fc4da3a254cd5875e2"
+        "source_manga_sha256": "e96a54fb4dcbaf9a3adccff0159b389966aba3d8345eaaa84d4f50c834cdbc2c"
       }
     },
-    "media_updated_at": "2026-12-25"
+    "media_updated_at": "2026-12-26"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -55,28 +39,18 @@
     "bonusTitle": "今日のおまけアニメ",
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
-  "breaking": [
-    "【2026-12-25】Rabbit R1がOS3で刷新、複数端末のAIエージェントを音声操作",
-    "【2026-12-25】【論評】TechCrunchが2026年のAI業界を回顧、安全性と人間の選択権を問う"
-  ],
-  "topCards": [
-    {
-      "rank": 2,
-      "title": "【2026-12-25】Rabbit R1がOS3で刷新、複数端末のAIエージェントを音声操作",
-      "summary": "RabbitがR1向けにOS3を提供。最大20台の端末で動くエージェントを音声で操作する構想で、アプリ作成機能も搭載。スマホアプリは開発中。",
-      "manga_url": "",
-      "video_url": ""
-    },
-    {
-      "rank": 3,
-      "title": "【2026-12-25】【論評】TechCrunchが2026年のAI業界を回顧、安全性と人間の選択権を問う",
-      "summary": "TechCrunchの年末論評。AIの軍事利用やエージェントの振る舞い、監視技術を振り返り、人間が技術との関わり方を選ぶ重要性を訴える。",
-      "manga_url": "",
-      "video_url": ""
-    }
-  ],
+  "breaking": [],
+  "topCards": [],
   "topList": [],
   "archive": [
+    {
+      "no": "283",
+      "kind": "✨ ラミッカ",
+      "date": "12.25",
+      "img": "news/top1_manga_2026-12-25.png",
+      "title": "【2026-12-25】ThingsがMCP対応を公開ベータ提供、ChatGPT・Claudeからタスク管理",
+      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    },
     {
       "no": "282",
       "kind": "✨ ラミッカ",

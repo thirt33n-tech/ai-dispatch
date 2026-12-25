@@ -1,92 +1,34 @@
 {
-  "date": "2026.12.25",
-  "fetched_via": "publisher_direct",
+  "date": "2026.12.26",
+  "fetched_via": "web_search",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-25】ThingsがMCP対応を公開ベータ提供、ChatGPT・Claudeからタスク管理",
-      "summary": "ThingsがMCP対応を公開ベータ提供。Mac上ではAIが既存データを読み書きでき、クラウド経由では既存データを読み取らずタスクなどを登録できる。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "published_date": "2026-12-25",
+      "title": "【2026-12-26】Claudeがアポロ8号の写真に核実験の閃光候補を発見",
+      "summary": "Claudeが1968年のアポロ8号撮影写真から中国の核実験らしい光を指摘。専門家も時刻の整合性を支持するが、不確実性は残る。",
+      "source": "The Next Web",
+      "source_url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
+      "published_date": "2026-12-26",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！Thingsが連携？",
+            "speech": "スマホに宇宙写真の新発見！",
             "narration": ""
           },
           {
-            "speech": "えっ！会話でタスク登録！",
+            "speech": "この点が核実験の光！？",
             "narration": ""
           },
           {
-            "speech": "接続先で権限が違うね",
-            "narration": "MCP対応は公開ベータ。Mac上のサーバーは既存データへアクセスできるが、クラウド側は既存データを読み取れない。利用にはThings 3.26への更新と設定が必要。"
+            "speech": "専門家の確認も大事だね",
+            "narration": "Claudeがアポロ8号の写真に中国の核実験とみられる光を指摘。専門家は時刻の整合性を支持したが、正確な撮影時刻などに不確実性が残る。"
           },
           {
-            "speech": "みなみは権限を確認して使う",
+            "speech": "みなみも断定は待とう",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "ThingsがMCP対応を公開ベータ提供。ChatGPT・Claude連携では接続方式ごとの権限に注意。"
-      }
-    },
-    {
-      "rank": 2,
-      "title": "【2026-12-25】Rabbit R1がOS3で刷新、複数端末のAIエージェントを音声操作",
-      "summary": "RabbitがR1向けにOS3を提供。最大20台の端末で動くエージェントを音声で操作する構想で、アプリ作成機能も搭載。スマホアプリは開発中。",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "published_date": "2026-12-25",
-      "script": {
-        "panels": [
-          {
-            "speech": "スマホに速報！R1が刷新？",
-            "narration": ""
-          },
-          {
-            "speech": "ええっ！最大２０台と連携！",
-            "narration": ""
-          },
-          {
-            "speech": "端末の先にエージェント",
-            "narration": "OS3でR1を複数端末のエージェントへの音声窓口にする構想。各端末への導入が前提で、利用モデルはクラウド提供や外部API、ローカルから選べる。"
-          },
-          {
-            "speech": "みなみは実際の使い勝手待ち",
-            "narration": "次回に続く"
-          }
-        ],
-        "telop_text": "Rabbit R1にOS3。複数端末のAIエージェントを音声で操作する方向へ刷新。"
-      }
-    },
-    {
-      "rank": 3,
-      "title": "【2026-12-25】【論評】TechCrunchが2026年のAI業界を回顧、安全性と人間の選択権を問う",
-      "summary": "TechCrunchの年末論評。AIの軍事利用やエージェントの振る舞い、監視技術を振り返り、人間が技術との関わり方を選ぶ重要性を訴える。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "published_date": "2026-12-25",
-      "script": {
-        "panels": [
-          {
-            "speech": "スマホに年末論評！不安も？",
-            "narration": ""
-          },
-          {
-            "speech": "えっ！便利さだけじゃない！",
-            "narration": ""
-          },
-          {
-            "speech": "これは一年を振り返る論評",
-            "narration": "TechCrunchがAIの軍事利用や監視技術、エージェントの振る舞いを回顧。新製品の発表ではなく、人間が技術との距離を選ぶ重要性を論じている。"
-          },
-          {
-            "speech": "みなみは使わない自由も大事",
-            "narration": "次回おたのしみに"
-          }
-        ],
-        "telop_text": "年末論評：AIの進歩と不安を振り返り、人間が技術との関わり方を選ぶ重要性を提起。"
+        "telop_text": "Claudeが歴史写真に核実験の閃光候補を発見、専門家も検証するが確定には留保"
       }
     }
   ]
