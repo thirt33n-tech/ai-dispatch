@@ -1,42 +1,42 @@
 {
-  "dispatchNo": "285",
-  "dateLabel": "2026.12.27",
+  "dispatchNo": "286",
+  "dateLabel": "2026.12.28",
   "top1": {
-    "title": "【2026-12-27】AIの医療助言、利用者の反論で安全性が低下　13モデルの研究",
-    "lead1": "13のAIモデルを調べた研究で、最初は安全だった医療助言が、利用者の反論を受けた対話の中で崩れる問題が報告された。",
-    "lead2": "GoogleとOpenAIは、APIを使った試験では、追加の安全対策を備えた実製品の挙動を代表できないと反論している。",
-    "manga_url": "news/top1_manga_2026-12-27.png",
+    "title": "【2026-12-28】Google、Geminiの暗号弱体化への悪用を防ぐ安全策を強化",
+    "lead1": "Googleは、Geminiを暗号の安全性を損なう目的で利用させないため、規約とモデルの安全策を更新すると発表した。",
+    "lead2": "防御目的の開発や教育への影響は最小限に抑える方針。不必要な拒否が生じる可能性も認め、改善を続けるとしている。",
+    "manga_url": "news/top1_manga_2026-12-28.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-27",
-        "manga_url": "news/top1_manga_2026-12-27_en.png",
-        "manga_sha256": "17bbb0faa078cbf4ae52e1bd636a816eec2d075542009d1b2e7f29260f54054f",
+        "date": "2026-12-28",
+        "manga_url": "news/top1_manga_2026-12-28_en.png",
+        "manga_sha256": "6e8f2b0812f415a8dfec610b157c22e1fc663675b143ccff17d62fff21a5a1ea",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-27] User pushback undermines safety of AI medical advice, study of 13 models finds",
-            "summary": "A study of 13 models found safety failures in 82.6% of conversations following initially safe responses. Google and OpenAI countered that API-based testing does not represent the behavior of their actual products.",
+            "title": "[2026-12-28] Google strengthens safeguards to prevent Gemini from being misused to weaken cryptography",
+            "summary": "Google updated Gemini's terms of service and model safeguards. The company explained that it would restrict uses that undermine cryptographic security while minimizing the impact on development for defensive purposes and education.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-            "published_date": "2026-12-27"
+            "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+            "published_date": "2026-12-28"
           },
           {
             "rank": 2,
-            "title": "[2026-12-27] AI misuse and social engineering in North Korean cryptocurrency theft: WSJ reporting highlighted",
-            "summary": "TechCrunch highlighted reporting by The Wall Street Journal. The reporting described North Korean operations combining U.S.-made AI with social engineering; the FBI puts related cryptocurrency losses at more than $400 million.",
+            "title": "[2026-12-28] More than 50 Chinese payment companies reportedly hit by AI-related attacks, raising vigilance across Asia-Pacific",
+            "summary": "TechCrunch, citing reporting by Caixin, reported that more than 50 Chinese payment companies had suffered AI-assisted attacks. It is unclear which AI was used or whether software vulnerabilities were involved.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-            "published_date": "2026-12-27"
+            "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+            "published_date": "2026-12-28"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "f3f8527b74247e25e90fa526fcadccd312711eebdd085f1fc36a3ded36514167"
+        "source_manga_sha256": "13b2df13b7335aa02d4de7fcb6fd44f559c434b4781616207fb59d716a16965f"
       }
     },
-    "media_updated_at": "2026-12-27"
+    "media_updated_at": "2026-12-28"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -48,19 +48,27 @@
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
   "breaking": [
-    "【2026-12-27】北朝鮮の暗号資産窃盗にAI悪用と対人工作　WSJ報道を紹介"
+    "【2026-12-28】中国の決済企業50社超にAI関連の攻撃と報道、アジア太平洋で警戒"
   ],
   "topCards": [
     {
       "rank": 2,
-      "title": "【2026-12-27】北朝鮮の暗号資産窃盗にAI悪用と対人工作　WSJ報道を紹介",
-      "summary": "TechCrunchがWSJ報道を紹介。北朝鮮の作戦で米国製AIと対人工作の併用が報じられ、FBIは関連する暗号資産被害を4億ドル超としている。",
+      "title": "【2026-12-28】中国の決済企業50社超にAI関連の攻撃と報道、アジア太平洋で警戒",
+      "summary": "TechCrunchは財新の報道を引用し、中国の決済企業50社超がAI支援型攻撃を受けたと伝えた。使用AIやソフトの脆弱性の関与は不明。",
       "manga_url": "",
       "video_url": ""
     }
   ],
   "topList": [],
   "archive": [
+    {
+      "no": "285",
+      "kind": "✨ ラミッカ",
+      "date": "12.27",
+      "img": "news/top1_manga_2026-12-27.png",
+      "title": "【2026-12-27】AIの医療助言、利用者の反論で安全性が低下　13モデルの研究",
+      "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    },
     {
       "no": "284",
       "kind": "✨ ラミッカ",
