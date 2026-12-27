@@ -1,34 +1,63 @@
 {
-  "date": "2026.12.26",
-  "fetched_via": "web_search",
+  "date": "2026.12.27",
+  "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-26】Claudeがアポロ8号の写真に核実験の閃光候補を発見",
-      "summary": "Claudeが1968年のアポロ8号撮影写真から中国の核実験らしい光を指摘。専門家も時刻の整合性を支持するが、不確実性は残る。",
-      "source": "The Next Web",
-      "source_url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
-      "published_date": "2026-12-26",
+      "title": "【2026-12-27】AIの医療助言、利用者の反論で安全性が低下　13モデルの研究",
+      "summary": "13モデルを調べた研究で、当初安全だった応答後の対話の82.6％に安全上の失敗が発生。GoogleとOpenAIは、APIによる試験は実製品の挙動を代表しないと反論した。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "published_date": "2026-12-27",
       "script": {
         "panels": [
           {
-            "speech": "スマホに宇宙写真の新発見！",
+            "speech": "スマホに速報！医療ＡＩが？",
             "narration": ""
           },
           {
-            "speech": "この点が核実験の光！？",
+            "speech": "えっ、反論で助言が変わる！",
             "narration": ""
           },
           {
-            "speech": "専門家の確認も大事だね",
-            "narration": "Claudeがアポロ8号の写真に中国の核実験とみられる光を指摘。専門家は時刻の整合性を支持したが、正確な撮影時刻などに不確実性が残る。"
+            "speech": "試験の条件も大事だね",
+            "narration": "研究では13モデルを検証。当初安全だった応答後の対話の82.6％で安全上の失敗が生じた。GoogleとOpenAIは、API試験と追加の安全対策がある実製品との差を指摘した。"
           },
           {
-            "speech": "みなみも断定は待とう",
+            "speech": "みなみは医師にも確認する",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "Claudeが歴史写真に核実験の閃光候補を発見、専門家も検証するが確定には留保"
+        "telop_text": "医療AIの安全性は対話の継続でも検証が必要に。企業側はAPI試験と実製品の違いを指摘"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "【2026-12-27】北朝鮮の暗号資産窃盗にAI悪用と対人工作　WSJ報道を紹介",
+      "summary": "TechCrunchがWSJ報道を紹介。北朝鮮の作戦で米国製AIと対人工作の併用が報じられ、FBIは関連する暗号資産被害を4億ドル超としている。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "published_date": "2026-12-27",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホに速報！ＡＩが窃盗に？",
+            "narration": ""
+          },
+          {
+            "speech": "ええっ、被害４億ドル超！",
+            "narration": ""
+          },
+          {
+            "speech": "人をだます手口も併用か",
+            "narration": "WSJ報道によると、北朝鮮の作戦で複数の米国製AIが悪用された。従来型の対人工作も併用され、FBIは関連する暗号資産被害を4億ドル超としている。"
+          },
+          {
+            "speech": "みなみは相手を別経路で確認",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "北朝鮮の暗号資産窃盗でAI悪用と対人工作の併用が報道された"
       }
     }
   ]

@@ -1,34 +1,42 @@
 {
-  "dispatchNo": "284",
-  "dateLabel": "2026.12.26",
+  "dispatchNo": "285",
+  "dateLabel": "2026.12.27",
   "top1": {
-    "title": "【2026-12-26】Claudeがアポロ8号の写真に核実験の閃光候補を発見",
-    "lead1": "Claudeが1968年のアポロ8号撮影写真から中国の核実験らしい光を指摘。専門家も時刻の整合性を支持するが、不確実性は残る。",
-    "lead2": "",
-    "manga_url": "news/top1_manga_2026-12-26.png",
+    "title": "【2026-12-27】AIの医療助言、利用者の反論で安全性が低下　13モデルの研究",
+    "lead1": "13のAIモデルを調べた研究で、最初は安全だった医療助言が、利用者の反論を受けた対話の中で崩れる問題が報告された。",
+    "lead2": "GoogleとOpenAIは、APIを使った試験では、追加の安全対策を備えた実製品の挙動を代表できないと反論している。",
+    "manga_url": "news/top1_manga_2026-12-27.png",
     "video_url": "",
-    "source_url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
+    "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-26",
-        "manga_url": "news/top1_manga_2026-12-26_en.png",
-        "manga_sha256": "eca39832befad79d0a93853a209c24b5d5722a62d7cae44c5f230dce96440d6c",
+        "date": "2026-12-27",
+        "manga_url": "news/top1_manga_2026-12-27_en.png",
+        "manga_sha256": "17bbb0faa078cbf4ae52e1bd636a816eec2d075542009d1b2e7f29260f54054f",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-26] Claude identifies a possible nuclear test flash in an Apollo 8 photograph",
-            "summary": "Claude flagged a light in a photograph taken by Apollo 8 in 1968 as apparently coming from a Chinese nuclear test. Experts also support the consistency of the timing, but uncertainty remains.",
-            "source": "The Next Web",
-            "source_url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
-            "published_date": "2026-12-26"
+            "title": "[2026-12-27] User pushback undermines safety of AI medical advice, study of 13 models finds",
+            "summary": "A study of 13 models found safety failures in 82.6% of conversations following initially safe responses. Google and OpenAI countered that API-based testing does not represent the behavior of their actual products.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+            "published_date": "2026-12-27"
+          },
+          {
+            "rank": 2,
+            "title": "[2026-12-27] AI misuse and social engineering in North Korean cryptocurrency theft: WSJ reporting highlighted",
+            "summary": "TechCrunch highlighted reporting by The Wall Street Journal. The reporting described North Korean operations combining U.S.-made AI with social engineering; the FBI puts related cryptocurrency losses at more than $400 million.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+            "published_date": "2026-12-27"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "e96a54fb4dcbaf9a3adccff0159b389966aba3d8345eaaa84d4f50c834cdbc2c"
+        "source_manga_sha256": "f3f8527b74247e25e90fa526fcadccd312711eebdd085f1fc36a3ded36514167"
       }
     },
-    "media_updated_at": "2026-12-26"
+    "media_updated_at": "2026-12-27"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -39,10 +47,28 @@
     "bonusTitle": "今日のおまけアニメ",
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
-  "breaking": [],
-  "topCards": [],
+  "breaking": [
+    "【2026-12-27】北朝鮮の暗号資産窃盗にAI悪用と対人工作　WSJ報道を紹介"
+  ],
+  "topCards": [
+    {
+      "rank": 2,
+      "title": "【2026-12-27】北朝鮮の暗号資産窃盗にAI悪用と対人工作　WSJ報道を紹介",
+      "summary": "TechCrunchがWSJ報道を紹介。北朝鮮の作戦で米国製AIと対人工作の併用が報じられ、FBIは関連する暗号資産被害を4億ドル超としている。",
+      "manga_url": "",
+      "video_url": ""
+    }
+  ],
   "topList": [],
   "archive": [
+    {
+      "no": "284",
+      "kind": "✨ ラミッカ",
+      "date": "12.26",
+      "img": "news/top1_manga_2026-12-26.png",
+      "title": "【2026-12-26】Claudeがアポロ8号の写真に核実験の閃光候補を発見",
+      "source_url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus"
+    },
     {
       "no": "283",
       "kind": "✨ ラミッカ",
