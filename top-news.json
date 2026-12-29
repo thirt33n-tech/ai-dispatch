@@ -1,50 +1,34 @@
 {
-  "dispatchNo": "287",
-  "dateLabel": "2026.12.29",
+  "dispatchNo": "288",
+  "dateLabel": "2026.12.30",
   "top1": {
-    "title": "【2026-12-29】トランプ氏、AI半導体の対中輸出規制法案に署名せず成立を容認",
-    "lead1": "トランプ氏は、先端AI半導体の対中輸出規制を強化する法案に署名しない一方、成立は容認する意向を示しました。",
-    "lead2": "法案には半導体の所在地確認や罰則強化も含まれます。同氏は米中関係への悪影響や中国の半導体開発加速を懸念しています。",
-    "manga_url": "news/top1_manga_2026-12-29.png",
+    "title": "【2026-12-30】【解説】2027年のAI、利用は安く、インフラ構築は高くなる可能性",
+    "lead1": "TechCrunchが2027年のAI市場を展望。モデル間の競争と推論効率化で、利用単価が下がる可能性を示した。",
+    "lead2": "一方、電力・建設・資金調達の負担は重く、AIクラウド事業者の収益圧迫や再編を予想する投資家の見方を紹介した。",
+    "manga_url": "news/top1_manga_2026-12-30.png",
     "video_url": "",
-    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-29",
-        "manga_url": "news/top1_manga_2026-12-29_en.png",
-        "manga_sha256": "a28b26f45b8ac9d0f25a77c9b1a55f4e4f23c4d798b12a98386566c51d5b9ce1",
+        "date": "2026-12-30",
+        "manga_url": "news/top1_manga_2026-12-30_en.png",
+        "manga_sha256": "e506653b624bf88c97559084ae13e513cbed83bcada20fa1111c8a4c53a582e6",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-29] Trump says he will allow bill tightening AI chip export restrictions on China to become law without his signature",
-            "summary": "Trump said he would refuse to sign a bill tightening restrictions on exports of advanced AI chips to China but would allow it to become law. The bill also calls for location verification and tougher penalties for violations.",
-            "source": "The Verge",
-            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-            "published_date": "2026-12-29"
-          },
-          {
-            "rank": 2,
-            "title": "[2026-12-29] [Analysis] Jobs in the AI era: Headwinds for junior programmers, but demand for cyber defense",
-            "summary": "TechCrunch analyzed trends in AI and employment. It noted that while companies adopting AI are hiring fewer junior programmers, an increase in vulnerability-response work could support demand for cybersecurity professionals.",
+            "title": "[2026-12-30] [Analysis] AI in 2027: Usage May Get Cheaper While Infrastructure Becomes More Expensive",
+            "summary": "TechCrunch examined the outlook for the AI economy in 2027, explaining that lower per-unit usage costs driven by more efficient inference could coexist with growing infrastructure and financing burdens, potentially leading to consolidation among AI cloud providers.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-            "published_date": "2026-12-29"
-          },
-          {
-            "rank": 3,
-            "title": "[2026-12-29] [Analysis] How to compete with AI giants: Five lessons for startup founders",
-            "summary": "TechCrunch examined competitive strategies based on an October discussion. It highlighted focusing on specific customers, deep integration into business workflows, data management, and continuous business transformation, among other approaches.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-            "published_date": "2026-12-29"
+            "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+            "published_date": "2026-12-30"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "775f28a31cb3573381cec96cc936909d970383899309fadf3ac2f2d6c621c5f6"
+        "source_manga_sha256": "a57461850b83f7eb2cafa7ad66c26619105c26263f98a19752b8e4a930e6061e"
       }
     },
-    "media_updated_at": "2026-12-29"
+    "media_updated_at": "2026-12-30"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -55,28 +39,18 @@
     "bonusTitle": "今日のおまけアニメ",
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
-  "breaking": [
-    "【2026-12-29】【解説】AI時代の雇用、若手プログラマーに逆風もサイバー防衛には需要",
-    "【2026-12-29】【解説】巨大AI企業とどう競うか、スタートアップ創業者への5つの教訓"
-  ],
-  "topCards": [
-    {
-      "rank": 2,
-      "title": "【2026-12-29】【解説】AI時代の雇用、若手プログラマーに逆風もサイバー防衛には需要",
-      "summary": "TechCrunchがAIと雇用の動向を解説。AI導入企業で若手プログラマーの採用が減る一方、脆弱性対応の増加がサイバーセキュリティ人材の需要を支える可能性を指摘した。",
-      "manga_url": "",
-      "video_url": ""
-    },
-    {
-      "rank": 3,
-      "title": "【2026-12-29】【解説】巨大AI企業とどう競うか、スタートアップ創業者への5つの教訓",
-      "summary": "TechCrunchが10月の討論を基に競争戦略を解説。特定顧客への集中、業務への深い統合、データ管理、継続的な事業変革などを挙げた。",
-      "manga_url": "",
-      "video_url": ""
-    }
-  ],
+  "breaking": [],
+  "topCards": [],
   "topList": [],
   "archive": [
+    {
+      "no": "287",
+      "kind": "✨ ラミッカ",
+      "date": "12.29",
+      "img": "news/top1_manga_2026-12-29.png",
+      "title": "【2026-12-29】トランプ氏、AI半導体の対中輸出規制法案に署名せず成立を容認",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+    },
     {
       "no": "286",
       "kind": "✨ ラミッカ",
