@@ -1,42 +1,50 @@
 {
-  "dispatchNo": "286",
-  "dateLabel": "2026.12.28",
+  "dispatchNo": "287",
+  "dateLabel": "2026.12.29",
   "top1": {
-    "title": "【2026-12-28】Google、Geminiの暗号弱体化への悪用を防ぐ安全策を強化",
-    "lead1": "Googleは、Geminiを暗号の安全性を損なう目的で利用させないため、規約とモデルの安全策を更新すると発表した。",
-    "lead2": "防御目的の開発や教育への影響は最小限に抑える方針。不必要な拒否が生じる可能性も認め、改善を続けるとしている。",
-    "manga_url": "news/top1_manga_2026-12-28.png",
+    "title": "【2026-12-29】トランプ氏、AI半導体の対中輸出規制法案に署名せず成立を容認",
+    "lead1": "トランプ氏は、先端AI半導体の対中輸出規制を強化する法案に署名しない一方、成立は容認する意向を示しました。",
+    "lead2": "法案には半導体の所在地確認や罰則強化も含まれます。同氏は米中関係への悪影響や中国の半導体開発加速を懸念しています。",
+    "manga_url": "news/top1_manga_2026-12-29.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-28",
-        "manga_url": "news/top1_manga_2026-12-28_en.png",
-        "manga_sha256": "6e8f2b0812f415a8dfec610b157c22e1fc663675b143ccff17d62fff21a5a1ea",
+        "date": "2026-12-29",
+        "manga_url": "news/top1_manga_2026-12-29_en.png",
+        "manga_sha256": "a28b26f45b8ac9d0f25a77c9b1a55f4e4f23c4d798b12a98386566c51d5b9ce1",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-28] Google strengthens safeguards to prevent Gemini from being misused to weaken cryptography",
-            "summary": "Google updated Gemini's terms of service and model safeguards. The company explained that it would restrict uses that undermine cryptographic security while minimizing the impact on development for defensive purposes and education.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-            "published_date": "2026-12-28"
+            "title": "[2026-12-29] Trump says he will allow bill tightening AI chip export restrictions on China to become law without his signature",
+            "summary": "Trump said he would refuse to sign a bill tightening restrictions on exports of advanced AI chips to China but would allow it to become law. The bill also calls for location verification and tougher penalties for violations.",
+            "source": "The Verge",
+            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+            "published_date": "2026-12-29"
           },
           {
             "rank": 2,
-            "title": "[2026-12-28] More than 50 Chinese payment companies reportedly hit by AI-related attacks, raising vigilance across Asia-Pacific",
-            "summary": "TechCrunch, citing reporting by Caixin, reported that more than 50 Chinese payment companies had suffered AI-assisted attacks. It is unclear which AI was used or whether software vulnerabilities were involved.",
+            "title": "[2026-12-29] [Analysis] Jobs in the AI era: Headwinds for junior programmers, but demand for cyber defense",
+            "summary": "TechCrunch analyzed trends in AI and employment. It noted that while companies adopting AI are hiring fewer junior programmers, an increase in vulnerability-response work could support demand for cybersecurity professionals.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-            "published_date": "2026-12-28"
+            "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+            "published_date": "2026-12-29"
+          },
+          {
+            "rank": 3,
+            "title": "[2026-12-29] [Analysis] How to compete with AI giants: Five lessons for startup founders",
+            "summary": "TechCrunch examined competitive strategies based on an October discussion. It highlighted focusing on specific customers, deep integration into business workflows, data management, and continuous business transformation, among other approaches.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+            "published_date": "2026-12-29"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "13b2df13b7335aa02d4de7fcb6fd44f559c434b4781616207fb59d716a16965f"
+        "source_manga_sha256": "775f28a31cb3573381cec96cc936909d970383899309fadf3ac2f2d6c621c5f6"
       }
     },
-    "media_updated_at": "2026-12-28"
+    "media_updated_at": "2026-12-29"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -48,19 +56,35 @@
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
   "breaking": [
-    "【2026-12-28】中国の決済企業50社超にAI関連の攻撃と報道、アジア太平洋で警戒"
+    "【2026-12-29】【解説】AI時代の雇用、若手プログラマーに逆風もサイバー防衛には需要",
+    "【2026-12-29】【解説】巨大AI企業とどう競うか、スタートアップ創業者への5つの教訓"
   ],
   "topCards": [
     {
       "rank": 2,
-      "title": "【2026-12-28】中国の決済企業50社超にAI関連の攻撃と報道、アジア太平洋で警戒",
-      "summary": "TechCrunchは財新の報道を引用し、中国の決済企業50社超がAI支援型攻撃を受けたと伝えた。使用AIやソフトの脆弱性の関与は不明。",
+      "title": "【2026-12-29】【解説】AI時代の雇用、若手プログラマーに逆風もサイバー防衛には需要",
+      "summary": "TechCrunchがAIと雇用の動向を解説。AI導入企業で若手プログラマーの採用が減る一方、脆弱性対応の増加がサイバーセキュリティ人材の需要を支える可能性を指摘した。",
+      "manga_url": "",
+      "video_url": ""
+    },
+    {
+      "rank": 3,
+      "title": "【2026-12-29】【解説】巨大AI企業とどう競うか、スタートアップ創業者への5つの教訓",
+      "summary": "TechCrunchが10月の討論を基に競争戦略を解説。特定顧客への集中、業務への深い統合、データ管理、継続的な事業変革などを挙げた。",
       "manga_url": "",
       "video_url": ""
     }
   ],
   "topList": [],
   "archive": [
+    {
+      "no": "286",
+      "kind": "✨ ラミッカ",
+      "date": "12.28",
+      "img": "news/top1_manga_2026-12-28.png",
+      "title": "【2026-12-28】Google、Geminiの暗号弱体化への悪用を防ぐ安全策を強化",
+      "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
     {
       "no": "285",
       "kind": "✨ ラミッカ",

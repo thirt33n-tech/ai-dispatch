@@ -1,63 +1,92 @@
 {
-  "date": "2026.12.28",
+  "date": "2026.12.29",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-28】Google、Geminiの暗号弱体化への悪用を防ぐ安全策を強化",
-      "summary": "GoogleはGeminiの利用規約とモデルの安全策を更新。暗号の安全性を損なう利用を制限し、防御目的の開発や教育への影響は最小化すると説明した。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "published_date": "2026-12-28",
+      "title": "【2026-12-29】トランプ氏、AI半導体の対中輸出規制法案に署名せず成立を容認",
+      "summary": "トランプ氏は先端AI半導体の対中輸出規制を強化する法案への署名を拒む一方、成立は容認すると表明。法案は所在地確認や違反への罰則強化も求める。",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "published_date": "2026-12-29",
       "script": {
         "panels": [
           {
-            "speech": "スマホに速報！ジェミニが制限？",
+            "speech": "スマホに速報！署名しない？",
             "narration": ""
           },
           {
-            "speech": "えっ！暗号を守る安全策！？",
+            "speech": "ええっ！でも成立は容認！",
             "narration": ""
           },
           {
-            "speech": "防御の開発は引き続き支援",
-            "narration": "Googleは暗号の安全性を損なう利用を防ぐため、規約とGeminiの安全策を更新。防御や教育への影響を抑えると説明した。"
+            "speech": "対中ＡＩ半導体規制の話だね",
+            "narration": "法案は先端AI半導体の対中販売禁止、輸出時の所在地確認、違反への罰則強化などを盛り込む。トランプ氏は米中関係への悪影響を主張している。"
           },
           {
-            "speech": "みなみは誤拒否の改善にも注目",
+            "speech": "みなみは成立の条件も追う",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "GoogleがGeminiの安全策を強化、暗号弱体化への悪用を制限し防御用途は維持へ"
+        "telop_text": "トランプ氏、AI半導体輸出規制法案に署名せず成立を容認する意向"
       }
     },
     {
       "rank": 2,
-      "title": "【2026-12-28】中国の決済企業50社超にAI関連の攻撃と報道、アジア太平洋で警戒",
-      "summary": "TechCrunchは財新の報道を引用し、中国の決済企業50社超がAI支援型攻撃を受けたと伝えた。使用AIやソフトの脆弱性の関与は不明。",
+      "title": "【2026-12-29】【解説】AI時代の雇用、若手プログラマーに逆風もサイバー防衛には需要",
+      "summary": "TechCrunchがAIと雇用の動向を解説。AI導入企業で若手プログラマーの採用が減る一方、脆弱性対応の増加がサイバーセキュリティ人材の需要を支える可能性を指摘した。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "published_date": "2026-12-28",
+      "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "published_date": "2026-12-29",
       "script": {
         "panels": [
           {
-            "speech": "スマホに決済企業の被害速報！",
+            "speech": "スマホにＡＩと雇用の記事！",
             "narration": ""
           },
           {
-            "speech": "えっ！中国で５０社超も！？",
+            "speech": "ええっ！若手採用に逆風！",
             "narration": ""
           },
           {
-            "speech": "使われたＡＩはまだ不明",
-            "narration": "財新の報道によると、中国の決済企業50社超がAI支援型攻撃の被害に。業務システムと銀行の接続が悪用されたとみられるが、脆弱性の関与は不明。"
+            "speech": "守る仕事には需要もある",
+            "narration": "解説記事は、AI導入企業で若手プログラマーの採用が減った研究を紹介。一方、脆弱性の増加で、優先順位を判断し修正するセキュリティ人材の需要にも注目する。"
           },
           {
-            "speech": "みなみは送金の確認を重視",
+            "speech": "みなみは守る技術も磨く",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "中国の決済企業50社超にAI支援型攻撃との報道、使用AIや侵入原因には未解明の点"
+        "telop_text": "雇用動向の解説：若手開発者の採用に逆風、脆弱性対応には人材需要"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "【2026-12-29】【解説】巨大AI企業とどう競うか、スタートアップ創業者への5つの教訓",
+      "summary": "TechCrunchが10月の討論を基に競争戦略を解説。特定顧客への集中、業務への深い統合、データ管理、継続的な事業変革などを挙げた。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "published_date": "2026-12-29",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホに創業者向けの解説！",
+            "narration": ""
+          },
+          {
+            "speech": "巨大ＡＩ企業が競合に！？",
+            "narration": ""
+          },
+          {
+            "speech": "顧客への集中が鍵なんだね",
+            "narration": "10月の討論を振り返る解説記事。特定顧客への集中や業務への統合、データ管理を競争力につなげ、優位性に安住せず事業を変える重要性を紹介する。"
+          },
+          {
+            "speech": "みなみも強みを見直そう",
+            "narration": "次回おたのしみに"
+          }
+        ],
+        "telop_text": "創業者向け解説：巨大AI企業との競争では顧客への集中と継続的な変革が鍵"
       }
     }
   ]
