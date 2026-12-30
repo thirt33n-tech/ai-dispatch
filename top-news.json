@@ -1,34 +1,34 @@
 {
-  "dispatchNo": "288",
-  "dateLabel": "2026.12.30",
+  "dispatchNo": "289",
+  "dateLabel": "2026.12.31",
   "top1": {
-    "title": "【2026-12-30】【解説】2027年のAI、利用は安く、インフラ構築は高くなる可能性",
-    "lead1": "TechCrunchが2027年のAI市場を展望。モデル間の競争と推論効率化で、利用単価が下がる可能性を示した。",
-    "lead2": "一方、電力・建設・資金調達の負担は重く、AIクラウド事業者の収益圧迫や再編を予想する投資家の見方を紹介した。",
-    "manga_url": "news/top1_manga_2026-12-30.png",
+    "title": "【2026-12-31】【解説】GoogleドキュメントのGemini表示を消す方法をTechCrunchが紹介",
+    "lead1": "TechCrunchが、Googleドキュメントに表示されるGeminiの入力欄を非表示にする方法を紹介した。",
+    "lead2": "下部バーだけを消す設定と、Workspace全体のスマート機能を止める設定を解説。後者は便利な自動処理にも影響する。",
+    "manga_url": "news/top1_manga_2026-12-31.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "source_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-30",
-        "manga_url": "news/top1_manga_2026-12-30_en.png",
-        "manga_sha256": "e506653b624bf88c97559084ae13e513cbed83bcada20fa1111c8a4c53a582e6",
+        "date": "2026-12-31",
+        "manga_url": "news/top1_manga_2026-12-31_en.png",
+        "manga_sha256": "52190399af98148f03d6d67d7632c41adcdca8ea64494709db9af38082426e23",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-30] [Analysis] AI in 2027: Usage May Get Cheaper While Infrastructure Becomes More Expensive",
-            "summary": "TechCrunch examined the outlook for the AI economy in 2027, explaining that lower per-unit usage costs driven by more efficient inference could coexist with growing infrastructure and financing burdens, potentially leading to consolidation among AI cloud providers.",
+            "title": "[2026-12-31] [Explainer] TechCrunch explains how to hide Gemini in Google Docs",
+            "summary": "TechCrunch explains the settings for hiding Gemini in Google Docs. Disabling smart features across Workspace also affects useful automated functions.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-            "published_date": "2026-12-30"
+            "source_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+            "published_date": "2026-12-31"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "a57461850b83f7eb2cafa7ad66c26619105c26263f98a19752b8e4a930e6061e"
+        "source_manga_sha256": "8893c7e95828b5ca5ab681ba1ece37772c748e6b17bd5690ca19d7d02f1f30e7"
       }
     },
-    "media_updated_at": "2026-12-30"
+    "media_updated_at": "2026-12-31"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -43,6 +43,14 @@
   "topCards": [],
   "topList": [],
   "archive": [
+    {
+      "no": "288",
+      "kind": "✨ ラミッカ",
+      "date": "12.30",
+      "img": "news/top1_manga_2026-12-30.png",
+      "title": "【2026-12-30】【解説】2027年のAI、利用は安く、インフラ構築は高くなる可能性",
+      "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+    },
     {
       "no": "287",
       "kind": "✨ ラミッカ",
