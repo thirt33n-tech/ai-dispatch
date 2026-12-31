@@ -1,34 +1,42 @@
 {
-  "dispatchNo": "289",
-  "dateLabel": "2026.12.31",
+  "dispatchNo": "290",
+  "dateLabel": "2027.01.01",
   "top1": {
-    "title": "【2026-12-31】【解説】GoogleドキュメントのGemini表示を消す方法をTechCrunchが紹介",
-    "lead1": "TechCrunchが、Googleドキュメントに表示されるGeminiの入力欄を非表示にする方法を紹介した。",
-    "lead2": "下部バーだけを消す設定と、Workspace全体のスマート機能を止める設定を解説。後者は便利な自動処理にも影響する。",
-    "manga_url": "news/top1_manga_2026-12-31.png",
+    "title": "【2027-01-01】【解説】AI事業の撤退相次ぐ、TechCrunchが終了・転換事例を総括",
+    "lead1": "TechCrunchがAI製品・企業の終了や方向転換をまとめた解説記事を公開した。",
+    "lead2": "MemやAnythingの終了予定などを紹介。新規発表ではなく、資金・競争・需要の課題を振り返る内容だ。",
+    "manga_url": "news/top1_manga_2027-01-01.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "source_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2026-12-31",
-        "manga_url": "news/top1_manga_2026-12-31_en.png",
-        "manga_sha256": "52190399af98148f03d6d67d7632c41adcdca8ea64494709db9af38082426e23",
+        "date": "2027-01-01",
+        "manga_url": "news/top1_manga_2027-01-01_en.png",
+        "manga_sha256": "50954ac1cce43a687eaa16baa3f5c8b73a0dfe2f1e6dc1989f47b9d8172e4ba0",
         "top10": [
           {
             "rank": 1,
-            "title": "[2026-12-31] [Explainer] TechCrunch explains how to hide Gemini in Google Docs",
-            "summary": "TechCrunch explains the settings for hiding Gemini in Google Docs. Disabling smart features across Workspace also affects useful automated functions.",
+            "title": "[2027-01-01] [Analysis] AI business exits mount as TechCrunch reviews shutdowns and pivots",
+            "summary": "TechCrunch reviewed cases of AI companies and products exiting the market. It covered the planned shutdowns of Mem and Anything, among others, explaining funding shortages, competition and the difficulty of securing demand.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-            "published_date": "2026-12-31"
+            "source_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+            "published_date": "2027-01-01"
+          },
+          {
+            "rank": 2,
+            "title": "[2027-01-01] [Press Review] A new approach to AI-driven mathematical research: TechCrunch highlights experts' bewilderment",
+            "summary": "TechCrunch highlighted a New York Times report. It relayed reporting on mathematical research by OpenAI's AI and a proof of the Riemann hypothesis, while noting that even experts do not fully understand the new approach.",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+            "published_date": "2027-01-01"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "8893c7e95828b5ca5ab681ba1ece37772c748e6b17bd5690ca19d7d02f1f30e7"
+        "source_manga_sha256": "9478a712ab1cd5c2f4e78682c38cafc0dd3dd14ade64e0758da64655029af219"
       }
     },
-    "media_updated_at": "2026-12-31"
+    "media_updated_at": "2027-01-01"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -39,10 +47,28 @@
     "bonusTitle": "今日のおまけアニメ",
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
-  "breaking": [],
-  "topCards": [],
+  "breaking": [
+    "【2027-01-01】【報道紹介】AIの数学研究に新手法、TechCrunchが専門家の戸惑いを紹介"
+  ],
+  "topCards": [
+    {
+      "rank": 2,
+      "title": "【2027-01-01】【報道紹介】AIの数学研究に新手法、TechCrunchが専門家の戸惑いを紹介",
+      "summary": "TechCrunchがNYT報道を紹介。OpenAIのAIによる数学研究やリーマン予想の証明を報じる一方、専門家も新手法を十分理解していないと伝えた。",
+      "manga_url": "",
+      "video_url": ""
+    }
+  ],
   "topList": [],
   "archive": [
+    {
+      "no": "289",
+      "kind": "✨ ラミッカ",
+      "date": "12.31",
+      "img": "news/top1_manga_2026-12-31.png",
+      "title": "【2026-12-31】【解説】GoogleドキュメントのGemini表示を消す方法をTechCrunchが紹介",
+      "source_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+    },
     {
       "no": "288",
       "kind": "✨ ラミッカ",

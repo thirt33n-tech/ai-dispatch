@@ -1,34 +1,63 @@
 {
-  "date": "2026.12.31",
+  "date": "2027.01.01",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2026-12-31】【解説】GoogleドキュメントのGemini表示を消す方法をTechCrunchが紹介",
-      "summary": "TechCrunchがGoogleドキュメントのGemini表示を非表示にする設定を解説。Workspace全体のスマート機能を無効にすると、便利な自動処理にも影響する。",
+      "title": "【2027-01-01】【解説】AI事業の撤退相次ぐ、TechCrunchが終了・転換事例を総括",
+      "summary": "TechCrunchがAI企業・製品の撤退事例を整理。MemやAnythingの終了予定などを取り上げ、資金不足や競争、需要確保の難しさを解説した。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "published_date": "2026-12-31",
+      "source_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "published_date": "2027-01-01",
       "script": {
         "panels": [
           {
-            "speech": "スマホに記事！ＡＩ欄を消せる？",
+            "speech": "スマホに撤退特集！こんなに？",
             "narration": ""
           },
           {
-            "speech": "ええっ！設定はＧｍａｉｌにも！",
+            "speech": "えっ、有望なＡＩも終了！？",
             "narration": ""
           },
           {
-            "speech": "まず下部バーの設定を確認",
-            "narration": "解説記事によると、DocsのGeminiメニューから下部バーを非表示にできる。Workspace全体のスマート機能はGmailの設定で管理する。"
+            "speech": "便利さだけでは続かない？",
+            "narration": "TechCrunchの総括記事。MemやAnythingの終了予定を含む事例から、資金・競争・需要の課題を整理した。新規発表ではない。"
           },
           {
-            "speech": "みなみは便利な機能も残したい",
+            "speech": "みなみはデータ退避を確認！",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "GoogleドキュメントのGemini表示を消す設定を解説。スマート機能の一括無効化は便利な自動処理にも影響。"
+        "telop_text": "AI事業の撤退・転換を総括する解説記事。利用サービスの終了予定とデータ移行を確認"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "【2027-01-01】【報道紹介】AIの数学研究に新手法、TechCrunchが専門家の戸惑いを紹介",
+      "summary": "TechCrunchがNYT報道を紹介。OpenAIのAIによる数学研究やリーマン予想の証明を報じる一方、専門家も新手法を十分理解していないと伝えた。",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "published_date": "2027-01-01",
+      "script": {
+        "panels": [
+          {
+            "speech": "スマホにＡＩ数学の記事！？",
+            "narration": ""
+          },
+          {
+            "speech": "えっ、リーマン予想まで！？",
+            "narration": ""
+          },
+          {
+            "speech": "専門家も理解の途中なの？",
+            "narration": "TechCrunchはNYT報道を紹介し、AIの新たな数学手法と証明の主張を伝えた。記事本文では、専門家も手法を十分理解していないとする。"
+          },
+          {
+            "speech": "みなみは証明の検証も追う！",
+            "narration": "次回に続く"
+          }
+        ],
+        "telop_text": "AIの数学研究を巡る報道紹介。証明の主張と、専門家による理解・検証の状況は区別して読む"
       }
     }
   ]
