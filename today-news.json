@@ -1,63 +1,63 @@
 {
-  "date": "2027.01.01",
+  "date": "2027.01.02",
   "fetched_via": "publisher_direct",
   "top10": [
     {
       "rank": 1,
-      "title": "【2027-01-01】【解説】AI事業の撤退相次ぐ、TechCrunchが終了・転換事例を総括",
-      "summary": "TechCrunchがAI企業・製品の撤退事例を整理。MemやAnythingの終了予定などを取り上げ、資金不足や競争、需要確保の難しさを解説した。",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "published_date": "2027-01-01",
+      "title": "【2027-01-02】Anthropic、Claudeの会話タイトルや位置情報を第三者へ意図せず送信したと認める",
+      "summary": "AnthropicはClaudeの会話タイトルなどを不正対策企業Siftへ不要に送信したと認めた。位置情報も対象となった可能性があり、削除と収集慣行の監査を進める。",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "published_date": "2027-01-02",
       "script": {
         "panels": [
           {
-            "speech": "スマホに撤退特集！こんなに？",
+            "speech": "スマホに速報！会話の題名が？",
             "narration": ""
           },
           {
-            "speech": "えっ、有望なＡＩも終了！？",
+            "speech": "ええっ、位置情報まで！？",
             "narration": ""
           },
           {
-            "speech": "便利さだけでは続かない？",
-            "narration": "TechCrunchの総括記事。MemやAnythingの終了予定を含む事例から、資金・競争・需要の課題を整理した。新規発表ではない。"
+            "speech": "不正対策にも収集の限度が",
+            "narration": "Anthropicは会話タイトルなどの不要な第三者送信を認めた。モバイルでは位置情報も送信された可能性があり、Siftと削除を進めている。"
           },
           {
-            "speech": "みなみはデータ退避を確認！",
+            "speech": "みなみは送信先も確認したい",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "AI事業の撤退・転換を総括する解説記事。利用サービスの終了予定とデータ移行を確認"
+        "telop_text": "Claudeの会話タイトルなどをSiftへ不要に送信、Anthropicが削除と監査を進める"
       }
     },
     {
       "rank": 2,
-      "title": "【2027-01-01】【報道紹介】AIの数学研究に新手法、TechCrunchが専門家の戸惑いを紹介",
-      "summary": "TechCrunchがNYT報道を紹介。OpenAIのAIによる数学研究やリーマン予想の証明を報じる一方、専門家も新手法を十分理解していないと伝えた。",
+      "title": "【2027-01-02】【解説】SNSのおすすめを自分で調整するには、主要サービスの機能をTechCrunchが整理",
+      "summary": "TechCrunchがThreads、Instagram、TikTok、Blueskyの推薦調整機能を解説。AIによるキーワードの関連語フィルタなど、既存機能の使い方を紹介した。",
       "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "published_date": "2027-01-01",
+      "source_url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "published_date": "2027-01-02",
       "script": {
         "panels": [
           {
-            "speech": "スマホにＡＩ数学の記事！？",
+            "speech": "スマホに記事！おすすめを調整？",
             "narration": ""
           },
           {
-            "speech": "えっ、リーマン予想まで！？",
+            "speech": "えっ、関連語まで除外できる！",
             "narration": ""
           },
           {
-            "speech": "専門家も理解の途中なの？",
-            "narration": "TechCrunchはNYT報道を紹介し、AIの新たな数学手法と証明の主張を伝えた。記事本文では、専門家も手法を十分理解していないとする。"
+            "speech": "新発表ではなく使い方の解説",
+            "narration": "TechCrunchが主要SNSの既存の推薦調整機能を整理。TikTokではAIを使い、指定キーワードに関連する語を含むコンテンツも制限できる。"
           },
           {
-            "speech": "みなみは証明の検証も追う！",
+            "speech": "みなみの好みも設定し直そう",
             "narration": "次回に続く"
           }
         ],
-        "telop_text": "AIの数学研究を巡る報道紹介。証明の主張と、専門家による理解・検証の状況は区別して読む"
+        "telop_text": "解説：主要SNSのおすすめ調整機能を整理、AIによる関連語フィルタも紹介"
       }
     }
   ]

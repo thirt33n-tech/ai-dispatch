@@ -1,42 +1,42 @@
 {
-  "dispatchNo": "290",
-  "dateLabel": "2027.01.01",
+  "dispatchNo": "291",
+  "dateLabel": "2027.01.02",
   "top1": {
-    "title": "【2027-01-01】【解説】AI事業の撤退相次ぐ、TechCrunchが終了・転換事例を総括",
-    "lead1": "TechCrunchがAI製品・企業の終了や方向転換をまとめた解説記事を公開した。",
-    "lead2": "MemやAnythingの終了予定などを紹介。新規発表ではなく、資金・競争・需要の課題を振り返る内容だ。",
-    "manga_url": "news/top1_manga_2027-01-01.png",
+    "title": "【2027-01-02】Anthropic、Claudeの会話タイトルや位置情報を第三者へ意図せず送信したと認める",
+    "lead1": "Anthropicは、Claudeの会話タイトルなどを不正対策企業Siftへ不要に送信していたと認めた。",
+    "lead2": "モバイルでは位置情報も送信された可能性がある。同社はデータ削除を進め、委託先との関係や収集慣行を監査する。",
+    "manga_url": "news/top1_manga_2027-01-02.png",
     "video_url": "",
-    "source_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
     "editions": {
       "en": {
         "language": "en",
-        "date": "2027-01-01",
-        "manga_url": "news/top1_manga_2027-01-01_en.png",
-        "manga_sha256": "50954ac1cce43a687eaa16baa3f5c8b73a0dfe2f1e6dc1989f47b9d8172e4ba0",
+        "date": "2027-01-02",
+        "manga_url": "news/top1_manga_2027-01-02_en.png",
+        "manga_sha256": "9661657838af67d9e32ebff68e37623b2f682a0a1e4faaa7f229390b188a13ef",
         "top10": [
           {
             "rank": 1,
-            "title": "[2027-01-01] [Analysis] AI business exits mount as TechCrunch reviews shutdowns and pivots",
-            "summary": "TechCrunch reviewed cases of AI companies and products exiting the market. It covered the planned shutdowns of Mem and Anything, among others, explaining funding shortages, competition and the difficulty of securing demand.",
-            "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-            "published_date": "2027-01-01"
+            "title": "[2027-01-02] Anthropic acknowledges unintentionally sending Claude conversation titles and location data to a third party",
+            "summary": "Anthropic acknowledged unnecessarily sending Claude conversation titles and other information to fraud prevention company Sift. Location data may also have been included, and the company is working on deletion and an audit of its data collection practices.",
+            "source": "The Verge",
+            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+            "published_date": "2027-01-02"
           },
           {
             "rank": 2,
-            "title": "[2027-01-01] [Press Review] A new approach to AI-driven mathematical research: TechCrunch highlights experts' bewilderment",
-            "summary": "TechCrunch highlighted a New York Times report. It relayed reporting on mathematical research by OpenAI's AI and a proof of the Riemann hypothesis, while noting that even experts do not fully understand the new approach.",
+            "title": "[2027-01-02] Explainer: TechCrunch outlines major platforms' tools for customizing social media recommendations",
+            "summary": "TechCrunch explained recommendation adjustment tools on Threads, Instagram, TikTok and Bluesky. It described how to use existing features, including AI-powered filters for terms related to keywords.",
             "source": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-            "published_date": "2027-01-01"
+            "source_url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+            "published_date": "2027-01-02"
           }
         ],
         "manga_mode": "text-localization-v1",
-        "source_manga_sha256": "9478a712ab1cd5c2f4e78682c38cafc0dd3dd14ade64e0758da64655029af219"
+        "source_manga_sha256": "786a0c3d79de459e28c3a4b77938e694374a72207d6207be5a6d36de7bdcce6e"
       }
     },
-    "media_updated_at": "2027-01-01"
+    "media_updated_at": "2027-01-02"
   },
   "heroVideoUrl": "",
   "editorsDesk": {
@@ -48,19 +48,27 @@
     "bonusNote": "今日のおまけアニメ。クリックで再生。"
   },
   "breaking": [
-    "【2027-01-01】【報道紹介】AIの数学研究に新手法、TechCrunchが専門家の戸惑いを紹介"
+    "【2027-01-02】【解説】SNSのおすすめを自分で調整するには、主要サービスの機能をTechCrunchが整理"
   ],
   "topCards": [
     {
       "rank": 2,
-      "title": "【2027-01-01】【報道紹介】AIの数学研究に新手法、TechCrunchが専門家の戸惑いを紹介",
-      "summary": "TechCrunchがNYT報道を紹介。OpenAIのAIによる数学研究やリーマン予想の証明を報じる一方、専門家も新手法を十分理解していないと伝えた。",
+      "title": "【2027-01-02】【解説】SNSのおすすめを自分で調整するには、主要サービスの機能をTechCrunchが整理",
+      "summary": "TechCrunchがThreads、Instagram、TikTok、Blueskyの推薦調整機能を解説。AIによるキーワードの関連語フィルタなど、既存機能の使い方を紹介した。",
       "manga_url": "",
       "video_url": ""
     }
   ],
   "topList": [],
   "archive": [
+    {
+      "no": "290",
+      "kind": "✨ ラミッカ",
+      "date": "01.01",
+      "img": "news/top1_manga_2027-01-01.png",
+      "title": "【2027-01-01】【解説】AI事業の撤退相次ぐ、TechCrunchが終了・転換事例を総括",
+      "source_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    },
     {
       "no": "289",
       "kind": "✨ ラミッカ",
